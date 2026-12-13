@@ -37,6 +37,19 @@ html[data-mode="dark"] .todo { background: #3d2f12; color: #f0cf8a; }
   display: inline-block; padding: 1px 10px; border: 1.5px dashed var(--muted); border-radius: var(--radius-full);
   font: 600 .8rem/1.5 var(--font-text); color: var(--muted); white-space: nowrap;
 }
+.reviewed-badge {
+  display: inline-flex; align-items: center; gap: 6px; padding: 1px 10px 1px 4px;
+  border: 1.5px solid var(--reviewed); border-radius: var(--radius-full);
+  font: 600 .8rem/1.5 var(--font-text); color: var(--reviewed); white-space: nowrap;
+}
+.reviewed-badge svg { width: 1.05em; height: 1.05em; flex: none; }
+.reviewed-badge circle { fill: var(--reviewed); }
+.reviewed-badge path { fill: none; stroke: var(--paper); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.glance .reviewed-badge { font-size: .95rem; }
+@media (forced-colors: active) {
+  .reviewed-badge { border-color: CanvasText; color: CanvasText; }
+  .reviewed-badge circle { fill: CanvasText; } .reviewed-badge path { stroke: Canvas; }
+}
 .relation { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); }
 .cites { color: var(--muted); }
 
@@ -280,5 +293,6 @@ a.tle-domain:hover { color: var(--accent); text-decoration: underline; }
 .sev-1 .on { background: var(--sev-1); } .sev-2 .on { background: var(--sev-2); }
 .sev-3 .on { background: var(--sev-3); } .sev-4 .on { background: var(--sev-4); }
 .sev-state { font: 500 .72rem/1.5 var(--font-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.inc-card .sev-state-reviewed { color: var(--reviewed); font-weight: 700; }   /* overview cards only, not case pages */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (forced-colors: active) { .sev-bars i { border: 1px solid CanvasText; } .sev-bars .on { background: CanvasText; } }

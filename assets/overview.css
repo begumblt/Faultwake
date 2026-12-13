@@ -2,7 +2,7 @@
    incidents on a vertical year timeline (each marked by its severity), how we check
    (with the severity rubric), and the dark band.
    case.css brings the base, the labels, tags and the band. */
-@import url("case.css?v=a8c4db11d0");
+@import url("case.css?v=633a680081");
 
 /* Hero */
 .hero { position: relative; padding: var(--space-8) 0 0; overflow: hidden; }

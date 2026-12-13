@@ -1,6 +1,6 @@
 /* Faultwake site base: page, type, header, footer, buttons, bands.
    Every page loads it (case.css and overview.css import it). */
-@import url("tokens.css?v=401c2aa826");
+@import url("tokens.css?v=0bb031f1f2");
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-height) + 56px); }
