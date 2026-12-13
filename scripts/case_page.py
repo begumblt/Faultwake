@@ -260,7 +260,7 @@ def severity_meter(record: dict, with_state: bool = True) -> str:
     name = SEVERITY[level][0]
     state = ("" if not with_state else
              '<span class="sev-state">draft rating</span>' if record.get("status") != "reviewed"
-             else '<span class="sev-state">reviewed</span>')
+             else '<span class="sev-state sev-state-reviewed">reviewed</span>')
     bars = "".join(f'<i class="{"on" if k <= level else ""}"></i>' for k in range(1, 5))
     return (f'<span class="sev sev-{level}" title="Severity {level} of 4: {escape(name)}">'
             f'<span class="sev-bars" aria-hidden="true">{bars}</span>'
