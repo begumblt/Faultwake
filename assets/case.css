@@ -37,6 +37,19 @@ html[data-mode="dark"] .todo { background: #3d2f12; color: #f0cf8a; }
   display: inline-block; padding: 1px 10px; border: 1.5px dashed var(--muted); border-radius: var(--radius-full);
   font: 600 .8rem/1.5 var(--font-text); color: var(--muted); white-space: nowrap;
 }
+.reviewed-badge {
+  display: inline-flex; align-items: center; gap: 6px; padding: 1px 10px 1px 4px;
+  border: 1.5px solid var(--reviewed); border-radius: var(--radius-full);
+  font: 600 .8rem/1.5 var(--font-text); color: var(--reviewed); white-space: nowrap;
+}
+.reviewed-badge svg { width: 1.05em; height: 1.05em; flex: none; }
+.reviewed-badge circle { fill: var(--reviewed); }
+.reviewed-badge path { fill: none; stroke: var(--paper); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.glance .reviewed-badge { font-size: .95rem; }
+@media (forced-colors: active) {
+  .reviewed-badge { border-color: CanvasText; color: CanvasText; }
+  .reviewed-badge circle { fill: CanvasText; } .reviewed-badge path { stroke: Canvas; }
+}
 .relation { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); }
 .cites { color: var(--muted); }
 

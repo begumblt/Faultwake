@@ -24,7 +24,7 @@ from html import escape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from case_page import LABELS, SEVERITY, next_band, review_notice, severity_meter, text, wave_svg  # noqa: E402
+from case_page import LABELS, SEVERITY, next_band, review_notice, reviewed_badge, severity_meter, text, wave_svg  # noqa: E402
 from incident_timeline import date_key  # noqa: E402
 
 # The five views of an entry: (label, anchor on the case page).
@@ -52,7 +52,8 @@ def date_row(r: dict) -> str:
 
 def render_card(r: dict, published_status: str) -> str:
     case = f'cases/{escape(r["slug"])}/'
-    draft = "" if r["status"] == published_status else '<span class="draft-note">Soon to be human reviewed</span>'
+    draft = (reviewed_badge(r) if r["status"] == published_status
+             else '<span class="draft-note">Soon to be human reviewed</span>')
     tags = "".join(f'<span class="tag">{text(f)}</span>' for f in r["fields"])
     views = "".join(f'<a href="{case}#{anchor}">{escape(label)}</a>'
                     for label, anchor in VIEWS if r.get(anchor))

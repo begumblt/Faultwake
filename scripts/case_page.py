@@ -217,6 +217,15 @@ def next_band(intro: str = "Every incident here points to open technical and gov
             'which collects AI safety programmes, groups and advisors worldwide.</p></div></section>')
 
 
+def reviewed_badge(record: dict) -> str:
+    """Green check and "Human reviewed" (with the date), for records with status "reviewed".
+    The words carry the meaning; the colour and check only make it stand out."""
+    date = record.get("reviewedOn")
+    return ('<span class="reviewed-badge"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">'
+            '<circle cx="8" cy="8" r="8"/><path d="M4.5 8.3l2.3 2.3 4.7-4.9"/></svg>'
+            f'Human reviewed{" " + escape(date) if date else ""}</span>')
+
+
 def review_notice(message: str) -> str:
     """Bar under the header that says the cases are soon to be human reviewed."""
     return ('<div class="review-notice" role="note"><div class="wrap">'
@@ -592,8 +601,7 @@ def render_case(record) -> str:
 
     # At a glance: only what the record itself states.
     reviewed = record.get("status") == "reviewed"
-    status = (f'Reviewed {escape(record["reviewedOn"])}' if reviewed and record.get("reviewedOn")
-              else "Soon to be human reviewed")
+    status = reviewed_badge(record) if reviewed else "Soon to be human reviewed"
     glance = []
     if record.get("eventDate"):
         glance.append(("Event", text(record["eventDate"])))
@@ -608,7 +616,7 @@ def render_case(record) -> str:
         glance.append(("Severity", severity_meter(record)
                        + f'<span class="glance-sub">{text(record["severity"]["basis"])} '
                          '<a href="../../index.html#severity">How we rate</a></span>'))
-    glance.append(("Status", escape(status)
+    glance.append(("Status", status
                    + (f'<span class="glance-sub">Evidence updated {escape(record["evidenceUpdatedOn"])}</span>'
                       if record.get("evidenceUpdatedOn") else "")))
     marked = {}
@@ -626,7 +634,7 @@ def render_case(record) -> str:
     glance_html = ('<dl class="glance">' + "".join(
         f'<div><dt>{escape(name)}</dt><dd>{value}</dd></div>' for name, value in glance) + "</dl>")
 
-    draft_note = ""
+    draft_note = reviewed_badge(record) if reviewed else ""
     if not reviewed:
         todos = count_todos(record)
         draft_note = '<span class="draft-note">Soon to be human reviewed' + (
