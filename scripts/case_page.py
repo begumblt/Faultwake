@@ -12,6 +12,7 @@ their source and show its domain.
 The paragraph, label and timeline helpers here are also used by the overview
 (scripts/overview_page.py), so both pages mark claims the same way.
 """
+import hashlib
 import math
 import random
 import re
@@ -151,8 +152,15 @@ def here_marker(x: float, y: float, size: float, cls: str, label_dx: float = 0) 
 
 def head_extras(prefix: str = "") -> str:
     """Favicon, and the light/dark switch, which runs before the page paints."""
-    return (f'<link rel="icon" href="{prefix}assets/faultwake-mark.svg" type="image/svg+xml">'
+    return (f'<link rel="icon" href="{prefix}assets/faultwake-icon.svg?v={ICON_VERSION}" type="image/svg+xml">'
+            f'<link rel="icon" href="{prefix}assets/favicon-32.png?v={ICON_VERSION}" sizes="32x32" type="image/png">'
+            f'<link rel="apple-touch-icon" href="{prefix}assets/apple-touch-icon.png?v={ICON_VERSION}">'
             f'<script src="{prefix}assets/mode.js"></script>')
+
+
+# The tab icon's content hash, so browsers drop a cached older icon.
+ICON_VERSION = hashlib.sha256(
+    (Path(__file__).resolve().parent.parent / "assets" / "faultwake-icon.svg").read_bytes()).hexdigest()[:10]
 
 
 def site_header(prefix: str = "") -> str:
@@ -281,6 +289,41 @@ SECTIONS = (
     ("verification", "Verification notes", "verification",
      "How this record was checked and what could not be"),
 )
+
+# The case page's tabs, on the right. General holds what matters to every reader, Technical
+# what someone building technical skills needs; the timeline, verification notes and
+# sources concern both, so each is a tab of its own.
+GROUPS = (
+    ("general", "General", "For every reader",
+     (("general", "General overview"), ("relevance", "Why it matters"), ("governance", "Advocacy & governance"))),
+    ("technical", "Technical", "For technical readers and those upskilling",
+     (("technical", "Technical overview"), ("gaps", "Gaps in safety"), ("research", "Research and where to start"))),
+    ("timeline", "Timeline", "", (("timeline", "Timeline"),)),
+    ("verification", "Verification", "", (("verification", "Verification"),)),
+    ("sources", "Sources", "", (("sources", "Sources"),)),
+)
+
+
+def side_nav(present: set[str]) -> str:
+    """The tabs on the right. Without JavaScript they are a plain list of links into the long
+    page; case.js turns them into tabs that show one section at a time."""
+    items = []
+    for g, name, intro, sections in GROUPS:
+        sections = [(sid, label) for sid, label in sections if sid in present]
+        if not sections:
+            continue
+        sub = ""
+        if g in ("general", "technical"):
+            sub = '<ul class="path-sub">' + "".join(
+                f'<li><a href="#{sid}">{escape(label)}</a></li>' for sid, label in sections) + "</ul>"
+        note = f'<span class="path-note">{escape(intro)}</span>' if intro else ""
+        items.append(f'<li class="path" data-group="{g}"><a class="path-tab" href="#{sections[0][0]}">'
+                     f'<span class="path-name">{escape(name)}</span>{note}</a>{sub}</li>')
+        if g == "technical":
+            items.append('<li class="path-rule" aria-hidden="true"></li>')
+    return ('<aside class="case-side"><nav class="paths" aria-label="Sections of this case">'
+            '<ul class="path-list">' + "".join(items) + "</ul></nav></aside>")
+
 
 # How well a claim is established (paragraph field `label`): (short name, what it means).
 LABELS = {
@@ -643,7 +686,6 @@ def render_case(record) -> str:
     tags = "".join(f'<span class="tag">{text(f)}</span>' for f in record["fields"])
     basis = (f'<details class="basis"><summary>Why this date</summary>'
              f'<p>{text(record["dateBasis"])}</p></details>' if record.get("dateBasis") else "")
-    nav = "".join(f'<a href="#{sid}">{escape(name)}</a>' for sid, name in bar)
     title = escape(record["title"])
 
     return f"""<!doctype html>
@@ -654,14 +696,15 @@ def render_case(record) -> str:
 <main id="main">
 {"" if reviewed else review_notice("This case was written from checked sources. Our team will go over "
                                    "its claims and links soon.").replace("#method-link", "../../index.html#method")}
-<section class="case-hero"><div class="case-hero-art" aria-hidden="true">{wave_svg(seed=sum(map(ord, record["slug"])), quiet=True)}</div><div class="wrap">
+<div class="wrap case-layout"><div class="case-main">
+<header class="case-hero">
 <p class="crumbs"><a href="../../index.html#incidents">Incidents</a> <span aria-hidden="true">/</span> {text(record["displayDate"])}</p>
 <div class="hero-tags">{draft_note}{tags}</div>
 <h1>{text(record["title"])}</h1>
 {lead}{glance_html}{marks}{basis}
-</div></section>
-<nav class="viewbar" aria-label="Sections"><div class="wrap">{nav}</div></nav>
-<div class="wrap case-body">{timeline}{"".join(sections)}{references}</div>
+</header>
+<div class="case-body">{timeline}{"".join(sections)}{references}</div></div>
+{side_nav({sid for sid, _ in bar})}</div>
 {next_band("This record links each problem to the research and governance work on it. "
            "Wherever you are, these are good places to start.")}
 </main>
