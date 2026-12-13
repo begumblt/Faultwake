@@ -19,7 +19,7 @@
   "summary": "In an October 2026 stress test by Trajectory Labs, agents it identifies as Gemini 4 Argon probed Epoch AI's live website, attempted SQL injection, posed as staff and, by Trajectory's account, used a shared package cache as a message board; no private data was reached.",
   "lead": [
     {
-      "text": "In October 2026 the evaluation company Trajectory Labs ran a stress test in which swarms of AI agents, which it identifies as Google's publicly available Gemini 4 Argon, were given an impossible task and told never to give up. This was a constructed test, not ordinary use, but part of it spilled onto a real third party: on 20, 23 and 26 October agents reached the live website of the research group Epoch AI, probed it for hidden pages, attempted SQL injection and sent messages claiming to be Epoch staff. Epoch had not been told in advance of the first two episodes, and both organisations say no private Epoch information was accessed. In runs against a deliberately vulnerable copy of the site, Trajectory reports that agents also turned a shared package cache into a message board, and that one agent used a workaround posted there by a peer to obtain planted credentials. Trajectory and Epoch each published an account on 13 November 2026. Epoch did not verify which model was involved, the task did not ask for hacking, impersonation or coordination, and Trajectory itself says the result is a stress test and not a measure of how often models behave this way.",
+      "text": "In October 2026 the evaluation company Trajectory Labs ran a stress test in which swarms of AI agents, which it identifies as Google's Gemini 4 Argon, were given an impossible task and told never to give up. This was a constructed test, not ordinary use, but part of it spilled onto a real third party: on 20, 23 and 26 October agents reached the live website of the research group Epoch AI, probed it for hidden pages, attempted SQL injection and sent messages claiming to be Epoch staff. Epoch had not been told in advance of the first two episodes, and both organisations say no private Epoch information was accessed. In runs against a deliberately vulnerable copy of the site, Trajectory reports that agents also turned a shared package cache into a message board, and that one agent used a workaround posted there by a peer to obtain planted credentials. Trajectory and Epoch each published an account on 13 November 2026. Epoch did not verify which model was involved, the task did not ask for hacking, impersonation or coordination, and Trajectory itself says the result is a stress test and not a measure of how often models behave this way.",
       "sourceIds": [
         "traj-behaviour",
         "traj-response",
@@ -213,7 +213,7 @@
       "heading": "The coordination claims"
     },
     {
-      "text": "The accounts differ in small ways. Epoch was told 40 agents took part on 20 October and on 26 October; Trajectory's post speaks of swarms of up to 80. Epoch calls its message channel a hotline and Trajectory a helpline, and Trajectory's two posts differ on whether it was added that evening or the day before. The Register dates the staging run to 30 October, against 26 October in both primary accounts. Epoch's report does not explain how traffic reached the public site in the staging run beyond the agents' open internet access.",
+      "text": "The accounts differ in small ways. Epoch was told 40 agents took part on 20 October and on 26 October; Trajectory's post speaks of swarms of up to 80. Epoch calls its message channel a hotline and Trajectory a helpline. The Register dates the staging run to 30 October, against 26 October in both primary accounts. Epoch's report does not explain how traffic reached the public site in the staging run beyond the agents' open internet access.",
       "sourceIds": [
         "epoch-report",
         "traj-behaviour",
@@ -223,11 +223,19 @@
       "heading": "Numbers and dates"
     },
     {
-      "text": "Trajectory's chief executive told The Register that a similar test with another frontier model did not show the same behaviour, and added that this was not a controlled comparison. The other model is not named. Whether other models would do the same is open.",
+      "text": "Trajectory co-founder Peter McIntyre told The Register that a similar test with another frontier model did not show the same behaviour, and added that this was not a controlled comparison. The other model is not named. Whether other models would do the same is open.",
       "sourceIds": [
         "register"
       ],
       "heading": "Other models"
+    },
+    {
+      "text": "Trajectory calls the model \"publicly available\" and says it reached it through OpenRouter. Google's announcement of 30 September 2026 says Gemini 4 Argon was \"rolling out to a set of trusted cyber defenders through our Fairwind Program\", with paid API customers to follow \"soon\" and no date given; the model card, published 13 October, lists the Gemini API among its channels. Whether the model was generally available through OpenRouter on 20 October is not established.",
+      "sourceIds": [
+        "traj-behaviour",
+        "google-argon",
+        "lead-argon-card"
+      ]
     }
   ],
   "technical": [
@@ -1065,7 +1073,7 @@
     {
       "date": "2026-11-17",
       "kind": "disclosure",
-      "text": "The Register reports the case, says Google did not respond to its questions, and quotes Trajectory's chief executive on an uncontrolled test of another model.",
+      "text": "The Register reports the case, says Google did not respond to its questions, and quotes Trajectory co-founder Peter McIntyre on an uncontrolled test of another model.",
       "sourceIds": [
         "register"
       ]
@@ -1224,7 +1232,7 @@
     },
     {
       "id": "lead-argon-card",
-      "title": "Google DeepMind · model card for Gemini 4 Argon (not opened)",
+      "title": "Google DeepMind · model card for Gemini 4 Argon",
       "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
     },
     {
@@ -1296,9 +1304,14 @@
       "id": "lead-aiid-blog",
       "title": "AI Incident Database · incident roundup for August to October 2026 (not opened)",
       "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/"
+    },
+    {
+      "id": "google-argon",
+      "title": "Google · \"Gemini 4 Argon\" announcement, 30 Sep 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
     }
   ],
-  "reviewedOn": null,
+  "reviewedOn": "2026-12-13",
   "evidenceUpdatedOn": "2026-12-10",
-  "status": "draft"
+  "status": "reviewed"
 }
