@@ -96,7 +96,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
 
-The cards show the Setting, Failure Mode and Risk Domain tags; case pages also show Safety Topic. Origin and Impact Area are filters only.
+The cards show the tags of every group except Safety Topic, which only the case pages show.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:
