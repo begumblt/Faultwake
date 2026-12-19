@@ -22,6 +22,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from taxonomy import load_taxonomy  # noqa: E402
 from incident_timeline import (KINDS, MONTHS, date_key, date_label,  # noqa: E402
                                day_number, sorted_entries)
 
@@ -256,6 +257,20 @@ SEVERITY = {
     4: ("Critical", "An AI system caused, or came close to causing, large-scale or irreversible "
                     "harm, or showed loss-of-control behaviour that safeguards did not contain."),
 }
+
+
+# tag name -> (group name, description), for the tooltips
+TAG_INFO = {t["name"]: (g["name"], t["description"]) for g in load_taxonomy() for t in g["tags"]}
+
+
+def tag_pill(name: str) -> str:
+    """A tag; its description is a tooltip (assets/tips.js). A tag that is not in the taxonomy
+    (records in the old format) is plain text."""
+    if name not in TAG_INFO:
+        return f'<span class="tag">{text(name)}</span>'
+    group, description = TAG_INFO[name]
+    return (f'<button type="button" class="tag" data-tip="{escape(description)}"'
+            f' data-tip-group="{escape(group)}">{text(name)}</button>')
 
 
 def severity_meter(record: dict, with_state: bool = True) -> str:
@@ -683,7 +698,7 @@ def render_case(record) -> str:
         draft_note = '<span class="draft-note">Soon to be human reviewed' + (
             f' · {todos} open TODO{"s" if todos != 1 else ""} {todo_mark("unfinished")}'
             if todos else "") + "</span>"
-    tags = "".join(f'<span class="tag">{text(f)}</span>' for f in record["fields"])
+    tags = "".join(tag_pill(f) for f in record["fields"])
     basis = (f'<details class="basis"><summary>Why this date</summary>'
              f'<p>{text(record["dateBasis"])}</p></details>' if record.get("dateBasis") else "")
     title = escape(record["title"])
@@ -691,7 +706,7 @@ def render_case(record) -> str:
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | {escape(SITE_NAME)}</title>{head_extras("../../")}<link rel="stylesheet" href="../../assets/case.css">
-<script defer src="../../assets/case.js"></script></head><body class="case-page">
+<script defer src="../../assets/case.js"></script><script defer src="../../assets/tips.js"></script></head><body class="case-page">
 {site_header("../../")}
 <main id="main">
 {"" if reviewed else review_notice("This case was written from checked sources. Our team will go over "
