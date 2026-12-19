@@ -107,8 +107,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 |---|---|---|
 | Tag or group that is not in `content/taxonomy.json`, or two tags where one is allowed | error | error |
 | `tags`, a tag group, or a part of `context` missing | warning | error |
-| `actors` missing (until all records have it) | warning | warning |
-| An actor without a source, or a role without an actor | warning | error |
+| `actors` missing, an actor without a source, or a role without an actor | warning | error |
 | Fewer than 3 (or than all, if there are fewer) or more than 6 key sources | warning | error |
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
