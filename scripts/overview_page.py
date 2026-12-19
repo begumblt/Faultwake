@@ -9,8 +9,7 @@ shared header and footer. Parts, top to bottom:
 - figures: counts taken from the records;
 - incidents: search, order and one filter per tag group (content/taxonomy.json) plus
   Danger Level (the record's `severity`), then the incidents on a vertical timeline,
-  grouped by year, each card naming the event and its disclosure separately and
-  linking to the five views of the full record;
+  grouped by year, each a short card outlined in its danger colour that links to the case page;
 - how we check: the four verification labels, the event/disclosure rule and the
   four-level severity rubric;
 - a dark band pointing readers to places to start in AI safety.
@@ -30,27 +29,26 @@ from case_page import LABELS, SEVERITY, next_band, review_notice, severity_bars,
 from incident_timeline import date_key  # noqa: E402
 from taxonomy import load_taxonomy  # noqa: E402
 
-# The five views of an entry: (label, anchor on the case page).
-VIEWS = (
-    ("General overview", "general"),
-    ("Technical overview", "technical"),
-    ("Technical gaps in safety", "gaps"),
-    ("Current technical research", "research"),
-    ("Advocacy & governance", "governance"),
-)
 DEFAULT_TITLE = "Real AI incidents, documented for people who want to fix them"
 DEFAULT_INTRO = ("Each record follows one incident from the event to its disclosure. Every claim "
                  "is sourced and marked by how well it is established.")
 
 
-def date_row(r: dict) -> str:
-    """Event and disclosure as the record states them; the filed-under date if it states neither."""
-    if not (r.get("eventDate") or r.get("disclosureDate")):
-        return f'<dl class="inc-dates"><div><dt>Filed under</dt><dd>{text(r["displayDate"])}</dd></div></dl>'
-    return ('<dl class="inc-dates">'
-            f'<div><dt>Event</dt><dd>{text(r.get("eventDate") or "Not stated in the record")}</dd></div>'
-            f'<div><dt>Disclosed</dt><dd>{text(r.get("disclosureDate") or "Not stated in the record")}</dd></div>'
-            '</dl>')
+def card_date(r: dict) -> str:
+    """The filed-under date without its note in brackets. A date that is a disclosure or a
+    publication keeps that word, so it does not read as the day it happened; the full wording
+    is the tooltip."""
+    full = r["displayDate"]
+    m = re.fullmatch(r"(.+?)\s*\((.+)\)", full)
+    date, note = m.groups() if m else (full, "")
+    if re.search(r"\bdisclosures?\b", note):
+        date = f"Disclosed {date}"
+    elif re.search(r"\b(publication|posted|advisory)\b", note):
+        date = f"Published {date}"
+    shown = f'<time datetime="{escape(r["sortDate"])}">{text(date)}</time>'
+    if note:
+        shown = f'<button type="button" class="date-note" data-tip="{escape(full)}" data-tip-group="Date">{shown}</button>'
+    return f'<p class="inc-when">{shown}</p>'
 
 
 def url_name(name: str) -> str:
@@ -105,23 +103,20 @@ def render_filters(records: list[dict]) -> str:
 def render_card(r: dict, published_status: str) -> str:
     case = f'cases/{escape(r["slug"])}/'
     draft = "" if r["status"] == published_status else '<span class="draft-note">Soon to be human reviewed</span>'
-    tags = "".join(tag_pill(f) for f in r["shownTags"])
-    views = "".join(f'<a href="{case}#{anchor}">{escape(label)}</a>'
-                    for label, anchor in VIEWS if r.get(anchor))
+    tags = "".join(tag_pill(f) for f in r["cardTags"])
+    n = len(r["sources"])
+    # The title's link covers the whole card (overview.css); the tags stay above it.
     return (
         f'<li class="inc" data-slug="{escape(r["slug"])}" data-sort="{escape(r["sortDate"])}"'
         + (f' style="--sev: var(--sev-{r["severity"]["level"]})"' if r.get("severity") else "")
         + f' data-match="{escape(" ".join(sorted(filter_values(r))))}">'
-        f'<p class="inc-when"><time datetime="{escape(r["sortDate"])}">{text(r["displayDate"])}</time></p>'
+        f'{card_date(r)}'
         '<article class="inc-card">'
-        f'<div class="inc-tags">{severity_meter(r)}{draft}{tags}</div>'
+        f'<div class="inc-marks">{severity_meter(r)}{draft}</div>'
         f'<h3><a href="{case}">{text(r["title"])}</a></h3>'
         f'<p class="inc-summary">{text(r["summary"])}</p>'
-        f'{date_row(r)}'
-        + (f'<nav class="inc-views" aria-label="Views of this incident"><span>Read it as</span>{views}</nav>'
-           if views else "")
-        + f'<p class="inc-foot"><span>{len(r["sources"])} sources</span>'
-          f'<a class="arrow-link" href="{case}">Read the incident <span aria-hidden="true">→</span></a></p>'
+        f'<div class="inc-foot"><div class="inc-tags">{tags}</div>'
+        f'<span class="inc-sources">{n} {"source" if n == 1 else "sources"}</span></div>'
         '</article></li>')
 
 
@@ -198,8 +193,7 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
     incidents = (
         '<section class="band" id="incidents" aria-labelledby="inc-h"><div class="wrap">'
         '<div class="sec-head"><h2 id="inc-h">Incidents</h2>'
-        '<p class="intro">On a timeline, newest first. Each card keeps the date of the event apart '
-        'from the date it became public.</p></div>'
+        '<p class="intro">On a timeline, newest first.</p></div>'
         '<div class="filters" role="search">'
         '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or tag" autocomplete="off"></label>'
         '<label class="sort"><span>Order</span><select id="sort" autocomplete="off"><option value="new">Newest first</option>'
