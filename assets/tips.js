@@ -31,7 +31,13 @@
     words.textContent = el.dataset.tip;
     box.hidden = false;
     el.setAttribute("aria-describedby", "tip");
-    const at = el.getBoundingClientRect();
+    place();
+  }
+
+  function place() {
+    if (!owner) return;
+    const at = owner.getBoundingClientRect();
+    if (at.bottom < 0 || at.top > window.innerHeight) { hide(); return; }
     const size = box.getBoundingClientRect();
     const right = document.documentElement.clientWidth - size.width - 8;
     box.style.left = `${Math.max(8, Math.min(at.left, right))}px`;
@@ -61,6 +67,7 @@
     else if (!box.contains(event.target)) hide();
   });
   document.addEventListener("keydown", event => { if (event.key === "Escape") hide(); });
-  addEventListener("scroll", hide, { passive: true });
-  addEventListener("resize", hide);
+  // Follow the tag: focusing one with the keyboard can scroll the page.
+  addEventListener("scroll", place, { passive: true });
+  addEventListener("resize", place);
 })();
