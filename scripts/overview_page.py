@@ -204,8 +204,8 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
 
     incidents = (
         '<section class="band" id="incidents" aria-labelledby="inc-h"><div class="wrap">'
-        '<div class="sec-head"><h2 id="inc-h">Incidents</h2>'
-        '<p class="intro">On a timeline, newest first.</p></div></div>'
+        '<div class="sec-head"><h2 id="inc-h">Timeline</h2>'
+        '</div></div>'
         f'{wave}<div class="wrap">'
         '<div class="filters" role="search">'
         '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or tag" autocomplete="off"></label>'
