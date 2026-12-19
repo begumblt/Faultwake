@@ -17,7 +17,8 @@ CHECKED_BY = ("person", "ai", "none")
 KEY_SOURCES_MIN, KEY_SOURCES_MAX = 3, 6
 # Groups whose tags are shown on the overview's cards and on the case pages; all are filters.
 CARD_GROUPS = ("setting", "origin", "failureMode", "riskDomain", "impactArea")
-PAGE_GROUPS = (*CARD_GROUPS, "safetyTopic")
+PAGE_GROUPS = ("setting", "origin", "failureMode", "riskDomain", "safetyTopic")   # above the title
+IMPACT_GROUPS = ("impactArea",)   # on the case page, next to who could have been affected
 
 
 def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:

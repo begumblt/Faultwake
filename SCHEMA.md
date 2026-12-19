@@ -22,7 +22,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `eventDate` | string | Optional; a warning when missing. When the incident itself happened, in the record's own words, e.g. `"2 October 2023, at night (San Francisco time)"`. If the record does not date it, say so: `"Not dated: the record does not say when the tests were run"`. Shown next to `disclosureDate` on the case page. |
 | `disclosureDate` | string | Optional; a warning when missing. When and by whom it became public, e.g. `"16 July 2026 (Hugging Face, naming no company); 21 July 2026 (OpenAI)"`. Never merge it with `eventDate`. |
 | `tags` | object | The record's tags, one list per group of `content/taxonomy.json`. See **Tags** below. |
-| `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. |
+| `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. Shown on the case page above the first section, as "Who was watching?" and "Who could have been affected?". |
 | `severity` | object | Optional; a warning when missing. `{ "level": 1-4, "basis": "one or two sentences" }`: how worrying the incident is for catastrophic and existential risk from advanced AI, on the four-level rubric below. It does not rate the harm done to the people involved. Shown on the overview card, on the case page (with `basis`) and as the colour of the card's outline and timeline dot. While the record is a draft the rating is shown as a "draft rating"; the reviewer checks it with the rest of the record. |
 | `summary` | string | One sentence for the timeline card. Shown at the top of the case page only when there is no `lead`. |
 | `lead` | paragraph[] | Optional; a warning when missing. The opening under the title of the case page, usually one paragraph of 3–5 cited sentences: what the system did and to whom; the setting (real use or a controlled evaluation); what it was asked to do and how that differs from what it did; who reported it and when. Say "reportedly" or name the reporter when a claim is not independently established. |
@@ -96,7 +96,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
 
-The cards show the tags of every group except Safety Topic, which only the case pages show.
+The cards show the tags of every group except Safety Topic. Case pages show all of them: Impact Area in the box "Who could have been affected?", the rest above the title.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:
