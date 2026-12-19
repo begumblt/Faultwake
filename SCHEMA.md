@@ -65,7 +65,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 
 ### Tags
 
-`content/taxonomy.json` is the list of tags that exist, with the description readers see. Each record says which of them it has, spelled exactly as on the list. Danger Level is not a tag: it comes from `severity`.
+`content/taxonomy.json` is the list of tags that exist, with the description readers see and an `icon`: the name of a symbol in `assets/tag-icons.svg` (from the open-source set Lucide; its licence is in the file). A new tag needs an icon there, or the build stops. Each record says which of them it has, spelled exactly as on the list. Danger Level is not a tag: it comes from `severity`.
 
 | Group | Per record |
 |---|---|
