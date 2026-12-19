@@ -47,8 +47,8 @@
 .sec-head .intro { margin-top: var(--space-1); }
 
 /* The incident wave (scripts/incident_wave.py), across the whole page like the hero's */
-.iw { --edge: max(12px, calc(50% - var(--content-max) / 2)); position: relative; margin-bottom: var(--space-6); }
-.iw-scroll { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--border) transparent; cursor: grab; }
+.iw { --levels: 104px; position: relative; margin-bottom: var(--space-6); }
+.iw-scroll { margin-left: var(--levels); border-left: 1px solid var(--border); overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--border) transparent; cursor: grab; }
 .iw-scroll.is-dragging { cursor: grabbing; user-select: none; }
 .iw-scroll.is-dragging .iw-point { pointer-events: none; }
 .iw-track { position: relative; min-width: 100%; }
@@ -68,12 +68,13 @@
 .iw-point:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
 .iw-point.is-out { opacity: .16; }
 .iw-levels { position: static; }
-.iw-levels li { position: absolute; z-index: 2; left: var(--edge); margin-left: -8px; transform: translateY(-50%); padding: 1px 8px; border-radius: var(--radius-full);
-  background: color-mix(in srgb, var(--bg) 88%, transparent); font: 500 .75rem/1.6 var(--font-mono); color: var(--muted); pointer-events: none; }
+.iw-levels li { position: absolute; left: 0; width: var(--levels); box-sizing: border-box; padding-right: 12px; text-align: right; transform: translateY(-50%);
+  font: 500 .75rem/1.6 var(--font-mono); color: var(--muted); pointer-events: none; }
 .iw-move { position: absolute; z-index: 3; top: 300px; width: 40px; height: 40px; padding: 0 0 3px; border: 1px solid var(--border); border-radius: 50%;
   background: var(--paper); color: var(--text); font: 500 1.5rem/1 var(--font-text); cursor: pointer; }
 .iw-move[hidden] { display: none; }
-.iw-move[data-move="-1"] { left: var(--edge); } .iw-move[data-move="1"] { right: var(--edge); }
+.iw-move[data-move="-1"] { left: calc(var(--levels) + 12px); } .iw-move[data-move="1"] { right: 12px; }
+@media (max-width: 760px) { .iw { --levels: 78px; } .iw-levels li { padding-right: 8px; font-size: .7rem; } }
 .iw-move:hover { border-color: var(--accent); color: var(--accent); }
 .iw-move:disabled { opacity: .35; cursor: default; }
 .iw-box { text-decoration: none; }
