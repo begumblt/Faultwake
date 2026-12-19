@@ -122,8 +122,7 @@ def check_context(p, context: object, check_paragraph) -> None:
 def check_actors(p, actors: object, source_ids: set[str], check_text) -> None:
     """`check_text(where, value)` is build.py's check for one line of text."""
     if actors is None:
-        # A warning for reviewed records too, until every record has the field.
-        p.warnings.append("actors: missing (who was involved)")
+        p.unfinished("actors: missing (who was involved)")
         return
     if not isinstance(actors, list):
         p.errors.append("actors: must be a list")
