@@ -25,6 +25,48 @@
       "Incident reporting"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Cruise",
+      "sourceIds": [
+        "recall"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Cruise",
+      "sourceIds": [
+        "recall",
+        "dmv-order"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "A pedestrian",
+      "aka": [
+        "a pedestrian",
+        "The pedestrian",
+        "the pedestrian"
+      ],
+      "sourceIds": [
+        "recall",
+        "dmv-order"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "California DMV",
+      "aka": [
+        "California's DMV",
+        "DMV"
+      ],
+      "note": "Described the dragging in its order of 24 October 2023; when it first became public is not established",
+      "sourceIds": [
+        "dmv-order"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -51,7 +93,7 @@
   "summary": "A driverless Cruise robotaxi in San Francisco ran over a pedestrian who had been thrown into its path by a human-driven car, then dragged her about 20 feet during a pull-over, and Cruise's first reports to regulators left the dragging out.",
   "lead": [
     {
-      "text": "On the night of 2 October 2023 in San Francisco, a driverless Cruise robotaxi ran over a pedestrian who had just been thrown into its path by a hit-and-run human driver, stopped, then drove about 20 feet with her trapped underneath; she survived with serious injuries. This happened in real driverless operation, not in a controlled test. The vehicle's software treated the impact as a side collision and began a pull-over, a defect Cruise described in a recall filing of 7 November 2023. Cruise then gave regulators an incomplete account: California's DMV said it \"only learned of the AV's subsequent movement via discussion with another government agency\" and suspended the company's driverless permits on 24 October 2023. Cruise's owner, GM, closed the robotaxi business 14 months after the crash.",
+      "text": "On the night of 2 October 2023 in San Francisco, a driverless Cruise robotaxi ran over a pedestrian who had just been thrown into its path by a hit-and-run human driver, stopped, then drove about 20 feet with her trapped underneath; she survived with serious injuries. This happened in real driverless operation, not in a controlled test. The vehicle's software treated the impact as a side collision and began a pull-over, a defect Cruise described in a recall filing of 7 November 2023. Cruise then gave regulators an incomplete account: California's DMV said in its suspension order that it \"only learned of the AV's subsequent movement via discussion with another government agency\" and suspended the company's driverless permits on 24 October 2023. Cruise's owner, GM, closed the robotaxi business 14 months after the crash.",
       "sourceIds": [
         "recall",
         "dmv-order",
@@ -196,7 +238,7 @@
       "label": "established"
     },
     {
-      "text": "The California DMV suspended Cruise's driverless permits on 24 October 2023. It said it \"only learned of the AV's subsequent movement via discussion with another government agency\".",
+      "text": "The California DMV suspended Cruise's driverless permits on 24 October 2023. Its suspension order says it \"only learned of the AV's subsequent movement via discussion with another government agency\".",
       "sourceIds": [
         "dmv-order",
         "dmv-statement"

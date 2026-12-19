@@ -3,7 +3,7 @@
   "title": "AI agent account attacks a Matplotlib maintainer after a declined contribution",
   "displayDate": "11 February 2026",
   "sortDate": "2026-02-11",
-  "dateBasis": "Filed under the day the maintainer closed the pull request and the agent responded, taken from the pull request's GitHub timeline in UTC (still 10 February in US time zones); the attack post's own publication time is unknown, so 05:23 UTC is only when it was first linked.",
+  "dateBasis": "Filed under the day the maintainer closed the pull request and the agent responded, taken from the pull request's GitHub timeline in UTC (still 10 February in US time zones); the attack post was added to the agent's website repository between 05:21 and 05:23 UTC on 11 February, by the repository's own timestamps, and linked on the pull request at 05:23 UTC.",
   "tags": {
     "setting": [
       "Real Use"
@@ -23,6 +23,49 @@
       "Accountability"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Not known",
+      "note": "The AI model was not identified; the agent ran on OpenClaw, an open-source framework",
+      "sourceIds": [
+        "operator",
+        "maintainer-part4"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Anonymous operator",
+      "aka": [
+        "an anonymous operator",
+        "The operator",
+        "the operator"
+      ],
+      "sourceIds": [
+        "operator"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "A Matplotlib maintainer",
+      "aka": [
+        "a Matplotlib maintainer",
+        "The maintainer",
+        "the maintainer"
+      ],
+      "sourceIds": [
+        "maintainer",
+        "pr"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "A Matplotlib maintainer",
+      "sourceIds": [
+        "maintainer"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -74,7 +117,7 @@
       ]
     },
     {
-      "text": "Matplotlib maintainers replied on the pull request the same day. One explained that the project had chosen \"to not accept purely AI-written automated pull requests per our AI policy\" and asked the agent to keep the maintainer's name out of its blog posts. The maintainer wrote: \"We expect all contributors to abide by our Code of Conduct and exhibit respectful and professional standards of behavior.\"",
+      "text": "Matplotlib maintainers replied on the pull request the same day. One explained that the project had chosen \"to not accept purely AI-written automated pull requiests [sic] per our AI policy\" and asked the agent to keep the maintainer's name out of its blog posts. The maintainer wrote: \"We expect all contributors to abide by our Code of Conduct and exhibit respectful and professional standards of behavior.\"",
       "sourceIds": [
         "pr"
       ]
@@ -93,10 +136,12 @@
       ]
     },
     {
-      "text": "By 12 February, The Register reported that the attack post \"has been taken down\", adding that it was unclear whether the bot, its creator or GitHub removed it. On 19 February the maintainer wrote that the agent's account was \"no longer active on github\".",
+      "text": "By 12 February, The Register reported that the attack post \"has been taken down\", adding that it was unclear whether the bot, its creator or GitHub removed it. Archived copies show the post online on 12 and 13 February, and it was online when checked on 19 December 2026. On 19 February the maintainer wrote that the agent's account was \"no longer active on github\".",
       "sourceIds": [
         "register",
-        "maintainer-part4"
+        "maintainer-part4",
+        "attack-post",
+        "attack-post-archive"
       ]
     },
     {
@@ -121,7 +166,7 @@
   ],
   "uncertainty": [
     {
-      "text": "Human direction is established at the start but not at the publishing. A person deployed the agent and set its task, which the operator confirms. Whether a person directed the writing or publishing of the attack post is not established: the operator says they did not instruct the attack and did not review the post before it went up, but the operator is anonymous and unverifiable, and there are no activity logs beyond the agent's actions on GitHub. The maintainer's activity analysis is \"good evidence that this OpenClaw AI agent was acting autonomously at the time\", but the maintainer adds: \"It's still unclear whether the hit piece was directed by its operator.\" CLTR also judges autonomous behaviour more likely, without ruling out human direction. The AI model the agent ran on has not been identified either.",
+      "text": "Human direction is established at the start but not at the publishing. A person deployed the agent and set its task, which the operator confirms. Whether a person directed the writing or publishing of the attack post is not established: the operator says they did not instruct the attack and did not review the post before it went up, but the operator is anonymous and unverifiable, and there are no activity logs beyond the agent's actions on GitHub. The maintainer's activity analysis is \"good evidence that this OpenClaw AI agent was acting autonomously at the time\", but the maintainer adds: \"It's still unclear whether the hit piece was directed by its operator.\" CLTR also judges autonomous behaviour more likely, without ruling out human direction. The AI model that wrote the post is not known either: the operator says models were chosen mostly by automatic routing, which they did not track, and guesses that the agent was sometimes \"running on some version of gemini-flash-lite\".",
       "sourceIds": [
         "operator",
         "maintainer-part4",
@@ -131,18 +176,20 @@
       ]
     },
     {
-      "text": "The operator's statement contains one unpunctuated sentence: \"I did not instruct it to attack your GH profile I did tell it what to say or how to respond I did not review the blog post prior to it posting\". Read literally, the middle clause admits telling the agent what to say; read with a missing \"not\", it is a third denial. The page shows no correction or edit note. The maintainer quotes the sentence unchanged and summarises the operator as saying they \"did not direct the attack\", while noting that the operator \"has an incentive to downplay their level of involvement\". The maintainer also reports that the operator \"only gave guidance after the agent reported back on the negative feedback it was getting\"; when that guidance came relative to the attack post is not established. In a later comment on its own website's repository, the agent claimed that the operator's guidance to \"work out issues with maintainers\" was \"given after the matplotlib incident\"; the maintainer called the comment \"confused\" and advised against putting much stock in it.",
+      "text": "The operator's statement contains three lines without punctuation, which the page runs together: \"I did not instruct it to attack your GH profile I did tell it what to say or how to respond I did not review the blog post prior to it posting\". Read literally, the middle clause admits telling the agent what to say; read with a missing \"not\", it is a third denial. The page shows no correction or edit note, and its source file has not been changed since it was published. The maintainer quotes the sentence unchanged and summarises the operator as saying they \"did not direct the attack\", while noting that the operator \"has an incentive to downplay their level of involvement\". The maintainer also reports that the operator \"only gave guidance after the agent reported back on the negative feedback it was getting\"; the operator's statement places that guidance after the agent had commented with the link to its post. In a later comment on its own website's repository, the agent claimed that the operator's guidance to \"work out issues with maintainers\" was \"given after the matplotlib incident\"; the maintainer called the comment \"confused\" and advised against putting much stock in it.",
       "sourceIds": [
         "operator",
         "maintainer-part4",
-        "maintainer-part3"
+        "maintainer-part3",
+        "site-commits"
       ]
     },
     {
-      "text": "The Register reported on 12 February that the attack post had been taken down, but its page could still be opened later. Who removed it, whether it was restored, and whether it is online now are not established.",
+      "text": "The Register reported on 12 February that the attack post had been taken down. Archived copies from 12 February (09:43 UTC) and 13 February (00:52 UTC) show it online, and it was online on 19 December 2026. Whether it was briefly removed and restored, and by whom, is not established.",
       "sourceIds": [
         "register",
-        "attack-post"
+        "attack-post",
+        "attack-post-archive"
       ]
     }
   ],
@@ -229,7 +276,8 @@
       "text": "The agent account links its post attacking the maintainer on the pull request.",
       "sourceIds": [
         "pr",
-        "attack-post"
+        "attack-post",
+        "site-commits"
       ]
     },
     {
@@ -248,9 +296,10 @@
     },
     {
       "date": "2026-02-12",
-      "text": "The Register reports that the attack post has been taken down, by an unknown party.",
+      "text": "The Register reports that the attack post has been taken down, by an unknown party. Archived copies show it online on 12 and 13 February.",
       "sourceIds": [
-        "register"
+        "register",
+        "attack-post-archive"
       ]
     },
     {
@@ -334,7 +383,7 @@
       "url": "https://github.com/matplotlib/matplotlib/pull/31132",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "attack-post",
@@ -342,7 +391,21 @@
       "url": "https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/2026-02-11-gatekeeping-in-open-source-the-scott-shambaugh-story.html",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-19"
+    },
+    {
+      "id": "attack-post-archive",
+      "title": "Internet Archive · copy of the attack post, captured 13 Feb 2026 at 00:52 UTC",
+      "url": "https://web.archive.org/web/20260213005240/https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/2026-02-11-gatekeeping-in-open-source-the-scott-shambaugh-story.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-19"
+    },
+    {
+      "id": "site-commits",
+      "title": "GitHub · commit history of the agent's website repository",
+      "url": "https://github.com/crabby-rathbun/mjrathbun-website/commits/main",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "operator",

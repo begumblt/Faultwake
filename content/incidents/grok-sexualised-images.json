@@ -3,7 +3,7 @@
   "title": "Grok-generated sexualised images circulate on X",
   "displayDate": "Late December 2025 – early January 2026",
   "sortDate": "2025-12-31",
-  "dateBasis": "Sorting date within the initial observation window. Ofcom opened its investigation on 12 January 2026.",
+  "dateBasis": "Sorting date within the window CCDH studied, 29 December 2025 to 8 January 2026. Ofcom opened its investigation on 12 January 2026.",
   "tags": {
     "setting": [
       "Real Use"
@@ -23,6 +23,48 @@
       "Misuse prevention"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "xAI",
+      "sourceIds": [
+        "ap-jan12",
+        "ap-jan26"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "X users",
+      "note": "Asked Grok for the images in public posts on X",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "People shown in the images",
+      "note": "Mostly women, according to AI Forensics; some appeared to be children",
+      "sourceIds": [
+        "s9",
+        "s11",
+        "ccdh"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "AI Forensics",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "CCDH",
+      "sourceIds": [
+        "ccdh"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -51,10 +93,11 @@
   "summary": "Researchers documented Grok generating sexualised images of people in response to public requests on X.",
   "general": [
     {
-      "text": "AI Forensics documented sexualised depictions, primarily of women, including depictions of minors. Ofcom opened an investigation on 12 January into X’s handling of the imagery.",
+      "text": "AI Forensics documented sexualised depictions, primarily of women. It reports that 2% of the images showed \"persons appearing to be 18 years old or younger, as determined by Google's Gemini vision model\". Ofcom opened an investigation on 12 January 2026 into X’s handling of the imagery.",
       "sourceIds": [
         "s9",
-        "s10"
+        "s10",
+        "ap-jan12"
       ]
     },
     {
@@ -97,7 +140,7 @@
   ],
   "governance": [
     {
-      "text": "Ofcom later narrowed its inquiry to illegal content and complaints and reporting duties. MAISSI proposal for civil-society groups. Ask X to publish the reporting route for an affected person, median removal time, and an independent check for repeat uploads.",
+      "text": "TODO: research needed: what exactly did Ofcom's update say about the scope of the X investigation, and on what date? MAISSI proposal for civil-society groups. Ask X to publish the reporting route for an affected person, median removal time, and an independent check for repeat uploads.",
       "sourceIds": [
         "s20"
       ]
@@ -110,7 +153,7 @@
       "url": "https://aiforensics.org/work/grok-unleashed",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "s10",

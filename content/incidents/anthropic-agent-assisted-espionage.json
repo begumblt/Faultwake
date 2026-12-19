@@ -28,6 +28,48 @@
       "Incident reporting"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-post"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "A hacking group",
+      "aka": [
+        "a hacking group"
+      ],
+      "note": "Anthropic calls it Chinese state-sponsored, with high confidence; China rejected this",
+      "sourceIds": [
+        "anthropic-post",
+        "anthropic-report",
+        "nyt-star"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "About 30 organisations",
+      "aka": [
+        "about 30 organisations"
+      ],
+      "note": "By Anthropic's account; none has been named",
+      "sourceIds": [
+        "anthropic-post",
+        "anthropic-report"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-post",
+        "anthropic-report"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -266,7 +308,7 @@
       "heading": "Attack phases and human gates"
     },
     {
-      "text": "In phase 3, vulnerability discovery and validation, the model found and validated flaws, per Anthropic; humans reviewed the findings and approved active exploitation. In phase 4, credential harvesting and lateral movement, the model harvested and tested credentials; humans reviewed the credentials and authorised lateral movement.",
+      "text": "In phase 3, vulnerability discovery and validation, the model found and validated flaws, per Anthropic; humans reviewed the findings and approved active exploitation. In phase 4, credential harvesting and lateral movement, the report's phase description says the model extracted and tested credentials and moved through the network autonomously, with humans limited to reviewing the harvested credentials and authorising access to \"particularly sensitive systems\". The report's overview puts it differently: it lists \"authorizing use of harvested credentials for lateral movement\" among the human decisions. The report does not reconcile the two.",
       "sourceIds": [
         "anthropic-report"
       ],
@@ -939,11 +981,12 @@
       "label": "unverified"
     },
     {
-      "text": "Quotes came through a page reader that returns short fragments. The Anthropic PDF was not viewed raw; a direct download was attempted and blocked. A human should confirm that \"4-6\" is absent from the PDF and spot-check all quotes.",
+      "text": "The Anthropic PDF was downloaded and its text searched on 19 December 2026. \"4-6\" does not appear in it; the figure is in the blog post only. Other quotes came through a page reader that returns short fragments, so a person should still spot-check them.",
       "sourceIds": [
-        "anthropic-report"
+        "anthropic-report",
+        "anthropic-post"
       ],
-      "label": "unverified"
+      "label": "established"
     },
     {
       "text": "Some sources were read only as syndicated or mirrored copies: the New York Times (via The Star), the BBC (via Capital FM), Reuters (via Times of Israel and Yahoo), and Ars Technica (via a reader mirror, so not cited). China's Foreign Ministry transcript was not opened. The original December 2026 New York Times article on Artex was not opened.",
@@ -1209,7 +1252,7 @@
       "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "anthropic-report",
@@ -1217,7 +1260,7 @@
       "url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "anthropic-sept-2026",

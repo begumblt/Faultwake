@@ -3,8 +3,8 @@
   "title": "Anthropic reports state-linked researchers using Claude for dual-use biology",
   "displayDate": "10 September 2026 (Anthropic's disclosure)",
   "sortDate": "2026-09-10",
-  "dateBasis": "Filed under 10 September 2026, the date on Anthropic's own report, confirmed on the report PDF's cover and in press accounts; one outlet dates the publication a day later. The activity itself is dated only to a window, December 2025 to August 2026, with two cases placed in May 2026 by press accounts. The biology chapter of the report could not be opened, so case dates rest on press reports.",
-  "eventDate": "December 2025 to August 2026 (the window Anthropic gives for the activity in the whole report; two of the biological cases are placed in May 2026 by press accounts)",
+  "dateBasis": "Filed under 10 September 2026, the date on Anthropic's own report, confirmed on the report PDF's cover and in press accounts; one outlet dates the publication a day later. The report gives a window of December 2025 to August 2026 for all the activity it covers. It places four of the five biological cases in May 2026 and does not date the orthopoxvirus case.",
+  "eventDate": "December 2025 to August 2026 (the window Anthropic gives for the activity in the whole report; it places four of the five biological cases in May 2026)",
   "disclosureDate": "10 September 2026 (Anthropic's own threat report; no outside confirmation of the cases)",
   "tags": {
     "setting": [
@@ -26,11 +26,49 @@
       "Incident reporting"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-report-pdf"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Researchers outside the United States",
+      "aka": [
+        "researchers outside the United States"
+      ],
+      "note": "By Anthropic's account; it withheld their names, institutions and countries",
+      "sourceIds": [
+        "anthropic-report-pdf"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "No one known to be harmed",
+      "note": "Whether any of the proposed experiments was carried out is unknown",
+      "sourceIds": [
+        "anthropic-report-pdf",
+        "ap-pbs",
+        "sciencenews"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-report-pdf"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
-        "text": "Anthropic was watching and could block requests and ban accounts, but Fox News reports that one operator was back within days under new identities. In one case, a platform passed requests that Claude refused to another model with looser safeguards.",
+        "text": "Anthropic was watching and could block requests and ban accounts, but it says one operator regained access within days of a ban. In the same case, a platform passed requests that Claude would refuse to a competitor's model.",
         "sourceIds": [
+          "anthropic-report-pdf",
           "ap-pbs",
           "fox"
         ]
@@ -41,7 +79,8 @@
         "text": "Nobody is known to have been harmed, and Anthropic says its findings do not show that Claude enabled an imminent attack. The possible exposure is to the wider public, because the same research can lead to a vaccine or to a more dangerous pathogen.",
         "sourceIds": [
           "fox",
-          "aljazeera"
+          "aljazeera",
+          "anthropic-report-pdf"
         ]
       }
     ]
@@ -53,7 +92,7 @@
   "summary": "Anthropic reported five cases in which researchers, some linked to state or military institutions, used Claude for dual-use biological work; it says it is not claiming they intended to build weapons, and it named no country, institution or person.",
   "lead": [
     {
-      "text": "On 10 September 2026 Anthropic published a threat report saying that researchers outside the United States, some of them tied to state-associated or military institutions, had used Claude for dual-use biological work, and that its safeguards had been got round by how the requests were framed, by routing through another service and by users returning under new identities after a ban. Press accounts of the report describe five biological cases, among them a grant application for gain-of-function work on chikungunya at a military research institute and several weeks of planning on avian influenza. This was real use reported by the developer, not a controlled test. Anthropic says it is not claiming the researchers intended to build biological weapons and that the findings do not show Claude enabled an imminent attack, and it named no country, institution or person. Almost everything known comes from Anthropic, and the biology chapter of its report could not be opened for this record.",
+      "text": "On 10 September 2026 Anthropic published a threat report saying that researchers outside the United States, some of them tied to state-associated or military institutions, had used Claude for dual-use biological work, and that its safeguards had been got round by how the requests were framed, by routing through another service and by users returning under new identities after a ban. The report describes five biological cases, among them a grant application for gain-of-function work on chikungunya at a military research institute and several weeks of planning on avian influenza. This was real use reported by the developer, not a controlled test. Anthropic says it is not claiming the researchers intended to build biological weapons and that the findings do not show Claude enabled an imminent attack, and it named no country, institution or person. Almost everything known comes from Anthropic.",
       "sourceIds": [
         "anthropic-report-pdf",
         "fox",
@@ -104,36 +143,39 @@
       ]
     },
     {
-      "text": "The report is Anthropic's third on misuse since March 2025, according to the Associated Press. It covers activity the company says it disrupted between December 2025 and August 2026 across seven areas of harm, including cyber operations, influence operations, surveillance and biological misuse. The report page says the misuse cases involved its Haiku, Sonnet and Opus model families, and that none involved its newest models except one case of unauthorised copying of a model's capabilities.",
+      "text": "The report is Anthropic's third on misuse since March 2025, according to the Associated Press. It covers activity the company says it disrupted between December 2025 and August 2026 across seven areas of harm, including cyber operations, influence operations, surveillance and biological misuse. The report says the misuse cases involved Claude Haiku, Sonnet and Opus models, and that none involved \"Claude Fable or Mythos-class models\" except one case of illicit distillation, the unauthorised copying of a model's capabilities.",
       "sourceIds": [
         "ap-pbs",
-        "anthropic-report-page"
+        "anthropic-report-page",
+        "anthropic-report-pdf"
       ],
       "label": "established",
       "heading": "What the report is"
     },
     {
-      "text": "Press accounts agree that the biology chapter describes five cases. TechRepublic lists them as work on chikungunya, avian influenza, orthopoxviruses, venom peptides and toxins. Anthropic named no country, no institution and no person, and in press accounts it did not name the specific agents in every case.",
+      "text": "The report's biology chapter describes five cases: work on chikungunya virus, highly pathogenic avian influenza, orthopoxviruses, venom peptides and toxins. Anthropic says it is \"withholding the names of research institutions, the countries wherein the activity took place, and the specific biological agents or research techniques involved\". It says the people involved are working scientists and that it does not assert they intended harm.",
       "sourceIds": [
+        "anthropic-report-pdf",
         "techrepublic",
-        "fox",
-        "gizmodo"
+        "fox"
       ],
       "label": "reported",
       "heading": "The five cases"
     },
     {
-      "text": "In the case most widely reported, a user sought help writing a grant application for gain-of-function research on chikungunya, a mosquito-borne virus. Gain-of-function means deliberately changing an organism so that it gains a trait, here greater transmissibility and better evasion of immune defences. The proposal appeared to be for a military research institute. Anthropic says it blocked the requests and banned the accounts. Al Jazeera dates this case to May 2026.",
+      "text": "In the case most widely reported, a user sought help writing a grant application for gain-of-function research on chikungunya, a mosquito-borne virus. Gain-of-function means deliberately changing an organism so that it gains a trait, here greater transmissibility and better evasion of immune defences. The proposal appeared to be for a military research institute. Anthropic says its classifier blocked the requests in May 2026 and that it banned the accounts.",
       "sourceIds": [
         "ap-pbs",
         "aljazeera",
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "reported"
     },
     {
-      "text": "Fox News, which gave the fullest account, reports that the people behind that proposal reached Claude through a life-sciences platform that sent traffic through United States infrastructure to get past regional restrictions, and that when Claude refused sensitive requests the platform passed them to a different model with looser safeguards. It also reports that after Anthropic banned the accounts the operator was back within days under new identities, and that editorial help continued. Gizmodo adds that the users relied on a service that does not retain data.",
+      "text": "Anthropic says the request came through a platform serving dozens of life-sciences researchers. The platform sent traffic through United States infrastructure to get past regional blocks, and used a zero data retention service to hide content. Its developer built a fallback that sent requests Claude would refuse to \"a competitor's model\". After the bans the operator \"re-established access within days\", and within weeks was working from subscriptions \"registered to fresh identities\". Claude also gave editorial help on the chikungunya group's research outputs.",
       "sourceIds": [
+        "anthropic-report-pdf",
         "fox",
         "gizmodo"
       ],
@@ -141,35 +183,37 @@
       "heading": "How the safeguards were got round"
     },
     {
-      "text": "In a second case, a researcher spent several weeks using Claude to plan experiments on the adaptation of highly pathogenic avian influenza to mammals and on airborne spread. Science News reports that Anthropic found the case in May 2026, that material shared with the model suggested the group probably had physical access to virus samples, and that the account was banned in May for evading access restrictions. Anthropic says it limited the help to weaker models and largely to study design, data analysis and editing; Common Dreams reports Anthropic describing the help as clerical and from its weakest model class.",
+      "text": "In a second case, a researcher spent several weeks using Claude to plan experiments on the adaptation of highly pathogenic avian influenza to mammals and on airborne spread. Anthropic says it found the case in May 2026, that the researcher reached Claude from an unsupported region, and that material shared with the model suggested the group probably had physical access to such viruses. Its classifiers confined the work to its weakest class of models, Claude Sonnet 4 and Haiku 4.5, and it estimates the help was \"primarily clerical assistance in data analysis, study ideation and design\". Science News reports that the account was banned in May for evading access restrictions; the report does not give a date or reason for this ban.",
       "sourceIds": [
-        "sciencenews",
-        "fox",
-        "commondreams"
+        "anthropic-report-pdf",
+        "sciencenews"
       ],
       "label": "reported"
     },
     {
-      "text": "In a third case, a user linked to a state-associated infectious-disease laboratory drafted a full grant application on orthopoxviruses in about an hour. The safeguards did not stop it, Fox News reports, because the work was framed as weakening the virus rather than strengthening it, while the same knowledge bears on the opposite goal. The remaining two cases concern an atlas of toxin peptides from venomous animals with a pipeline for optimising them, said to be part of a state-supported programme, and the computational redesign of several toxins, in which the user told the model to keep the identities of the toxins vague.",
+      "text": "In a third case, a user drafted a full grant application on orthopoxviruses, for a state-associated infectious-disease laboratory, in about an hour. They used Opus 5 through a reseller relay that served more than a dozen unrelated customers. Anthropic says its classifiers did not block the request because of its \"explicit focus on attenuation\", that is, on weakening the virus, though the same knowledge bears on the opposite goal. The remaining two cases concern an atlas of venom peptides with a pipeline for optimising them, which Anthropic says was part of a state-supported research programme, and the computational redesign of several toxins, in which the user told the model to keep the identities of the toxins vague.",
       "sourceIds": [
+        "anthropic-report-pdf",
         "fox"
       ],
       "label": "reported"
     },
     {
-      "text": "Anthropic also reviewed 30 days of activity tied to what it called adversarial state institutions and found roughly 35 distinct biological research efforts, most of them ordinary civilian science, with some of notable dual-use potential. This figure appears in the Fox News account and was not found in the other coverage opened for this record.",
+      "text": "Anthropic also reviewed 30 days of activity tied to what it called adversarial state institutions. It found \"roughly 35 distinct research efforts, most of them ordinary civilian science, but some with notable dual-use potential\".",
       "sourceIds": [
+        "anthropic-report-pdf",
         "fox"
       ],
       "label": "reported",
       "heading": "The 30-day review"
     },
     {
-      "text": "Anthropic was explicit about what it was not claiming. It said it could not tell whether the work was legitimate or malicious, because the same research can lead to a vaccine or to a more dangerous pathogen, and that it erred on the side of caution. Its head of threat intelligence told Al Jazeera: \"What we don't know is if the research was meant to be weaponised.\" Fox News reports the company saying the findings do not show that Claude has enabled an imminent biological attack. Common Dreams reports Anthropic saying it found no concrete instance of a scientist using its tools for a harmful purpose and closed the accounts out of caution.",
+      "text": "Anthropic was explicit about what it was not claiming. It said it could not tell whether the work was legitimate or malicious, because the same research can lead to a vaccine or to a more dangerous pathogen, and that it erred on the side of caution. Its head of threat intelligence told The New York Times, as Al Jazeera reports: \"What we don't know is if the research was meant to be weaponised.\" The report says it takes the cases \"as evidence not of the imminence of biological threats currently uplifted by Claude\", but of significant dual-use research linked to state actors of concern. Common Dreams reports Anthropic saying it found no concrete instance of a scientist using its tools for a harmful purpose and closed the accounts out of caution.",
       "sourceIds": [
         "aljazeera",
         "fox",
-        "commondreams"
+        "commondreams",
+        "anthropic-report-pdf"
       ],
       "label": "reported",
       "heading": "What Anthropic did not claim"
@@ -200,7 +244,7 @@
       "heading": "What outside specialists said"
     },
     {
-      "text": "Others focused on who decides. A former Pentagon official now at the Council on Strategic Risks, who reviewed the report before release, said access to such models should be limited to trusted researchers. A computer scientist at Cornell University told the Associated Press that it is uncomfortable for companies to make value judgments at societal scale without democratic or deliberative oversight. A member of the US House of Representatives said that at present governments are counting on AI companies to block weapons of mass destruction voluntarily.",
+      "text": "Others focused on who decides. Andrew Weber of the Council on Strategic Risks, who reviewed the report before its release, told The New York Times that access to such models should be limited to trusted researchers, as Al Jazeera reports. A computer scientist at Cornell University told the Associated Press that it is uncomfortable for companies to make value judgments at societal scale without democratic or deliberative oversight. A member of the US House of Representatives said that at present governments are counting on AI companies to block weapons of mass destruction voluntarily.",
       "sourceIds": [
         "aljazeera",
         "ap-pbs",
@@ -248,20 +292,19 @@
       "heading": "The model's contribution"
     },
     {
-      "text": "Which countries, institutions and agents were involved is not public. Press accounts say Anthropic withheld them. We could not confirm from the report itself what was withheld and what was merely absent from the press accounts, because the report's biology chapter could not be opened.",
+      "text": "Which countries and institutions were involved is not public. Anthropic says it withheld them deliberately, along with the specific biological agents and research techniques.",
       "sourceIds": [
-        "techrepublic",
-        "fox"
+        "anthropic-report-pdf"
       ],
       "label": "reported",
       "heading": "What was withheld"
     },
     {
-      "text": "The 30-day figure of about 35 biological research efforts was found in one outlet only. The name of the life-sciences platform, the identity of the model with looser safeguards, and whether that model's developer was told, are all absent from the coverage opened.",
+      "text": "The report does not name the life-sciences platform or the competitor's model that received refused requests. Anthropic says it shared its findings with \"affected AI labs and government authorities\", without saying whether that included the developer of that model.",
       "sourceIds": [
-        "fox"
+        "anthropic-report-pdf"
       ],
-      "label": "unverified"
+      "label": "reported"
     },
     {
       "text": "Whether any government acted on the report is unknown. The only official reaction found is a research brief for Congress that cites it. Asked about AI on the day of the report, the US president said he had no concerns that AI could lead to human extinction, according to Al Jazeera.",
@@ -282,14 +325,17 @@
       "heading": "What the safeguard is"
     },
     {
-      "text": "A classifier sees text, not people. It can judge whether a request looks dangerous; it cannot judge who is asking, what institution they work for, or what the answer will be used for. Every failure described in the report's biology chapter, as reported, turns on that gap.",
-      "sourceIds": [],
+      "text": "A classifier sees text, not people. It can judge whether a request looks dangerous; it cannot judge who is asking, what institution they work for, or what the answer will be used for. Anthropic's report reaches a similar conclusion: where a user's intent cannot be reliably identified, \"a classifier cannot simultaneously enable benefit and prevent harm\".",
+      "sourceIds": [
+        "anthropic-report-pdf"
+      ],
       "label": "inferred"
     },
     {
       "text": "Framing. Anthropic says its safeguards blocked the clearest attempts involving enhanced pandemic pathogens but were less effective when the work was presented as medical, defensive or therapeutic. In the orthopoxvirus case the request passed because the stated aim was to weaken the virus, while the underlying knowledge bears equally on the opposite aim.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "reported",
       "heading": "The four failure modes reported"
@@ -297,7 +343,8 @@
     {
       "text": "Routing. In the chikungunya case the users reached Claude through a life-sciences platform, and refused requests were passed on to a model with looser safeguards. A refusal by one developer therefore did not end the request; it moved it. No single developer sees the whole of such a chain.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "reported"
     },
@@ -306,14 +353,16 @@
       "sourceIds": [
         "fox",
         "gizmodo",
-        "sciencenews"
+        "sciencenews",
+        "anthropic-report-pdf"
       ],
       "label": "reported"
     },
     {
       "text": "Re-registration. After the accounts behind the chikungunya proposal were banned, the operator had access again within days under new identities. A ban removes an account, not a user.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "reported"
     },
@@ -396,14 +445,16 @@
       "text": "Dual-use work has two honest descriptions, and the benign one passes. The orthopoxvirus case went through because it was framed as weakening a virus. No published method distinguishes the two descriptions of the same experiment, and the Nuclear Threat Initiative's 2026 scan reports that safeguards also often restrict benevolent use.",
       "sourceIds": [
         "fox",
-        "nti-horizon"
+        "nti-horizon",
+        "anthropic-report-pdf"
       ],
       "heading": "Benign framing defeats the filter"
     },
     {
       "text": "One developer's refusal is not a refusal. In the reported chikungunya case a platform forwarded refused requests to a model with weaker safeguards. There is no mechanism by which a refusal, or a ban, propagates across developers, and no public record of what the weaker model's developer was told.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "heading": "No shared refusal across developers"
     },
@@ -411,7 +462,8 @@
       "text": "Account bans are weak against re-registration, as the same operator's return under new identities within days shows. Regional restrictions are weak against routing and concealment, which were used in at least two of the five cases.",
       "sourceIds": [
         "fox",
-        "sciencenews"
+        "sciencenews",
+        "anthropic-report-pdf"
       ],
       "heading": "Bans and regional controls are easy to reset"
     },
@@ -657,7 +709,7 @@
       ]
     },
     {
-      "text": "A reading order for this case: the press accounts of the five cases, then Science News for the specialists' reaction, then Anthropic's verification programme announcement to see what the company did about it, then the Nuclear Threat Initiative's horizon scan for the wider picture. Anthropic's own report chapter should be read first by anyone who can open it; we could not.",
+      "text": "A reading order for this case: the biology chapter of Anthropic's report, from page 129 of the PDF, then Science News for the specialists' reaction, then Anthropic's verification programme announcement to see what the company did about it, then the Nuclear Threat Initiative's horizon scan for the wider picture. The Fox News account is the fullest press summary.",
       "sourceIds": [
         "fox",
         "sciencenews",
@@ -758,7 +810,8 @@
     {
       "text": "Export controls and regional access rules were part of this case rather than part of its solution: the restrictions existed and were routed around. Nothing in the governance record opened for this project addresses a user in one jurisdiction reaching a model through a platform in another.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "inferred"
     },
@@ -812,7 +865,8 @@
     {
       "text": "If you work for a company that buys model access for scientific work, ask your provider three questions: what verification stands behind your organisation's access, what happens to a request your provider refuses, and whether any third-party platform in your chain forwards refused requests elsewhere. The third question is the one this case turned on.",
       "sourceIds": [
-        "fox"
+        "fox",
+        "anthropic-report-pdf"
       ],
       "label": "inferred"
     },
@@ -832,17 +886,15 @@
       "heading": "How claims are graded"
     },
     {
-      "text": "The central limitation of this record. The biology chapter of Anthropic's report was not read. The report page and the report PDF were both opened, but the page reader returned only the first 120,000 characters of each, which ends inside the influence-operations chapter; the biology chapter is listed in the table of contents as section 05, at page 129 of the PDF. Direct download of the PDF was blocked by this session's network settings, from both the original link and the asset link. Every detail of the five cases in this record therefore comes from press accounts of a document we could not read.",
+      "text": "The biology chapter of Anthropic's report was read on 19 December 2026 from a direct download, pages 129 to 138 of the PDF, and the five cases in this record were checked against it. Earlier drafts relied on press accounts because the chapter could not be opened. The report is still the only original source for the cases, and nobody outside Anthropic has confirmed them.",
       "sourceIds": [
-        "anthropic-report-page",
-        "anthropic-report-pdf",
-        "anthropic-report-cdn"
+        "anthropic-report-pdf"
       ],
-      "label": "unverified",
-      "heading": "What could not be opened"
+      "label": "established",
+      "heading": "How the report was read"
     },
     {
-      "text": "What we did confirm on Anthropic's own pages: the report's title, its publication date of 10 September 2026, its eight-month activity window from December 2025 to August 2026, its seven harm areas including biological misuse, the presence of a biological misuse chapter, and the statement that the misuse cases involved the Haiku, Sonnet and Opus families and none of the newest models except one case of unauthorised capability copying.",
+      "text": "What we did confirm on Anthropic's own pages: the report's title, its publication date of 10 September 2026, its eight-month activity window from December 2025 to August 2026, its seven harm areas including biological misuse, the presence of a biological misuse chapter, and the statement that the misuse cases involved the Haiku, Sonnet and Opus families and none of the Claude Fable or Mythos-class models except one case of illicit distillation.",
       "sourceIds": [
         "anthropic-report-page",
         "anthropic-report-pdf"
@@ -854,16 +906,19 @@
       "sourceIds": [
         "fox",
         "techrepublic",
-        "ap-pbs"
+        "ap-pbs",
+        "anthropic-report-pdf"
       ],
       "label": "reported"
     },
     {
-      "text": "Claims that rest on a single outlet. The 30-day review figure of about 35 efforts, the routing of refused requests to a model with looser safeguards, the return of a banned operator under new identities within days, and the detail that the orthopoxvirus application passed because it was framed as attenuation all come from the Fox News account and were not found in the other coverage opened. The Fox News story was read through its print version, so we cannot confirm that the standard link carries identical text.",
+      "text": "Details that earlier rested on Fox News alone are now confirmed in Anthropic's report: the 30-day review figure of about 35 efforts, the routing of refused requests to another model, the operator's return within days of a ban, and the orthopoxvirus application passing because of its focus on attenuation. One detail still rests on a single outlet, Science News: that the avian influenza account was banned in May for evading access restrictions.",
       "sourceIds": [
-        "fox"
+        "anthropic-report-pdf",
+        "fox",
+        "sciencenews"
       ],
-      "label": "unverified"
+      "label": "reported"
     },
     {
       "text": "Claims confirmed by more than one party. That the report describes biological cases and that accounts were banned: the Associated Press, Al Jazeera, TechRepublic, Gizmodo and Common Dreams. That the cases concern chikungunya, avian influenza, orthopoxviruses, venom peptides and toxins: TechRepublic and Fox News. That countries, institutions and people were withheld: TechRepublic and Fox News. That Anthropic could not determine intent: Al Jazeera, TechRepublic and the Congressional Research Service. That older models were below the threshold for meaningful help and newer ones can no longer be assured: the Associated Press and TechRepublic.",
@@ -879,7 +934,7 @@
       "label": "established"
     },
     {
-      "text": "Where coverage conflicts. Anthropic's own listing and PDF date the report 10 September 2026; Al Jazeera and some wire copies carry 11 September, and Gizmodo notes the same discrepancy. Fox News reports that the venom peptide work was part of a state-supported programme while Gizmodo reports the same case without that framing. Common Dreams, citing NBC News, says the five cases involved researchers who appeared linked to a government or military in a restricted country or who hid their location; Fox News attributes state or military links to only some of the cases. The NBC News report itself was not opened.",
+      "text": "Where coverage conflicts. Anthropic's own listing and PDF date the report 10 September 2026; Al Jazeera and some wire copies carry 11 September, and Gizmodo notes the same discrepancy. Fox News reports that the venom peptide work was part of a state-supported programme, which Anthropic's report confirms; Gizmodo reports the case without that detail. Common Dreams, citing NBC News, says the five cases involved researchers who appeared linked to a government or military in a restricted country or who hid their location; Fox News attributes state or military links to only some of the cases. The NBC News report itself was not opened.",
       "sourceIds": [
         "anthropic-report-pdf",
         "aljazeera",
@@ -907,7 +962,7 @@
       "heading": "Sceptical readings"
     },
     {
-      "text": "Sources in the list that were not opened: the original and asset links to the report PDF beyond their first 120,000 characters, the White House nucleic acid synthesis screening policy document, the Senate biosecurity bill text, the National Institutes of Health implementation notice for the 2025 executive order, Anthropic's ASL-3 safeguards report, OpenAI's GPT-5 system card, the two Frontier Model Forum documents, and Anthropic's support page on its verification programme. Nothing in this record rests on them alone except where the text says so.",
+      "text": "Sources in the list that were not opened: the original link to the report PDF (the report was read from Anthropic's asset link), the White House nucleic acid synthesis screening policy document, the Senate biosecurity bill text, the National Institutes of Health implementation notice for the 2025 executive order, Anthropic's ASL-3 safeguards report, OpenAI's GPT-5 system card, the two Frontier Model Forum documents, and Anthropic's support page on its verification programme. Nothing in this record rests on them alone except where the text says so.",
       "sourceIds": [
         "anthropic-report-cdn",
         "nstm6",
@@ -923,7 +978,7 @@
       "heading": "Sources not opened"
     },
     {
-      "text": "Attempts that failed. The Axios article of 11 September 2026 on AI and biological research would not load. The White House screening policy PDF could not be summarised by the page reader, which declined the request, so that policy is reported here through the Nuclear Threat Initiative and the Congressional Research Service. Direct downloads of Anthropic's report were refused by the network proxy.",
+      "text": "Attempts that failed. The Axios article of 11 September 2026 on AI and biological research would not load. The White House screening policy PDF could not be summarised by the page reader, which declined the request, so that policy is reported here through the Nuclear Threat Initiative and the Congressional Research Service. Direct downloads of Anthropic's report were refused at first; a later one worked.",
       "sourceIds": [
         "nti-dna",
         "crs",
@@ -957,7 +1012,7 @@
       "heading": "For the reviewers"
     },
     {
-      "text": "A reviewer with access to the full report should check four things against the biology chapter: the number of cases, the 30-day review figure, the exact wording on weapons intent and on an imminent attack, and what the report itself says was withheld. Those four carry most of this record.",
+      "text": "Four points carry most of this record, and each was checked against the biology chapter on 19 December 2026: the number of cases (five), the 30-day review figure (roughly 35 research efforts), the wording on intent and on an imminent attack, and what Anthropic says it withheld. A person should still confirm them in the PDF.",
       "sourceIds": [
         "anthropic-report-pdf"
       ]
@@ -1008,9 +1063,10 @@
       "date": "2025-12",
       "displayDate": "December 2025",
       "kind": "event",
-      "text": "Start of the activity window Anthropic gives for the whole report. The biological cases are not individually dated in the coverage opened, apart from two placed in May 2026.",
+      "text": "Start of the activity window Anthropic gives for the whole report. It places four of the five biological cases in May 2026.",
       "sourceIds": [
-        "anthropic-report-page"
+        "anthropic-report-page",
+        "anthropic-report-pdf"
       ]
     },
     {
@@ -1026,10 +1082,10 @@
       "date": "2026-05",
       "displayDate": "May 2026",
       "kind": "event",
-      "text": "Anthropic detects the chikungunya grant application, said to be for a military research institute, and the avian influenza planning, and bans the accounts; the avian influenza ban is for evading access restrictions. Both dates come from press accounts.",
+      "text": "Anthropic's classifier blocks the chikungunya grant application, intended for a military research institute, and it bans the associated accounts after an investigation. It also finds the avian influenza planning, and bans the accounts in the venom and toxin cases for breaking its supported-regions policy.",
       "sourceIds": [
-        "aljazeera",
-        "sciencenews"
+        "anthropic-report-pdf",
+        "aljazeera"
       ]
     },
     {
@@ -1061,7 +1117,7 @@
     {
       "date": "2026-09-10",
       "kind": "disclosure",
-      "text": "Anthropic publishes its September 2026 misuse report, including a biological misuse chapter that press accounts describe as five cases, with no country, institution or person named.",
+      "text": "Anthropic publishes its September 2026 misuse report, including a biological misuse chapter that describes five cases, with no country, institution or person named.",
       "sourceIds": [
         "anthropic-report-pdf",
         "fox",
@@ -1087,7 +1143,7 @@
     {
       "date": "2026-09-11",
       "kind": "disclosure",
-      "text": "Wire and technology coverage follows. Anthropic's head of threat intelligence says what the company does not know is whether the research was meant to be weaponised. A former Pentagon official who reviewed the report before release calls for access to such models to be limited to trusted researchers.",
+      "text": "Wire and technology coverage follows. Anthropic's head of threat intelligence says what the company does not know is whether the research was meant to be weaponised. Andrew Weber of the Council on Strategic Risks, who reviewed the report before release, calls for access to such models to be limited to trusted researchers.",
       "sourceIds": [
         "ap-pbs",
         "aljazeera",
@@ -1144,14 +1200,6 @@
       "sourceIds": [
         "bwc"
       ]
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "context",
-      "text": "This record is drafted. The biology chapter of Anthropic's report has still not been readable through the tools available for it.",
-      "sourceIds": [
-        "anthropic-report-pdf"
-      ]
     }
   ],
   "sources": [
@@ -1168,7 +1216,7 @@
       "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "anthropic-report-cdn",
@@ -1198,7 +1246,7 @@
       "url": "https://www.aljazeera.com/news/2026/9/11/anthropic-warns-of-bids-to-use-ai-to-build-biological-weapons",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-10"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "techrepublic",
@@ -1219,7 +1267,7 @@
       "title": "Common Dreams · report with a member of Congress on voluntary blocking, 10 September 2026",
       "url": "https://www.commondreams.org/news/anthropic-bioweapons",
       "checkedBy": "ai",
-      "checkedOn": "2026-12-10"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "sciencenews",
