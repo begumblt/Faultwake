@@ -130,6 +130,7 @@
 .fopt input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--accent); outline: none; }
 .fopt-name { display: block; font-weight: 600; line-height: 1.5; }
 .fopt-name .sev-bars { margin-right: 9px; }
+.fopt-name .tag-icon { width: 17px; height: 17px; margin-right: 8px; vertical-align: -3px; color: var(--accent); }
 .fopt-desc { display: block; font-size: .88rem; line-height: 1.5; color: var(--muted); }
 .fopt-n { font: 500 .85rem/1.75 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
 .fopt.is-zero .fopt-name, .fopt.is-zero .fopt-n { opacity: .55; }

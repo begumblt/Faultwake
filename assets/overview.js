@@ -90,12 +90,15 @@
         pick.type = "button";
         pick.className = "pick";
         // Danger levels are plain words ("High"), so the chip names the filter too.
-        pick.textContent = (g.key === "danger" ? "Danger: " : "") + b.dataset.name;
+        const label = (g.key === "danger" ? "Danger: " : "") + b.dataset.name;
+        pick.textContent = label;
+        const icon = b.closest(".fopt").querySelector(".tag-icon");
+        if (icon) pick.prepend(icon.cloneNode(true));
         const x = document.createElement("span");
         x.setAttribute("aria-hidden", "true");
         x.textContent = "✕";
         pick.append(x);
-        pick.setAttribute("aria-label", `Remove ${pick.firstChild.textContent}`);
+        pick.setAttribute("aria-label", `Remove ${label}`);
         pick.addEventListener("click", () => {
           const at = Array.from(chosen.children).indexOf(pick);
           b.checked = false;
