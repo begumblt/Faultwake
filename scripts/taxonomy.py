@@ -14,8 +14,9 @@ TAXONOMY_FILE = Path(__file__).resolve().parent.parent / "content" / "taxonomy.j
 CONTEXT_PARTS = ("oversight", "exposure")
 CHECKED_BY = ("person", "ai", "none")
 KEY_SOURCES_MIN, KEY_SOURCES_MAX = 3, 6
-# Groups whose tags are shown on the cards and case pages; the others are filters only.
-SHOWN_GROUPS = ("failureMode", "riskDomain", "safetyTopic")
+# Groups whose tags are shown on the overview's cards and on the case pages; all are filters.
+CARD_GROUPS = ("setting", "failureMode", "riskDomain")
+PAGE_GROUPS = (*CARD_GROUPS, "safetyTopic")
 
 
 def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
@@ -40,13 +41,13 @@ def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
     return groups
 
 
-def shown_tags(record: dict, groups: list[dict]) -> list[str]:
-    """The tags shown on a card, in the order of the filters and of the options in each,
+def shown_tags(record: dict, groups: list[dict], shown: tuple[str, ...]) -> list[str]:
+    """The record's tags from the groups in `shown`, in the order of the filters and of the options in each,
     whatever order the record lists them in."""
     tags = record.get("tags")
     if not isinstance(tags, dict):  # reported by check_tags
         return []
-    return [t["name"] for g in groups if g["id"] in SHOWN_GROUPS
+    return [t["name"] for g in groups if g["id"] in shown
             for t in g["tags"] if t["name"] in (tags.get(g["id"]) or [])]
 
 
