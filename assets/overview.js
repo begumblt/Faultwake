@@ -31,7 +31,9 @@
   // Search also finds tags that the card does not show.
   const names = new Map();
   groups.forEach(g => g.boxes.forEach(b => names.set(`${g.key}:${b.value}`, b.dataset.name)));
+  const onWave = new Map(Array.from(document.querySelectorAll(".iw-point"), p => [p.dataset.slug, p]));
   cases.forEach(c => {
+    c.point = onWave.get(c.li.dataset.slug);
     c.words = (c.li.textContent + " " + Array.from(c.match, m => names.get(m) || "").join(" ")).toLowerCase();
   });
 
@@ -65,6 +67,7 @@
       c.found = !needle || c.words.includes(needle);
       c.fails = groups.filter((g, i) => wants[i].length && !wants[i].some(w => c.match.has(w)));
       c.li.hidden = !c.found || c.fails.length > 0;
+      if (c.point) c.point.classList.toggle("is-out", c.li.hidden);
     });
     years.forEach(y => { y.hidden = !y.querySelector(".inc:not([hidden])"); });
 
