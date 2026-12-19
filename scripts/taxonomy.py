@@ -14,8 +14,8 @@ TAXONOMY_FILE = Path(__file__).resolve().parent.parent / "content" / "taxonomy.j
 CONTEXT_PARTS = ("oversight", "exposure")
 CHECKED_BY = ("person", "ai", "none")
 KEY_SOURCES_MIN, KEY_SOURCES_MAX = 3, 6
-# Groups shown as a record's flat tag list until the overview has its own filter groups.
-FLAT_GROUPS = ("failureMode", "riskDomain", "safetyTopic")
+# Groups whose tags are shown on the cards and case pages; the others are filters only.
+SHOWN_GROUPS = ("failureMode", "riskDomain", "safetyTopic")
 
 
 def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
@@ -40,16 +40,14 @@ def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
     return groups
 
 
-def is_old_format(record: dict) -> bool:
-    """`fields` and no `tags`: not converted yet. Goes away once every record has `tags`."""
-    return "tags" not in record and "fields" in record
-
-
-def flat_tags(record: dict, groups: list[dict]) -> list[str]:
+def shown_tags(record: dict, groups: list[dict]) -> list[str]:
     """The tags shown on a card, in the order of the filters and of the options in each,
     whatever order the record lists them in."""
-    return [t["name"] for g in groups if g["id"] in FLAT_GROUPS
-            for t in g["tags"] if t["name"] in (record["tags"].get(g["id"]) or [])]
+    tags = record.get("tags")
+    if not isinstance(tags, dict):  # reported by check_tags
+        return []
+    return [t["name"] for g in groups if g["id"] in SHOWN_GROUPS
+            for t in g["tags"] if t["name"] in (tags.get(g["id"]) or [])]
 
 
 def _is_day(value: object) -> bool:

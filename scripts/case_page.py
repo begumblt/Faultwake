@@ -264,10 +264,7 @@ TAG_INFO = {t["name"]: (g["name"], t["description"]) for g in load_taxonomy() fo
 
 
 def tag_pill(name: str) -> str:
-    """A tag; its description is a tooltip (assets/tips.js). A tag that is not in the taxonomy
-    (records in the old format) is plain text."""
-    if name not in TAG_INFO:
-        return f'<span class="tag">{text(name)}</span>'
+    """A tag; its description is a tooltip (assets/tips.js)."""
     group, description = TAG_INFO[name]
     return (f'<button type="button" class="tag" data-tip="{escape(description)}"'
             f' data-tip-group="{escape(group)}">{text(name)}</button>')
@@ -703,7 +700,7 @@ def render_case(record) -> str:
         draft_note = '<span class="draft-note">Soon to be human reviewed' + (
             f' · {todos} open TODO{"s" if todos != 1 else ""} {todo_mark("unfinished")}'
             if todos else "") + "</span>"
-    tags = "".join(tag_pill(f) for f in record["fields"])
+    tags = "".join(tag_pill(f) for f in record["shownTags"])
     basis = (f'<details class="basis"><summary>Why this date</summary>'
              f'<p>{text(record["dateBasis"])}</p></details>' if record.get("dateBasis") else "")
     title = escape(record["title"])

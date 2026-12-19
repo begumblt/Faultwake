@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from incident_timeline import validate_timeline  # noqa: E402
 from taxonomy import (  # noqa: E402
-    check_context, check_key_sources, check_tags, flat_tags, is_old_format, load_taxonomy)
+    check_context, check_key_sources, check_tags, load_taxonomy, shown_tags)
 from text_marks import text as tx  # noqa: E402  (escape + mark TODO)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,7 +54,7 @@ LABELS = {
 }
 KNOWN_FIELDS = {
     "slug", "title", "displayDate", "sortDate", "dateBasis", "eventDate", "disclosureDate",
-    "fields", "tags", "context", "severity", "summary",
+    "tags", "context", "severity", "summary",
     *PARAGRAPH_LISTS, "timeline", "sources", "reviewedOn", "evidenceUpdatedOn", "status",
 }
 PUBLISHED_STATUS = "reviewed"
@@ -170,17 +170,7 @@ def validate(record: dict, path: Path, groups: list[dict] | None = None) -> tupl
     except (ValueError, TypeError):
         p.errors.append("sortDate: must be YYYY, YYYY-MM or YYYY-MM-DD")
 
-    old_format = is_old_format(record)
-    if old_format:
-        p.warnings.append("old format: replace `fields` with `tags`, and add `context` and key sources (SCHEMA.md)")
-        fields = record["fields"]
-        if (not isinstance(fields, list) or not fields
-                or not all(isinstance(f, str) and f.strip() for f in fields)):
-            p.errors.append("fields: must be a non-empty list of strings")
-    else:
-        check_tags(p, record.get("tags"), groups)
-        if "fields" in record:
-            p.warnings.append("fields: no longer used next to `tags`, remove it")
+    check_tags(p, record.get("tags"), groups)
 
     if status not in STATUSES:
         p.errors.append(f"status: must be one of {STATUSES}")
@@ -225,10 +215,9 @@ def validate(record: dict, path: Path, groups: list[dict] | None = None) -> tupl
         elif not isinstance(url, str) or not re.match(r"^https?://\S+$", url):
             p.errors.append(f"{where}.url: must be an http(s) URL")
 
-    if not old_format:
-        check_key_sources(p, sources)
-        check_context(p, record.get("context"),
-                      lambda where, para: _check_paragraph(p, where, para, source_ids, research=False))
+    check_key_sources(p, sources)
+    check_context(p, record.get("context"),
+                  lambda where, para: _check_paragraph(p, where, para, source_ids, research=False))
 
     # Paragraph lists
     for sec in PARAGRAPH_LISTS:
@@ -315,8 +304,7 @@ def load_records(include_drafts: bool) -> list[dict]:
         if errors and publish:
             failed = True
         elif publish and not errors:
-            if not is_old_format(record):  # the overview and case page still read `fields`
-                record["fields"] = flat_tags(record, groups) if isinstance(record.get("tags"), dict) else []
+            record["shownTags"] = shown_tags(record, groups)
             published.append(record)
         elif not publish:
             skipped.append(f"{path.stem} ({record.get('status')})")

@@ -70,7 +70,7 @@ def filter_groups() -> list[dict]:
 
 
 def filter_values(r: dict) -> set[str]:
-    """What a record matches, as 'key:value'. A record in the old format has only its danger level."""
+    """What a record matches, as 'key:value'."""
     found = {f'danger:{r["severity"]["level"]}'} if r.get("severity") else set()
     for group, tags in (r.get("tags") or {}).items():
         found |= {f"{url_name(group)}:{url_name(t)}" for t in tags or []}
@@ -105,7 +105,7 @@ def render_filters(records: list[dict]) -> str:
 def render_card(r: dict, published_status: str) -> str:
     case = f'cases/{escape(r["slug"])}/'
     draft = "" if r["status"] == published_status else '<span class="draft-note">Soon to be human reviewed</span>'
-    tags = "".join(tag_pill(f) for f in r["fields"])
+    tags = "".join(tag_pill(f) for f in r["shownTags"])
     views = "".join(f'<a href="{case}#{anchor}">{escape(label)}</a>'
                     for label, anchor in VIEWS if r.get(anchor))
     return (

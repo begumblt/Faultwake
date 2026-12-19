@@ -21,7 +21,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `dateBasis` | string | One line on why the incident is filed under this date and how it was established, e.g. `"Date r/ChangeMyView moderators disclosed the experiment; the AI-generated comments were posted earlier."` Note anything undated or uncertain here. Other key dates belong in `timeline`, not here. |
 | `eventDate` | string | Optional; a warning when missing. When the incident itself happened, in the record's own words, e.g. `"2 October 2023, at night (San Francisco time)"`. If the record does not date it, say so: `"Not dated: the record does not say when the tests were run"`. Shown next to `disclosureDate` on the overview and the case page. |
 | `disclosureDate` | string | Optional; a warning when missing. When and by whom it became public, e.g. `"16 July 2026 (Hugging Face, naming no company); 21 July 2026 (OpenAI)"`. Never merge it with `eventDate`. |
-| `tags` | object | The record's tags, one list per group of `content/taxonomy.json`. See **Tags** below. Replaces `fields`. |
+| `tags` | object | The record's tags, one list per group of `content/taxonomy.json`. See **Tags** below. |
 | `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. |
 | `severity` | object | Optional; a warning when missing. `{ "level": 1-4, "basis": "one or two sentences" }`: how worrying the incident is for catastrophic and existential risk from advanced AI, on the four-level rubric below. It does not rate the harm done to the people involved. Shown on the overview card, on the case page (with `basis`) and as the colour of the card's timeline dot. While the record is a draft the rating is shown as a "draft rating"; the reviewer checks it with the rest of the record. |
 | `summary` | string | One sentence for the timeline card. Shown at the top of the case page only when there is no `lead`. |
@@ -96,7 +96,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
 
-**Old format.** A record that still has `fields` and no `tags` only gets a warning, so that the site keeps building while the records are converted; none of the checks above apply to it. This goes away once all records have `tags`. Until the overview has its own filter groups, it and the case page show the Failure Mode, Risk Domain and Safety Topic tags where they showed `fields`.
+The cards and case pages show the Failure Mode, Risk Domain and Safety Topic tags; the other groups are filters only.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:
