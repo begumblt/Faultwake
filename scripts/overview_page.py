@@ -7,7 +7,7 @@ shared header and footer. Parts, top to bottom:
 
 - hero: the site's title and intro (content/site.json) above a full-width signal wave;
 - figures: counts taken from the records;
-- incidents: search, order and one filter per tag group (content/taxonomy.json) plus
+- incidents: the incident wave (incident_wave.py), then search, order and one filter per tag group (content/taxonomy.json) plus
   Danger Level (the record's `severity`), then the incidents on a vertical timeline,
   grouped by year, each a short card outlined in its danger colour that links to the case page;
 - how we check: the four verification labels, the event/disclosure rule and the
@@ -27,6 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from case_page import LABELS, SEVERITY, next_band, review_notice, severity_bars, severity_meter, tag_pill, text, wave_svg  # noqa: E402
 from incident_timeline import date_key  # noqa: E402
+from incident_wave import render_wave  # noqa: E402
 from taxonomy import load_taxonomy  # noqa: E402
 
 DEFAULT_TITLE = "Real AI incidents, documented for people who want to fix them"
@@ -34,10 +35,9 @@ DEFAULT_INTRO = ("Each record follows one incident from the event to its disclos
                  "is sourced and marked by how well it is established.")
 
 
-def card_date(r: dict) -> str:
-    """The filed-under date without its note in brackets. A date that is a disclosure or a
-    publication keeps that word, so it does not read as the day it happened; the full wording
-    is the tooltip."""
+def short_date(r: dict) -> tuple[str, str]:
+    """The filed-under date without its note in brackets, and that note. A date that is a
+    disclosure or a publication keeps that word, so it does not read as the day it happened."""
     full = r["displayDate"]
     m = re.fullmatch(r"(.+?)\s*\((.+)\)", full)
     date, note = m.groups() if m else (full, "")
@@ -45,6 +45,13 @@ def card_date(r: dict) -> str:
         date = f"Disclosed {date}"
     elif re.search(r"\b(publication|posted|advisory)\b", note):
         date = f"Published {date}"
+    return date, note
+
+
+def card_date(r: dict) -> str:
+    """The date above a card; the full wording is the tooltip."""
+    full = r["displayDate"]
+    date, note = short_date(r)
     shown = f'<time datetime="{escape(r["sortDate"])}">{text(date)}</time>'
     if note:
         shown = f'<button type="button" class="date-note" data-tip="{escape(full)}" data-tip-group="Date">{shown}</button>'
@@ -190,10 +197,16 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
         f'<ol class="incs">{"".join(render_card(r, published_status) for r in items)}</ol></section>'
         for year, items in groups)
 
+    wave = render_wave([
+        {"slug": r["slug"], "title": r["title"], "date": short_date(r)[0], "sortDate": r["sortDate"],
+         "level": r["severity"]["level"], "rating": severity_meter(r)}
+        for r in records if r.get("severity")])
+
     incidents = (
         '<section class="band" id="incidents" aria-labelledby="inc-h"><div class="wrap">'
         '<div class="sec-head"><h2 id="inc-h">Incidents</h2>'
-        '<p class="intro">On a timeline, newest first.</p></div>'
+        '<p class="intro">On a timeline, newest first.</p></div></div>'
+        f'{wave}<div class="wrap">'
         '<div class="filters" role="search">'
         '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or tag" autocomplete="off"></label>'
         '<label class="sort"><span>Order</span><select id="sort" autocomplete="off"><option value="new">Newest first</option>'
@@ -234,4 +247,4 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
                             "claims and links soon.")
               .replace("#method-link", "#method") if drafts else "")
     body = f'<main id="main">{notice}{hero}{stats}{incidents}{method}{band}</main>'
-    return page(title, body, "", ["overview.css"], ["overview.js", "tips.js"])
+    return page(title, body, "", ["overview.css"], ["overview.js", "tips.js", "incident-wave.js"])
