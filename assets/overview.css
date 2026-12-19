@@ -208,7 +208,7 @@ html:not(.js) .filters { display: none; }
 .empty { color: var(--muted); }
 @media (max-width: 760px) {
   .year { padding-left: 1.75rem; }
-  .year::before { left: .45rem; }
+  .year::before { left: .45rem; top: 3.5rem; }   /* from the first dot, so it does not cross the year */
   .year-h { position: static; width: auto; margin: 0 0 var(--space-2) -1.75rem; text-align: left; font-size: 2rem; }
   .incs { margin-top: 0; }
   .inc::before { left: calc(-1.75rem + .45rem - 7px); top: .35rem; }
