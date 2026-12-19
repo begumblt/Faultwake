@@ -77,6 +77,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `safetyTopic` | one or more |
 
 - Tag only what is central to the case, not everything it touches.
+- The order of tags in a record does not matter: cards and case pages show them in the order of `content/taxonomy.json`, the same as the filters.
 - A tag that is not on the list stops the build, in drafts too. If no tag fits, ask for a new one; only the site session changes `content/taxonomy.json`. Renaming a tag means changing the records that use it.
 
 ### Key sources

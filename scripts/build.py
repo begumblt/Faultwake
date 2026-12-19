@@ -316,7 +316,7 @@ def load_records(include_drafts: bool) -> list[dict]:
             failed = True
         elif publish and not errors:
             if not is_old_format(record):  # the overview and case page still read `fields`
-                record["fields"] = flat_tags(record) if isinstance(record.get("tags"), dict) else []
+                record["fields"] = flat_tags(record, groups) if isinstance(record.get("tags"), dict) else []
             published.append(record)
         elif not publish:
             skipped.append(f"{path.stem} ({record.get('status')})")

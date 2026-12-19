@@ -45,8 +45,11 @@ def is_old_format(record: dict) -> bool:
     return "tags" not in record and "fields" in record
 
 
-def flat_tags(record: dict) -> list[str]:
-    return [t for g in FLAT_GROUPS for t in record["tags"].get(g) or []]
+def flat_tags(record: dict, groups: list[dict]) -> list[str]:
+    """The tags shown on a card, in the order of the filters and of the options in each,
+    whatever order the record lists them in."""
+    return [t["name"] for g in groups if g["id"] in FLAT_GROUPS
+            for t in g["tags"] if t["name"] in (record["tags"].get(g["id"]) or [])]
 
 
 def _is_day(value: object) -> bool:
