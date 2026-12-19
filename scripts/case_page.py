@@ -293,7 +293,7 @@ def severity_meter(record: dict, with_state: bool = True) -> str:
     state = ("" if not with_state else
              '<span class="sev-state">draft rating</span>' if record.get("status") != "reviewed"
              else '<span class="sev-state sev-state-reviewed">reviewed</span>')
-    return (f'<span class="sev sev-{level}" title="Severity {level} of 4: {escape(name)}">'
+    return (f'<span class="sev sev-{level}" title="Danger Level {level} of 4: {escape(name)}">'
             f'{severity_bars(level)}'
             f'<span class="sev-name">{escape(name)}<span class="visually-hidden"> severity, level {level} of 4</span></span>'
             f'{state}</span>')
@@ -609,6 +609,21 @@ class Notes:
         return f'<ol class="refs">{"".join(items)}</ol>'
 
 
+def render_context(record, notes: Notes) -> str:
+    """Two boxes under the facts: the oversight there was, and who was exposed."""
+    context = record.get("context") or {}
+    areas = "".join(tag_pill(t, "../../") for t in record["impactTags"])
+    boxes = ""
+    for key, title, extra in (
+            ("oversight", "Who was watching?", ""),
+            ("exposure", "Who could have been affected?", f'<div class="context-tags">{areas}</div>' if areas else "")):
+        words = "".join(f'<p>{label_pill(p.get("label"))}{text(p["text"])}{notes.refs(p["sourceIds"])}</p>'
+                        for p in context.get(key) or [])
+        if words or extra:
+            boxes += f'<section class="context-box" id="{key}" aria-labelledby="{key}-h"><h2 id="{key}-h">{title}</h2>{words}{extra}</section>'
+    return f'<div class="context">{boxes}</div>' if boxes else ""
+
+
 def render_case(record) -> str:
     notes = Notes(record)
     used_ids: set[str] = set()
@@ -629,11 +644,13 @@ def render_case(record) -> str:
                        f'{notes.refs(item["sourceIds"])}</p>')
         return "".join(out)
 
-    # Reading order decides the footnote numbers: lead, timeline, sections, references.
+    # Reading order decides the footnote numbers: lead, context, timeline, sections, references.
     if record.get("lead"):
         lead = '<div class="lead">' + paragraphs("lead", "lead") + "</div>"
     else:
         lead = f'<div class="lead"><p>{text(record["summary"])}</p></div>'
+
+    context = render_context(record, notes)
 
     timeline = render_timeline(record)
     for entry in record.get("timeline") or []:
@@ -679,7 +696,7 @@ def render_case(record) -> str:
                    + (f', <a href="#timeline">{len(record.get("timeline") or [])} dated entries</a>'
                       if record.get("timeline") else "")))
     if record.get("severity"):
-        glance.append(("Severity", severity_meter(record)
+        glance.append(("Danger Level", severity_meter(record)
                        + f'<span class="glance-sub">{text(record["severity"]["basis"])} '
                          '<a href="../../index.html#severity">How we rate</a></span>'))
     glance.append(("Status", status
@@ -724,7 +741,7 @@ def render_case(record) -> str:
 <p class="crumbs"><a href="../../index.html#incidents">Incidents</a> <span aria-hidden="true">/</span> {text(record["displayDate"])}</p>
 <div class="hero-tags">{draft_note}{tags}</div>
 <h1>{text(record["title"])}</h1>
-{lead}{glance_html}{marks}{basis}
+{lead}{glance_html}{marks}{basis}{context}
 </header>
 <div class="case-body">{timeline}{"".join(sections)}{references}</div></div>
 {side_nav({sid for sid, _ in bar})}</div>
