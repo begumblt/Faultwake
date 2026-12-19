@@ -51,7 +51,7 @@
 .iw-scroll { margin-left: var(--levels); border-left: 1px solid var(--border); overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--border) transparent; cursor: grab; }
 .iw-scroll.is-dragging { cursor: grabbing; user-select: none; }
 .iw-scroll.is-dragging .iw-point { pointer-events: none; }
-.iw-track { position: relative; min-width: 100%; }
+.iw-track { position: relative; min-width: 100%; overflow: hidden; }   /* ends half a view after the newest incident, so that one can sit in the middle */
 .iw-track svg { display: block; }
 .iw-track ol, .iw-levels { list-style: none; margin: 0; padding: 0; }
 .iw-track li { position: absolute; margin: 0; }
