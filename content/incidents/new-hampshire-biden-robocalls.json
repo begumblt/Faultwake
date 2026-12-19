@@ -4,10 +4,44 @@
   "displayDate": "21 January 2024",
   "sortDate": "2024-01-21",
   "dateBasis": "Date of the calls. The FCC adopted its final forfeiture order on 26 September 2024.",
-  "fields": [
-    "Speech authenticity",
-    "Election integrity"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Human Misuse"
+    ],
+    "failureMode": [],
+    "riskDomain": [
+      "Persuasion",
+      "Synthetic media"
+    ],
+    "impactArea": [
+      "Elections and politics"
+    ],
+    "safetyTopic": [
+      "Misuse prevention",
+      "Accountability"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Steve Kramer ordered the calls, and Voice Broadcasting sent them through other phone companies on Kramer's instructions. The FCC's order shows officials stepping in only afterwards: a complaint reached New Hampshire's Attorney General the next morning, and the FCC ordered the carrier Lingo to stop on 6 February 2024. TODO: research needed: did Voice Broadcasting, Life Corp or Lingo check the message or the caller ID before the calls went out?",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "The FCC counts 9,581 calls to potential New Hampshire voters two days before the primary. The person whose phone number was shown as the caller was also drawn in, and spent until election day correcting the message.",
+        "sourceIds": [
+          "s14"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 1,
     "basis": "A person misused a voice-cloning tool to mislead voters. A narrow tool did what it was asked; there was no loss of control."
@@ -62,12 +96,18 @@
     {
       "id": "s14",
       "title": "FCC final order",
-      "url": "https://docs.fcc.gov/public/attachments/FCC-24-104A1.pdf"
+      "url": "https://docs.fcc.gov/public/attachments/FCC-24-104A1.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "s15",
       "title": "Technical evaluation",
-      "url": "https://www.eurecom.fr/en/publication/8566"
+      "url": "https://www.eurecom.fr/en/publication/8566",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     }
   ],
   "reviewedOn": null,

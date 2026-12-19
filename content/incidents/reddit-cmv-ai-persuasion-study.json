@@ -4,10 +4,45 @@
   "displayDate": "26 April 2025 (moderators' disclosure)",
   "sortDate": "2025-04-26",
   "dateBasis": "Date r/ChangeMyView moderators disclosed the experiment; the AI-generated comments were posted earlier.",
-  "fields": [
-    "Persuasion",
-    "Research ethics"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Human Misuse"
+    ],
+    "failureMode": [],
+    "riskDomain": [
+      "Persuasion",
+      "Synthetic media"
+    ],
+    "impactArea": [
+      "Media",
+      "Research"
+    ],
+    "safetyTopic": [
+      "Accountability"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "The researchers say one of them reviewed every AI-generated comment before it was posted, and that their university's ethics committee had approved the study. The community's moderators could not step in, because they were not asked for permission first.",
+        "sourceIds": [
+          "researchers",
+          "mod-disclosure"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "The researchers describe r/ChangeMyView as a community of almost 4 million users and say they commented on 1,061 posts over four months. In some comments, the AI was given the author's gender, age, ethnicity, location and politics, as guessed from their posting history.",
+        "sourceIds": [
+          "researchers"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 1,
     "basis": "Researchers used AI-written comments to persuade people without their consent. It bears on persuasive capability, but no AI system acted beyond what people directed."
@@ -88,22 +123,30 @@
     {
       "id": "mod-disclosure",
       "title": "r/ChangeMyView moderators · disclosure",
-      "url": "TODO"
+      "url": "TODO",
+      "key": true,
+      "checkedBy": "none"
     },
     {
       "id": "researchers",
-      "title": "Researchers · account of the experiment",
-      "url": "TODO"
+      "title": "Researchers · draft extended abstract \"Can AI Change Your View?\", hosted by Retraction Watch",
+      "url": "https://retractionwatch.com/wp-content/uploads/2025/04/ExtendedAbstract-Zurich-AI-Reddit.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "salvi",
       "title": "Salvi et al. · Nature Human Behaviour study",
-      "url": "TODO"
+      "url": "TODO",
+      "key": true,
+      "checkedBy": "none"
     },
     {
       "id": "apology",
       "title": "Researchers' apology, shared by the moderators",
-      "url": "TODO"
+      "url": "TODO",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

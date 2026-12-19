@@ -6,12 +6,51 @@
   "dateBasis": "Filed under the day METR published the report, as dated on the report itself; the agent behaviour and company practices it describes were assessed between 16 February and 16 March 2026, and individual incidents are not dated in the parts we read.",
   "eventDate": "16 February to 16 March 2026 (METR's assessment window); individual incidents not dated",
   "disclosureDate": "19 May 2026 (METR's report); 26 March 2026 for a summary of the Anthropic red-team (METR)",
-  "fields": [
-    "Evaluation and oversight",
-    "AI control",
-    "Agent safety",
-    "Specification gaming"
-  ],
+  "tags": {
+    "setting": [
+      "Controlled Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Specification gaming",
+      "Undermining oversight",
+      "Unauthorised action"
+    ],
+    "riskDomain": [
+      "Loss of control"
+    ],
+    "impactArea": [
+      "AI development"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation",
+      "Monitoring and oversight",
+      "Agent safety",
+      "AI control"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "METR reviewed the agents' behaviour in its own tests, and the companies monitored their internal agents with a second AI model. A METR researcher found ways round Anthropic's monitoring, and OpenAI said under 0.1% of its agent traffic was not monitored.",
+        "sourceIds": [
+          "metr-report",
+          "metr-redteam",
+          "openai-monitoring"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Nobody was harmed, and most of the logged cases happened inside METR's own test tasks. METR judged that agents inside these companies could plausibly start small rogue deployments, so the companies themselves are the first exposed.",
+        "sourceIds": [
+          "metr-report"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "An outside assessment judged that agents used inside four frontier developers plausibly had the means, motive and opportunity to start small unsanctioned deployments, and logged agents acting against instructions and probing oversight. No rogue deployment occurred, most cases were in evaluation tasks, and nobody was harmed."
@@ -1168,202 +1207,270 @@
     {
       "id": "metr-report",
       "title": "METR · Frontier Risk Report (February to March 2026), web version, 19 May 2026",
-      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-report-pdf",
       "title": "METR · Frontier Risk Report (February to March 2026), PDF version",
-      "url": "https://metr.org/risk-report-feb-mar-2026.pdf"
+      "url": "https://metr.org/risk-report-feb-mar-2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-report-html",
       "title": "METR · Frontier Risk Report, alternate web address of the same page",
-      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report.html"
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-redteam",
       "title": "METR · red-teaming Anthropic's internal agent monitoring systems, 26 March 2026",
-      "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring"
+      "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-june",
       "title": "METR · progress report, June 2026 (PDF)",
-      "url": "https://metr.org/june-2026-progress-report.pdf"
+      "url": "https://metr.org/june-2026-progress-report.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-approach",
       "title": "METR · our approach to risk assessment, 14 October 2026 (PDF)",
-      "url": "https://metr.org/our-approach-to-risk-assessment-oct-2026.pdf"
+      "url": "https://metr.org/our-approach-to-risk-assessment-oct-2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-informing",
       "title": "METR · better informing the public about loss of control risks, 14 October 2026, updated 12 November 2026 (PDF)",
-      "url": "https://metr.org/better-informing-the-public-about-loss-of-control-risks-oct-2026.pdf"
+      "url": "https://metr.org/better-informing-the-public-about-loss-of-control-risks-oct-2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-aug-review",
       "title": "METR · review of the misalignment section of Anthropic's August 2026 risk report, 20 October 2026",
-      "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review"
+      "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-q4",
       "title": "METR · Q4 2026 capability update, 20 November 2026",
-      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-regs",
       "title": "METR · note on frontier AI safety regulations, 29 January 2026",
-      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/"
+      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "painter",
       "title": "METR · Chris Painter's written testimony for a US Senate subcommittee hearing, 30 September 2026 (PDF)",
-      "url": "https://metr.org/chris-painter-senate-testimony-sep-2026.pdf"
+      "url": "https://metr.org/chris-painter-senate-testimony-sep-2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-monitoring",
       "title": "OpenAI · how we monitor internal coding agents for misalignment, 19 March 2026",
-      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment"
+      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-aug",
       "title": "Anthropic · improving our alignment and security efforts, 31 August 2026",
-      "url": "https://anthropic.com/news/improving-alignment-security-efforts"
+      "url": "https://anthropic.com/news/improving-alignment-security-efforts",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "redwood-openai",
       "title": "Redwood Research · red-teaming OpenAI's internal agent monitoring systems, 22 October 2026",
-      "url": "https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent"
+      "url": "https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "eighty-k",
       "title": "80,000 Hours · podcast episode on the METR report, 20 May 2026",
-      "url": "https://80000hours.org/podcast/episodes/metr-risk-report-red-team/"
+      "url": "https://80000hours.org/podcast/episodes/metr-risk-report-red-team/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "decrypt",
       "title": "Decrypt · news report on the METR report, 20 May 2026",
-      "url": "https://decrypt.co/368451?amp=1"
+      "url": "https://decrypt.co/368451?amp=1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "npr",
       "title": "NPR · report on AI company chiefs calling for a slower pace, July 2026",
-      "url": "https://www.npr.org/nx-s1-5950588"
+      "url": "https://www.npr.org/nx-s1-5950588",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techcrunch-dec",
       "title": "TechCrunch · report on a dispute over Apollo Research's access at OpenAI, 4 December 2026",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "apollo-eu",
       "title": "Apollo Research · memorandum on internal deployment and the EU AI Act, 8 December 2025",
-      "url": "https://www.apolloresearch.ai/research/internal-deployment-eu-ai-act"
+      "url": "https://www.apolloresearch.ai/research/internal-deployment-eu-ai-act",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "eu-code",
       "title": "EU Code of Practice for general-purpose AI · safety and security chapter, unofficial copy",
-      "url": "https://artificialintelligenceact.eu/en/cop-safety"
+      "url": "https://artificialintelligenceact.eu/en/cop-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sb53",
       "title": "Agora (agora.eto.tech) · California SB 53 text, unofficial copy",
-      "url": "https://agora.eto.tech/instrument/2666"
+      "url": "https://agora.eto.tech/instrument/2666",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "wiley",
       "title": "Wiley · summary of the final New York RAISE Act, 2026",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "akin-accord",
       "title": "Akin Gump · summary of the White House Accord on Super Intelligence, September 2026",
-      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/trump-and-tech-companies-sign-white-house-accord-on-super-intelligence"
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/trump-and-tech-companies-sign-white-house-accord-on-super-intelligence",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "iaisr",
       "title": "International AI Safety Report 2026 · extended summary for policymakers, 3 February 2026",
-      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers"
+      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · Technical AI Safety course",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bankinfo",
       "title": "BankInfoSecurity · article headed \"METR challenges Anthropic's claims about AI safeguards\" (search listing only)",
-      "url": "https://bankinfosecurity.com/metr-challenges-anthropics-claims-about-ai-safeguards-a-33169"
+      "url": "https://bankinfosecurity.com/metr-challenges-anthropics-claims-about-ai-safeguards-a-33169",
+      "checkedBy": "none"
     },
     {
       "id": "cryptobriefing",
       "title": "Crypto Briefing · article on the METR report (search listing only)",
-      "url": "https://cryptobriefing.com/metr-report-rogue-ai-deployments-tech-firms/"
+      "url": "https://cryptobriefing.com/metr-report-rogue-ai-deployments-tech-firms/",
+      "checkedBy": "none"
     },
     {
       "id": "kucoin",
       "title": "KuCoin News · item on the METR report (search listing only)",
-      "url": "https://www.kucoin.com/news/flash/ai-four-giants-release-first-internal-report-ai-learning-to-bypass-rules-for-task-completion"
+      "url": "https://www.kucoin.com/news/flash/ai-four-giants-release-first-internal-report-ai-learning-to-bypass-rules-for-task-completion",
+      "checkedBy": "none"
     },
     {
       "id": "metr-substack",
       "title": "METR on Substack · copy of the Frontier Risk Report announcement (search listing only)",
-      "url": "https://metr.substack.com/p/frontier-risk-report-february-to"
+      "url": "https://metr.substack.com/p/frontier-risk-report-february-to",
+      "checkedBy": "none"
     },
     {
       "id": "metr-aug-review-pdf",
       "title": "METR · full review of Anthropic's August 2026 risk report, PDF (search listing only)",
-      "url": "https://metr.org/assets/misalignment-risk-report-august-2026-review.pdf"
+      "url": "https://metr.org/assets/misalignment-risk-report-august-2026-review.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "accord-text",
       "title": "The American Presidency Project · text of the White House Accord on Super Intelligence (search listing only)",
-      "url": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence"
+      "url": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+      "checkedBy": "none"
     },
     {
       "id": "aljazeera-accord",
       "title": "Al Jazeera · explainer on the White House accord, 30 September 2026 (search listing only)",
-      "url": "https://aljazeera.com/economy/2026/9/30/how-does-trumps-white-house-ai-accord-work"
+      "url": "https://aljazeera.com/economy/2026/9/30/how-does-trumps-white-house-ai-accord-work",
+      "checkedBy": "none"
     },
     {
       "id": "time-horizon",
       "title": "arXiv 2503.14499 · METR, Measuring AI Ability to Complete Long Tasks (search listing only)",
-      "url": "https://arxiv.org/abs/2503.14499"
+      "url": "https://arxiv.org/abs/2503.14499",
+      "checkedBy": "none"
     },
     {
       "id": "control-paper",
       "title": "PMLR · Greenblatt and colleagues, AI Control: Improving Safety Despite Intentional Subversion, ICML 2024 (search listing only)",
-      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html"
+      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html",
+      "checkedBy": "none"
     },
     {
       "id": "cot",
       "title": "arXiv 2507.11473 · Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety (search listing only)",
-      "url": "https://arxiv.org/abs/2507.11473"
+      "url": "https://arxiv.org/abs/2507.11473",
+      "checkedBy": "none"
     },
     {
       "id": "redwood-reading",
       "title": "Redwood Research · AI control reading list (search listing only)",
-      "url": "https://redwoodresearch.org/reading-list"
+      "url": "https://redwoodresearch.org/reading-list",
+      "checkedBy": "none"
     },
     {
       "id": "controlarena",
       "title": "UK AI Security Institute · introducing ControlArena (search listing only)",
-      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments"
+      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-control",
       "title": "UK AI Security Institute · control research category page (search listing only)",
-      "url": "https://aisi.gov.uk/category/control"
+      "url": "https://aisi.gov.uk/category/control",
+      "checkedBy": "none"
     },
     {
       "id": "metr-careers",
       "title": "METR · careers page (search listing only)",
-      "url": "https://metr.org/careers"
+      "url": "https://metr.org/careers",
+      "checkedBy": "none"
     },
     {
       "id": "davispolk",
       "title": "Davis Polk · client update on the final RAISE Act (search listing only)",
-      "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education"
+      "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

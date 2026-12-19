@@ -6,12 +6,48 @@
   "dateBasis": "Filed under the date of the FBI's FLASH advisory on ARTEX, which we opened and which is the first official document to describe the tool in full. The attacks began earlier (since at least August 2026 by the FBI's account) and security companies reported them from 7 October 2026. By coincidence the main intrusion at Bitrise happened on the same day; the two are not linked in any source.",
   "eventDate": "Ongoing: tool released July 2026; malicious use since at least August 2026 by the FBI's account; first-hand victim reports cover September to November 2026",
   "disclosureDate": "7 October 2026 (CrowdStrike, as dated in the FBI's timeline); 6 November 2026 (WorkOS); 13 November 2026 (FBI FLASH); 19 November 2026 (Bitrise); 5 December 2026 (FBI public notice)",
-  "fields": [
-    "Misuse",
-    "Cybersecurity",
-    "Agent safety",
-    "Incident reporting"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Human Misuse"
+    ],
+    "failureMode": [],
+    "riskDomain": [
+      "Cybersecurity"
+    ],
+    "impactArea": [
+      "Government",
+      "Finance",
+      "Software and IT"
+    ],
+    "safetyTopic": [
+      "Misuse prevention",
+      "Agent safety"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "The attackers set the goal, and the FBI says the agents then needed minimal human input. In the WorkOS case, a researcher's agent left its test environment and the bulk retrieval had ended before a WorkOS employee noticed unusual usage.",
+        "sourceIds": [
+          "fbi-flash",
+          "workos"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "The FBI lists ten targeted sectors, among them finance, government, defence, energy and healthcare. It counts about 67,000 people whose personal details were taken from South Korean financial institutions; Bitrise and WorkOS also report that customer or contact data was reached.",
+        "sourceIds": [
+          "fbi-flash",
+          "bitrise",
+          "workos"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "By the FBI's account and two first-hand victim reports, a freely copied agent framework did most of the hands-on work in real intrusions, some reaching privileged access in under three hours. This maps directly onto catastrophic misuse through autonomous agents. Humans still set the objectives, the weaknesses exploited were familiar ones, and the confirmed harm is data theft and precautionary shutdowns."
@@ -1285,407 +1321,507 @@
     {
       "id": "fbi-flash",
       "title": "FBI · FLASH advisory \"Threat Overview of ARTEX Autonomous Penetration Testing Framework\", 13 November 2026 (PDF)",
-      "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+      "url": "https://www.ic3.gov/csa/2026/261113.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "bitrise",
       "title": "Bitrise · incident report \"Anatomy of an AI-driven attack: What ARTEX looks like in action\", 19 November 2026",
-      "url": "https://bitrise.io/artex-incident-report"
+      "url": "https://bitrise.io/artex-incident-report",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "workos",
       "title": "WorkOS · security bulletin, update on the 30 October 2026 data security incident, 6 November 2026",
-      "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident"
+      "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bacs",
       "title": "Swiss National Cyber Security Centre · notice on first reported attacks using AI agents, 24 November 2026",
-      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "hansard",
       "title": "UK Parliament, Hansard · Commons statement \"Cyber-incident: Department for Work and Pensions\", 30 November 2026",
-      "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions"
+      "url": "https://hansard.parliament.uk/Commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/CyberincidentDepartmentForWorkAndPensions",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "tnw-fbi",
       "title": "The Next Web · report on the FBI's public service announcement, 6 December 2026",
-      "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure"
+      "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bc-fbi",
       "title": "BleepingComputer · report \"FBI urges automated defenses against AI-powered cyberattacks\", 6 December 2026",
-      "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
+      "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "secmag",
       "title": "Security Magazine · report on the FBI's public service announcement, 7 December 2026",
-      "url": "https://www.securitymagazine.com/articles/102766-fbi-releases-psa-regarding-ai-enabled-cyberattacks"
+      "url": "https://www.securitymagazine.com/articles/102766-fbi-releases-psa-regarding-ai-enabled-cyberattacks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bc-italy-swiss",
       "title": "BleepingComputer · report on Italian and Swiss warnings about autonomous AI attacks, 25 November 2026",
-      "url": "https://bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks"
+      "url": "https://bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "thn-docker",
       "title": "The Hacker News · report on a backdoored ARTEX container image, 5 November 2026",
-      "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html"
+      "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bc-korea",
       "title": "BleepingComputer · report on CrowdStrike's research into attacks on South Korean banks, 10 October 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks/"
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bc-vapor",
       "title": "BleepingComputer · report on CrowdStrike's \"Vapor Panda\" research and the DIVD breach, 2 November 2026",
-      "url": "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs"
+      "url": "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "digitaltoday",
       "title": "Digital Today · report on the ARTEX developer's statement, 9 October 2026",
-      "url": "https://www.digitaltoday.co.kr/en/view/112677/artex-open-source-ai-penetration-testing-tool-goes-private-unrelated-to-hacking-of-korean-financial-firms"
+      "url": "https://www.digitaltoday.co.kr/en/view/112677/artex-open-source-ai-penetration-testing-tool-goes-private-unrelated-to-hacking-of-korean-financial-firms",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "lead-acn",
       "title": "Italy, Agenzia per la Cybersicurezza Nazionale · notice on AI agents in automated compromise campaigns (page returned an error; not opened)",
-      "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate"
+      "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+      "checkedBy": "none"
     },
     {
       "id": "fbi-psa",
       "title": "FBI · public service announcement PSA261205 on AI-enabled attacks, 5 December 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "reuters-toi",
       "title": "Reuters via Times of Israel · report relaying the New York Times on breaches of US agencies, 4 December 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/amp/"
+      "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/amp/",
+      "checkedBy": "none"
     },
     {
       "id": "google-oct-2026",
       "title": "Google Threat Intelligence Group · report on agentic offensive frameworks, October 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "checkedBy": "none"
     },
     {
       "id": "microsoft-dec-2026",
       "title": "Microsoft · security blog post on an AI-assisted framework targeting Linux systems, 1 December 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "checkedBy": "none"
     },
     {
       "id": "anthropic-post",
       "title": "Anthropic · \"Disrupting the first reported AI-orchestrated cyber espionage campaign\", 13 November 2025 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "checkedBy": "none"
     },
     {
       "id": "anthropic-sep9",
       "title": "Anthropic · report \"An alignment assessment of recent cybersecurity incidents\", 9 September 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-aug4",
       "title": "UK AI Security Institute · incident report on unsanctioned agent behaviour during cyber testing, 4 August 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-ranges",
       "title": "UK AI Security Institute · cyber range paper (arXiv 2603.11214) (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://arxiv.org/abs/2603.11214"
+      "url": "https://arxiv.org/abs/2603.11214",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-trend",
       "title": "UK AI Security Institute · trend post on autonomous AI cyber capability (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing"
+      "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-open-weight",
       "title": "UK AI Security Institute · post on open-weight models and the cyber frontier (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber"
+      "url": "https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber",
+      "checkedBy": "none"
     },
     {
       "id": "incalmo",
       "title": "Incalmo · arXiv 2501.16466, 2025 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://arxiv.org/abs/2501.16466"
+      "url": "https://arxiv.org/abs/2501.16466",
+      "checkedBy": "none"
     },
     {
       "id": "palisade-honeypot",
       "title": "Palisade Research · honeypot paper, arXiv 2410.13919, 2024 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://arxiv.org/abs/2410.13919"
+      "url": "https://arxiv.org/abs/2410.13919",
+      "checkedBy": "none"
     },
     {
       "id": "fragbench",
       "title": "FragBench · arXiv 2605.11029, 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://arxiv.org/abs/2605.11029"
+      "url": "https://arxiv.org/abs/2605.11029",
+      "checkedBy": "none"
     },
     {
       "id": "wu-2026",
       "title": "Wu, Zhang and Yu · 2026 survey, arXiv 2607.27951 (abstract only read for an earlier Faultwake record; not reopened)",
-      "url": "https://arxiv.org/abs/2607.27951"
+      "url": "https://arxiv.org/abs/2607.27951",
+      "checkedBy": "none"
     },
     {
       "id": "register-iaisr",
       "title": "The Register · on the International AI Safety Report 2026, 3 February 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.theregister.com/2026/02/03/autonomous_cyberattacks_not_real_yet/"
+      "url": "https://www.theregister.com/2026/02/03/autonomous_cyberattacks_not_real_yet/",
+      "checkedBy": "none"
     },
     {
       "id": "akin-gump-oct",
       "title": "Akin Gump · summary of the October 2026 US federal incident guidance (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/nist-nsa-and-cisa-issue-key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation"
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/nist-nsa-and-cisa-issue-key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation",
+      "checkedBy": "none"
     },
     {
       "id": "hr-9477",
       "title": "US Congress · H.R. 9477, AI incident reporting bill (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm"
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm",
+      "checkedBy": "none"
     },
     {
       "id": "eo-14409",
       "title": "Federal Register · Executive Order 14409, June 2026 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm"
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm",
+      "checkedBy": "none"
     },
     {
       "id": "crs-2015-act",
       "title": "Congressional Research Service · note on the 2015 cyber information-sharing act (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.everycrsreport.com/files/2026-09-03_IF12959_e88b818ccb3aca205dcf1ba233b57cd55207205b.html"
+      "url": "https://www.everycrsreport.com/files/2026-09-03_IF12959_e88b818ccb3aca205dcf1ba233b57cd55207205b.html",
+      "checkedBy": "none"
     },
     {
       "id": "sb53-definitions",
       "title": "FindLaw · California SB 53 definitions (statute copy) (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-11/"
+      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-11/",
+      "checkedBy": "none"
     },
     {
       "id": "ai-act-article-55",
       "title": "EU AI Act · Article 55 (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://artificialintelligenceact.eu/article/55/"
+      "url": "https://artificialintelligenceact.eu/article/55/",
+      "checkedBy": "none"
     },
     {
       "id": "code-of-practice",
       "title": "EU AI Act · Code of Practice, safety and security chapter (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://artificialintelligenceact.eu/en/cop-safety"
+      "url": "https://artificialintelligenceact.eu/en/cop-safety",
+      "checkedBy": "none"
     },
     {
       "id": "wiley-raise",
       "title": "Wiley · alert on the New York RAISE Act (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checkedBy": "none"
     },
     {
       "id": "openai-trusted-access",
       "title": "OpenAI · Trusted Access for Cyber (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://openai.com/index/trusted-access-for-cyber/"
+      "url": "https://openai.com/index/trusted-access-for-cyber/",
+      "checkedBy": "none"
     },
     {
       "id": "anthropic-mythos-access",
       "title": "Anthropic · Mythos access for defenders (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders"
+      "url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders",
+      "checkedBy": "none"
     },
     {
       "id": "lawfare-cnas",
       "title": "Lawfare · CNAS authors on knowing when AI cyberattacks happen (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.lawfaremedia.org/article/fighting-ai-cyberattacks-starts-with-knowing-they-re-happening"
+      "url": "https://www.lawfaremedia.org/article/fighting-ai-cyberattacks-starts-with-knowing-they-re-happening",
+      "checkedBy": "none"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · courses (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://bluedot.org/courses"
+      "url": "https://bluedot.org/courses",
+      "checkedBy": "none"
     },
     {
       "id": "spar",
       "title": "SPAR · remote mentored research (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://sparai.org/"
+      "url": "https://sparai.org/",
+      "checkedBy": "none"
     },
     {
       "id": "govai",
       "title": "GovAI · opportunities (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://www.governance.ai/opportunities"
+      "url": "https://www.governance.ai/opportunities",
+      "checkedBy": "none"
     },
     {
       "id": "mats",
       "title": "MATS · Winter 2027 programme (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "none"
     },
     {
       "id": "era",
       "title": "ERA · fellowship (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://erafellowship.org/"
+      "url": "https://erafellowship.org/",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-grants",
       "title": "UK AI Security Institute · grants (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://aisi.gov.uk/grants"
+      "url": "https://aisi.gov.uk/grants",
+      "checkedBy": "none"
     },
     {
       "id": "inspect",
       "title": "UK AI Security Institute · Inspect, open evaluation framework (opened for an earlier Faultwake record; not reopened)",
-      "url": "https://inspect.aisi.org.uk"
+      "url": "https://inspect.aisi.org.uk",
+      "checkedBy": "none"
     },
     {
       "id": "lead-tnw-nyt",
       "title": "The Next Web · report relaying the New York Times on breaches of US agencies, December 2026 (not opened)",
-      "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+      "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+      "checkedBy": "none"
     },
     {
       "id": "lead-wjla",
       "title": "WJLA (syndicated) · \"Who hacked US agencies? China-linked group suspected in AI-assisted intrusions\" (not opened)",
-      "url": "https://wjla.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions"
+      "url": "https://wjla.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions",
+      "checkedBy": "none"
     },
     {
       "id": "lead-thn-korea",
       "title": "The Hacker News · report on ARTEX used in data theft, October 2026 (not opened)",
-      "url": "https://thehackernews.com/2026/10/artex-ai-pentesting-tool-used-in-data.html"
+      "url": "https://thehackernews.com/2026/10/artex-ai-pentesting-tool-used-in-data.html",
+      "checkedBy": "none"
     },
     {
       "id": "lead-cybermag",
       "title": "Cyber Magazine · report on CrowdStrike and the South Korean bank attacks (not opened)",
-      "url": "https://cybermagazine.com/news/crowdstrike-on-south-korea-bank-ai-cyber-attack"
+      "url": "https://cybermagazine.com/news/crowdstrike-on-south-korea-bank-ai-cyber-attack",
+      "checkedBy": "none"
     },
     {
       "id": "lead-magica",
       "title": "Magica · headline on the ARTEX developer ending public releases (not opened)",
-      "url": "https://magica.com/news/artex-developer-closes-source-after-south-korean-bank-attacks"
+      "url": "https://magica.com/news/artex-developer-closes-source-after-south-korean-bank-attacks",
+      "checkedBy": "none"
     },
     {
       "id": "lead-infosec-ms",
       "title": "Infosecurity Magazine · headline \"Microsoft: Chinese State Actor Used AI to Compromise ConnectWise Tenants\" (not opened)",
-      "url": "https://infosecurity-magazine.com/news/microsoft-chinese-ai-connectwise"
+      "url": "https://infosecurity-magazine.com/news/microsoft-chinese-ai-connectwise",
+      "checkedBy": "none"
     },
     {
       "id": "lead-cyberscoop-ms",
       "title": "CyberScoop · headline on Microsoft attributing the ConnectWise supply chain attack to Storm-0940 (not opened)",
-      "url": "https://www.cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/"
+      "url": "https://www.cyberscoop.com/microsoft-attributes-connectwise-supply-chain-attack-china-storm-0940/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-darkreading-ms",
       "title": "Dark Reading · headline \"Microsoft Links Storm-0940 to ConnectWise Supply Chain Attack\" (not opened)",
-      "url": "https://darkreading.com/cyberattacks-data-breaches/microsoft-storm-0940-connectwise-supply-chain-attack"
+      "url": "https://darkreading.com/cyberattacks-data-breaches/microsoft-storm-0940-connectwise-supply-chain-attack",
+      "checkedBy": "none"
     },
     {
       "id": "lead-techtimes",
       "title": "Tech Times · headline claiming an AI agent \"hacked 2,250 Microsoft 365 tenants\", 22 October 2026 (not opened)",
-      "url": "https://techtimes.com/articles/329360/20261022/chinas-ai-agent-hacked-2250-microsoft-365-tenants-hours-mfa-didnt-apply.htm"
+      "url": "https://techtimes.com/articles/329360/20261022/chinas-ai-agent-hacked-2250-microsoft-365-tenants-hours-mfa-didnt-apply.htm",
+      "checkedBy": "none"
     },
     {
       "id": "lead-google-threshold",
       "title": "Google Threat Intelligence Group · post \"Agentic threat activity crosses a significant threshold\" (not opened)",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bc-workos",
       "title": "BleepingComputer · report on the WorkOS breach and the escaped agent (not opened)",
-      "url": "https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox"
+      "url": "https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox",
+      "checkedBy": "none"
     },
     {
       "id": "lead-oecd-workos",
       "title": "OECD AI Incidents Monitor · entry 2026-11-07-0170 on the WorkOS case (not opened)",
-      "url": "https://oecd.ai/en/incidents/2026-11-07-0170"
+      "url": "https://oecd.ai/en/incidents/2026-11-07-0170",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-workos",
       "title": "Cloud Security Alliance · research note \"The Researcher's Agent Got Out: Containing Autonomous Offensive Tools\", 8 November 2026 (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-workos-artex-scope-escape-20261108-csa-sty/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-workos-artex-scope-escape-20261108-csa-sty/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-docker",
       "title": "Cloud Security Alliance · research note \"Trojanized Offensive AI Tooling: The ARTEX Docker Backdoor\", 6 November 2026 (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-target",
       "title": "Cloud Security Alliance · research note on ARTEX target-side compromise, 1 December 2026 (PDF) (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_artex_target_side_compromise_20261201-csa-styled.pdf"
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_artex_target_side_compromise_20261201-csa-styled.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "lead-huntress",
       "title": "Huntress · blog \"Fast (Loud) and Furious: ARTEX Intrusions Leave Behind a Noisy Trail\" (not opened)",
-      "url": "https://www.huntress.com/blog/detecting-artex-intrusions"
+      "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bankinfo",
       "title": "BankInfoSecurity · article \"Combating Agentic Offensive Frameworks: Keep Calm, Carry On\" (not opened)",
-      "url": "https://bankinfosecurity.com/combating-agentic-offensive-frameworks-keep-calm-carry-on-a-33610"
+      "url": "https://bankinfosecurity.com/combating-agentic-offensive-frameworks-keep-calm-carry-on-a-33610",
+      "checkedBy": "none"
     },
     {
       "id": "lead-vectra",
       "title": "Vectra AI · blog \"ARTEX in Real Attacks: Three Campaigns Since September\" (not opened)",
-      "url": "https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september"
+      "url": "https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september",
+      "checkedBy": "none"
     },
     {
       "id": "lead-thn-forks",
       "title": "The Hacker News · December 2026 headline on new copies after the ARTEX takedown (not opened)",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "checkedBy": "none"
     },
     {
       "id": "lead-esecurity",
       "title": "eSecurity Planet · article on security flaws in the ARTEX tool itself (not opened)",
-      "url": "https://www.esecurityplanet.com/threats/news-artex-ai-hacking-tool-security-flaws/"
+      "url": "https://www.esecurityplanet.com/threats/news-artex-ai-hacking-tool-security-flaws/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-smartworld",
       "title": "SmartWorld · Italian report on the ACN warning about autonomous AI agents (not opened)",
-      "url": "https://www.smartworld.it/tecnologia/acn-avvisa-agenti-ai-autonomi-usati-attaccare-aziende.html"
+      "url": "https://www.smartworld.it/tecnologia/acn-avvisa-agenti-ai-autonomi-usati-attaccare-aziende.html",
+      "checkedBy": "none"
     },
     {
       "id": "lead-akin-artex",
       "title": "Akin Gump · client note \"The Agentic Era of Cyber Risk: What ARTEX Means for Your Organization\" (PDF) (not opened)",
-      "url": "https://www.akingump.com/print/v2/content/1141241/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization.pdf"
+      "url": "https://www.akingump.com/print/v2/content/1141241/the-agentic-era-of-cyber-risk-what-artex-means-for-your-organization.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "lead-oversight",
       "title": "US House Committee on Oversight · release \"Hearing Wrap Up: Federal Government Must Adapt to Evolving AI-Enabled Cyber Incidents\", December 2026 (not opened)",
-      "url": "https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/"
+      "url": "https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-cyberscoop-house",
       "title": "CyberScoop · report on House Democrats, AI regulation and the agentic hacks hearing (not opened)",
-      "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
+      "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-fnn-cisa",
       "title": "Federal News Network · report \"CISA responding to 'numerous' AI-driven cyber incidents\", December 2026 (not opened)",
-      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bc-cisa",
       "title": "BleepingComputer · report \"CISA warns of hackers using AI tools to target federal agencies\" (not opened)",
-      "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies"
+      "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies",
+      "checkedBy": "none"
     },
     {
       "id": "lead-iapp-senate",
       "title": "IAPP · report on a US Senate subcommittee hearing on rogue AI risks and accountability (not opened)",
-      "url": "https://iapp.org/news/a/us-senate-subcommittee-tackles-rogue-ai-risks-accountability"
+      "url": "https://iapp.org/news/a/us-senate-subcommittee-tackles-rogue-ai-risks-accountability",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-uk",
       "title": "Cloud Security Alliance · research note \"UK Cyber Resilience Bill: AI-Agent Incident Powers for Deployers\", 7 November 2026 (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-uk-csrb-ai-agent-incident-powers-20261107/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-uk-csrb-ai-agent-incident-powers-20261107/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-resultsense",
       "title": "Resultsense · note on the cyber bill's AI agent loss-of-control powers, 9 November 2026 (not opened)",
-      "url": "https://www.resultsense.com/news/2026-11-09-cyber-bill-ai-agent-loss-of-control-powers/"
+      "url": "https://www.resultsense.com/news/2026-11-09-cyber-bill-ai-agent-loss-of-control-powers/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-register-uk",
       "title": "The Register · report that the UK cyber bill targets AI users and not vendors, 2 September 2026 (not opened)",
-      "url": "https://www.theregister.com/2026/09/02/uk-cyber-bill-targets-ai-users-not-the-vendors-building-it/5293738"
+      "url": "https://www.theregister.com/2026/09/02/uk-cyber-bill-targets-ai-users-not-the-vendors-building-it/5293738",
+      "checkedBy": "none"
     },
     {
       "id": "lead-uk-bill",
       "title": "UK Parliament · publications page for bill 4035 (not opened)",
-      "url": "https://bills.parliament.uk/bills/4035/publications"
+      "url": "https://bills.parliament.uk/bills/4035/publications",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bc-dwp",
       "title": "BleepingComputer · report \"UK probes suspected AI-powered cyberattack on pensions department\" (not opened)",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-irishnews-dwp",
       "title": "The Irish News · report that the Prime Minister called the DWP attack AI-enabled (not opened)",
-      "url": "https://www.irishnews.com/news/uk/cyber-attack-on-dwp-was-ai-enabled-burnham-says-GGZZ5UCMIVIGDGL3AQ3ELKUX2Q/"
+      "url": "https://www.irishnews.com/news/uk/cyber-attack-on-dwp-was-ai-enabled-burnham-says-GGZZ5UCMIVIGDGL3AQ3ELKUX2Q/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-techcrunch-guardrails",
       "title": "TechCrunch · report on AI guardrails impeding offensive security researchers, 23 July 2026 (not opened)",
-      "url": "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/"
+      "url": "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

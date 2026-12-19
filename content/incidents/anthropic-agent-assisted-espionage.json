@@ -6,12 +6,48 @@
   "dateBasis": "Filed under mid-September 2025, when Anthropic says it detected the activity; the day is not given and the date rests on Anthropic's own account. The campaign's start is undated (Anthropic says only that detection came within 2 weeks of the first confirmed offensive activity). Anthropic published its account on 13 November 2025.",
   "eventDate": "Mid-September 2025 (detection, per Anthropic; the campaign's start is not dated)",
   "disclosureDate": "13 November 2025 (Anthropic's own report; no outside confirmation)",
-  "fields": [
-    "Misuse",
-    "Cybersecurity",
-    "Evaluation and oversight",
-    "Incident reporting"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Human Misuse"
+    ],
+    "failureMode": [],
+    "riskDomain": [
+      "Cybersecurity"
+    ],
+    "impactArea": [
+      "Government",
+      "Finance",
+      "Software and IT"
+    ],
+    "safetyTopic": [
+      "Misuse prevention",
+      "Monitoring and oversight",
+      "Incident reporting"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Anthropic was the one watching: it testified that an automated detection system \"triggered an immediate human investigation\" within two weeks of the attackers' first confirmed offensive activity. It says it banned accounts over the next ten days.",
+        "sourceIds": [
+          "hearing",
+          "anthropic-post"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Anthropic says about 30 organisations were targeted: large technology companies, financial institutions, chemical manufacturers and government agencies. It says a handful of intrusions succeeded, and it named no victim.",
+        "sourceIds": [
+          "anthropic-report",
+          "anthropic-post"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "By Anthropic's account, an AI agent carried out most of a spying campaign against about 30 organisations with few human decisions: a direct case of catastrophic misuse through autonomous agents. No outside party has confirmed the account."
@@ -1170,372 +1206,525 @@
     {
       "id": "anthropic-post",
       "title": "Anthropic · \"Disrupting the first reported AI-orchestrated cyber espionage campaign\", 13 Nov 2025, edited 14 Nov 2025",
-      "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-report",
       "title": "Anthropic · full report on the campaign (PDF), changelog 17 Nov 2025",
-      "url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf"
+      "url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-sept-2026",
       "title": "Anthropic · \"Detecting and countering misuse of AI: September 2026\"",
-      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-attack",
       "title": "Anthropic · \"AI-enabled cyber threats and MITRE ATT&CK\", June 2026",
-      "url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack"
+      "url": "https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-autonomy",
       "title": "Anthropic · \"Measuring AI agent autonomy\"",
-      "url": "https://www.anthropic.com/research/measuring-agent-autonomy"
+      "url": "https://www.anthropic.com/research/measuring-agent-autonomy",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-auto-mode",
       "title": "Anthropic engineering · Claude Code auto mode",
-      "url": "https://anthropic.com/engineering/claude-code-auto-mode"
+      "url": "https://anthropic.com/engineering/claude-code-auto-mode",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "opus-45-card",
       "title": "Anthropic · Opus 4.5 system card (PDF)",
-      "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf"
+      "url": "https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-toolkits",
       "title": "Anthropic · cyber toolkits update, 2026",
-      "url": "https://www.anthropic.com/research/cyber-toolkits-update"
+      "url": "https://www.anthropic.com/research/cyber-toolkits-update",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-summarisation",
       "title": "Anthropic · summarisation for monitoring, 2025",
-      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/"
+      "url": "https://alignment.anthropic.com/2025/summarization-for-monitoring/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-mythos-access",
       "title": "Anthropic · Mythos access for defenders",
-      "url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders"
+      "url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hearing",
       "title": "US House Committee on Homeland Security · hearing record, 17 Dec 2025",
-      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63128/html/CHRG-119hhrg63128.htm"
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63128/html/CHRG-119hhrg63128.htm",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "committee",
       "title": "US House Committee on Homeland Security · committee release, 26 Nov 2025",
-      "url": "https://homeland.house.gov/2025/11/26/homeland-republicans-request-anthropic-google-quantum-xchange-testimony-following-report-of-ai-assisted-partially-autonomous-prc-cyber-operation/"
+      "url": "https://homeland.house.gov/2025/11/26/homeland-republicans-request-anthropic-google-quantum-xchange-testimony-following-report-of-ai-assisted-partially-autonomous-prc-cyber-operation/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fbi-artex",
       "title": "FBI · public service announcement on Artex, 5 Dec 2026",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cisa-advisory",
       "title": "CISA · advisory AA24-038A",
-      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "icd-203",
       "title": "ODNI · ICD 203",
-      "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+      "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "google-nov-2025",
       "title": "Google · threat report, November 2025",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools"
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "google-oct-2026",
       "title": "Google · threat report, October 2026",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "microsoft-dec-2026",
       "title": "Microsoft · security blog post, December 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "microsoft-jul-2026",
       "title": "Microsoft · security blog post, July 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft/"
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-trusted-access",
       "title": "OpenAI · Trusted Access for Cyber",
-      "url": "https://openai.com/index/trusted-access-for-cyber/"
+      "url": "https://openai.com/index/trusted-access-for-cyber/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-ranges",
       "title": "UK AISI · range paper (arXiv 2603.11214)",
-      "url": "https://arxiv.org/abs/2603.11214"
+      "url": "https://arxiv.org/abs/2603.11214",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-trend",
       "title": "UK AISI · trend post on autonomous AI cyber capability",
-      "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing"
+      "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-open-weight",
       "title": "UK AISI · post on open-weight models and the cyber frontier",
-      "url": "https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber"
+      "url": "https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "inspect",
       "title": "UK AISI · Inspect, open evaluation framework",
-      "url": "https://inspect.aisi.org.uk"
+      "url": "https://inspect.aisi.org.uk",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fragbench",
       "title": "FragBench · arXiv abstract page (2605.11029)",
-      "url": "https://arxiv.org/abs/2605.11029"
+      "url": "https://arxiv.org/abs/2605.11029",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fragbench-html",
       "title": "FragBench · arXiv full-text page (2605.11029), 2026",
-      "url": "https://arxiv.org/html/2605.11029"
+      "url": "https://arxiv.org/html/2605.11029",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sun-2026",
       "title": "Sun et al. · arXiv 2608.17445, 2026 (abstract only read)",
-      "url": "https://arxiv.org/abs/2608.17445"
+      "url": "https://arxiv.org/abs/2608.17445",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wu-2026",
       "title": "Wu, Zhang and Yu · 2026 survey, arXiv 2607.27951 (abstract only read)",
-      "url": "https://arxiv.org/abs/2607.27951"
+      "url": "https://arxiv.org/abs/2607.27951",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mittelsteadt-2026",
       "title": "Mittelsteadt et al. · arXiv 2605.21956, 2026 (abstract only read)",
-      "url": "https://arxiv.org/abs/2605.21956"
+      "url": "https://arxiv.org/abs/2605.21956",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "chan-2024",
       "title": "Chan et al. · arXiv 2401.13138, 2024 (abstract only read)",
-      "url": "https://arxiv.org/abs/2401.13138"
+      "url": "https://arxiv.org/abs/2401.13138",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "chan-2025",
       "title": "Chan et al. · arXiv 2501.10114, 2025 (abstract only read)",
-      "url": "https://arxiv.org/abs/2501.10114"
+      "url": "https://arxiv.org/abs/2501.10114",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "jones-2024",
       "title": "Jones, Dragan and Steinhardt · arXiv 2406.14595, 2024",
-      "url": "https://arxiv.org/abs/2406.14595"
+      "url": "https://arxiv.org/abs/2406.14595",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "chen-2025",
       "title": "Chen Yueh-Han et al. · arXiv 2506.10949, 2025",
-      "url": "https://arxiv.org/abs/2506.10949"
+      "url": "https://arxiv.org/abs/2506.10949",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "incalmo",
       "title": "Incalmo · arXiv 2501.16466, 2025",
-      "url": "https://arxiv.org/abs/2501.16466"
+      "url": "https://arxiv.org/abs/2501.16466",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "palisade-honeypot",
       "title": "Palisade · honeypot paper, arXiv 2410.13919, 2024",
-      "url": "https://arxiv.org/abs/2410.13919"
+      "url": "https://arxiv.org/abs/2410.13919",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "romanosky",
       "title": "Romanosky et al. · study of US breach-notification laws (author-hosted copy)",
-      "url": "https://www.heinz.cmu.edu/~acquisti/papers/RomanoskyTelangAcquisti-JPAM-2011.pdf"
+      "url": "https://www.heinz.cmu.edu/~acquisti/papers/RomanoskyTelangAcquisti-JPAM-2011.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "stavropoulou",
       "title": "Stavropoulou et al. · review of 43 healthcare studies",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4678941"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4678941",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sb53-definitions",
       "title": "FindLaw · California SB 53 definitions (statute copy)",
-      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-11/"
+      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-11/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sb53-reporting",
       "title": "FindLaw · California SB 53 reporting (statute copy)",
-      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-13/"
+      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-13/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "caloes-portal",
       "title": "Cal OES · public reporting portal for frontier AI",
-      "url": "https://www.caloes.ca.gov/office-of-the-director/operations/homeland-security/california-cybersecurity-integration-center/transparency-in-frontier-ai-act-reporting/"
+      "url": "https://www.caloes.ca.gov/office-of-the-director/operations/homeland-security/california-cybersecurity-integration-center/transparency-in-frontier-ai-act-reporting/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "california-ag",
       "title": "California Attorney General · SB 53 page",
-      "url": "https://www.oag.ca.gov/sb53"
+      "url": "https://www.oag.ca.gov/sb53",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hr-9477",
       "title": "US Congress · H.R. 9477, AI incident reporting bill",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm"
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eo-14409",
       "title": "Federal Register · Executive Order 14409, June 2026",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm"
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11415.htm",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "crs-2015-act",
       "title": "CRS · on the 2015 cyber information-sharing act",
-      "url": "https://www.everycrsreport.com/files/2026-09-03_IF12959_e88b818ccb3aca205dcf1ba233b57cd55207205b.html"
+      "url": "https://www.everycrsreport.com/files/2026-09-03_IF12959_e88b818ccb3aca205dcf1ba233b57cd55207205b.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ai-act-article-55",
       "title": "EU AI Act · Article 55",
-      "url": "https://artificialintelligenceact.eu/article/55/"
+      "url": "https://artificialintelligenceact.eu/article/55/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "code-of-practice",
       "title": "EU AI Act · Code of Practice, safety",
-      "url": "https://artificialintelligenceact.eu/en/cop-safety"
+      "url": "https://artificialintelligenceact.eu/en/cop-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ec-signatories",
       "title": "European Commission · Code of Practice signatories",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/gpai-code-practice"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/gpai-code-practice",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ec-complaints-tool",
       "title": "European Commission · AI Act complaints tool",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-complaints-tool"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-complaints-tool",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ec-whistleblower-tool",
       "title": "European Commission · AI Act whistleblower tool",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-whistleblower-tool"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-whistleblower-tool",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fmf-issue-brief",
       "title": "Frontier Model Forum · issue brief on information sharing, incident reporting and incident response",
-      "url": "https://www.frontiermodelforum.org/uploads/2026/05/PDF-Issue-Brief-on-Info-Sharing-Incident-Reporting-Incident-Response.pdf"
+      "url": "https://www.frontiermodelforum.org/uploads/2026/05/PDF-Issue-Brief-on-Info-Sharing-Incident-Reporting-Incident-Response.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · courses",
-      "url": "https://bluedot.org/courses"
+      "url": "https://bluedot.org/courses",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "spar",
       "title": "SPAR · remote mentored research",
-      "url": "https://sparai.org/"
+      "url": "https://sparai.org/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "govai",
       "title": "GovAI · opportunities",
-      "url": "https://www.governance.ai/opportunities"
+      "url": "https://www.governance.ai/opportunities",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats",
       "title": "MATS · Winter 2027 programme",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "era",
       "title": "ERA · fellowship",
-      "url": "https://erafellowship.org/"
+      "url": "https://erafellowship.org/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "pivotal",
       "title": "Pivotal · research fellowship announcement",
-      "url": "https://forum.effectivealtruism.org/posts/XWom297KDJXkirfiC/pivotal-research-fellowship-q1-2027-applications-open"
+      "url": "https://forum.effectivealtruism.org/posts/XWom297KDJXkirfiC/pivotal-research-fellowship-q1-2027-applications-open",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-grants",
       "title": "UK AISI · grants",
-      "url": "https://aisi.gov.uk/grants"
+      "url": "https://aisi.gov.uk/grants",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-careers",
       "title": "UK AISI · careers",
-      "url": "https://www.aisi.gov.uk/careers"
+      "url": "https://www.aisi.gov.uk/careers",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fmf-safety-fund",
       "title": "Frontier Model Forum · AI Safety Fund",
-      "url": "https://www.frontiermodelforum.org/ai-safety-fund/"
+      "url": "https://www.frontiermodelforum.org/ai-safety-fund/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid",
       "title": "AI Incident Database · Incident 1263",
-      "url": "https://incidentdatabase.ai/cite/1263"
+      "url": "https://incidentdatabase.ai/cite/1263",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ap-yahoo",
       "title": "Associated Press (Klepper and O'Brien) · via Yahoo News",
-      "url": "https://www.yahoo.com/news/articles/anthropic-warns-ai-driven-hacking-143033674.html"
+      "url": "https://www.yahoo.com/news/articles/anthropic-warns-ai-driven-hacking-143033674.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nyt-star",
       "title": "New York Times (Tobin and Metz) · via The Star",
-      "url": "https://www.thestar.com.my/tech/tech-news/2025/11/17/anthropic-says-chinese-hackers-used-its-ai-in-online-attack-a-claim-refuted-by-china"
+      "url": "https://www.thestar.com.my/tech/tech-news/2025/11/17/anthropic-says-chinese-hackers-used-its-ai-in-online-attack-a-claim-refuted-by-china",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bbc-capitalfm",
       "title": "BBC · syndicated copy via Capital FM",
-      "url": "https://www.capitalfm.co.ke/business/?p=109951"
+      "url": "https://www.capitalfm.co.ke/business/?p=109951",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cyberscoop",
       "title": "CyberScoop · critique, with comments from Jacob Klein and Jen Easterly",
-      "url": "https://cyberscoop.com/anthropic-ai-orchestrated-attack-required-many-human-hands/"
+      "url": "https://cyberscoop.com/anthropic-ai-orchestrated-attack-required-many-human-hands/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bleepingcomputer",
       "title": "BleepingComputer · report on doubts about Anthropic's claims",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/amp/"
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/amp/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "the-stack",
       "title": "The Stack · report on criticism of Anthropic's paper",
-      "url": "https://www.thestack.technology/backlash-over-anthropic-ai-cyberattack-paper-mounts/"
+      "url": "https://www.thestack.technology/backlash-over-anthropic-ai-cyberattack-paper-mounts/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "livescience",
       "title": "Live Science · experts divided over the claim",
-      "url": "https://www.livescience.com/technology/artificial-intelligence/experts-divided-over-claim-that-chinese-hackers-launched-world-first-ai-powered-cyber-attack-but-thats-not-what-theyre-really-worried-about"
+      "url": "https://www.livescience.com/technology/artificial-intelligence/experts-divided-over-claim-that-chinese-hackers-launched-world-first-ai-powered-cyber-attack-but-thats-not-what-theyre-really-worried-about",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "iapp",
       "title": "IAPP · account of the House hearing",
-      "url": "https://iapp.org/news/a/us-house-subcommittees-explore-cybersecurity-implications-of-ai-quantum-computing"
+      "url": "https://iapp.org/news/a/us-house-subcommittees-explore-cybersecurity-implications-of-ai-quantum-computing",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "reuters-toi",
       "title": "Reuters · December 2026 Artex report, via Times of Israel",
-      "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/amp/"
+      "url": "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/amp/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lawfare-eu",
       "title": "Lawfare · commentary on EU AI Act incident reporting",
-      "url": "https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky"
+      "url": "https://www.lawfaremedia.org/article/the-eu-ai-act-mandates-ai-incident-reporting-if-we-re-lucky",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lawfare-cnas",
       "title": "Lawfare · CNAS authors on knowing when AI cyberattacks happen",
-      "url": "https://www.lawfaremedia.org/article/fighting-ai-cyberattacks-starts-with-knowing-they-re-happening"
+      "url": "https://www.lawfaremedia.org/article/fighting-ai-cyberattacks-starts-with-knowing-they-re-happening",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wiley-raise",
       "title": "Wiley · alert on the New York RAISE Act",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "akin-gump",
       "title": "Akin Gump · summary of the October 2026 federal incident guidance",
-      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/nist-nsa-and-cisa-issue-key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation"
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/nist-nsa-and-cisa-issue-key-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "register-iaisr",
       "title": "The Register · on the International AI Safety Report 2026",
-      "url": "https://www.theregister.com/2026/02/03/autonomous_cyberattacks_not_real_yet/"
+      "url": "https://www.theregister.com/2026/02/03/autonomous_cyberattacks_not_real_yet/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     }
   ],
   "reviewedOn": null,

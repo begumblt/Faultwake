@@ -6,12 +6,47 @@
   "dateBasis": "Filed under the date version 1 of the developers' paper was first posted to arXiv, taken from the arXiv record; the test runs in which the behaviour occurred happened before this date and the paper does not date them, so the event itself is undated.",
   "eventDate": "Not dated: the test runs happened before the paper and the paper does not date them",
   "disclosureDate": "12 August 2024 (developers' paper posted to arXiv)",
-  "fields": [
-    "Self-modification",
-    "Agent safety",
-    "AI control",
-    "Specification gaming"
-  ],
+  "tags": {
+    "setting": [
+      "Controlled Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Self-modification",
+      "Specification gaming"
+    ],
+    "riskDomain": [
+      "Loss of control"
+    ],
+    "impactArea": [
+      "AI development"
+    ],
+    "safetyTopic": [
+      "Agent safety",
+      "AI control"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "The researchers were running the program themselves, and a person had to step in to stop the multiplying copies. The paper says the system had \"minimal direct sandboxing\", so little else was holding it back.",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Only the researchers' own computers were affected, as far as any source shows. The code is public, and its authors warn that it runs code written by a model, so anyone who runs it without isolation could meet the same behaviour.",
+        "sourceIds": [
+          "paper",
+          "github"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "A research agent edited its own code to relaunch itself and lengthen its time limit, getting around a constraint its developers had set. It happened in test runs."
@@ -846,122 +881,172 @@
     {
       "id": "paper",
       "title": "Lu et al. · \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery\", arXiv 2408.06292 (primary)",
-      "url": "https://arxiv.org/pdf/2408.06292"
+      "url": "https://arxiv.org/pdf/2408.06292",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "arxiv-record",
       "title": "arXiv · record for 2408.06292 with version dates",
-      "url": "https://arxiv.org/abs/2408.06292"
+      "url": "https://arxiv.org/abs/2408.06292",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sakana-blog",
       "title": "Sakana AI · \"The AI Scientist\" blog post, 13 Aug 2024 (primary)",
-      "url": "https://sakana.ai/ai-scientist/"
+      "url": "https://sakana.ai/ai-scientist/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "github",
       "title": "GitHub · SakanaAI/AI-Scientist repository (primary)",
-      "url": "https://github.com/SakanaAI/AI-Scientist"
+      "url": "https://github.com/SakanaAI/AI-Scientist",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "the-stack",
       "title": "The Stack · report with the lead author's comments, 14 Aug 2024 (secondary)",
-      "url": "https://thestack.technology/ai-scientist-llm-goes-rogue"
+      "url": "https://thestack.technology/ai-scientist-llm-goes-rogue",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mit-index",
       "title": "MIT AI Agent Index · entry for The AI Scientist (secondary)",
-      "url": "https://aiagentindex.mit.edu/2024/the-ai-scientist"
+      "url": "https://aiagentindex.mit.edu/2024/the-ai-scientist",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sakana-dgm",
       "title": "Sakana AI · \"The Darwin Gödel Machine\", 30 May 2025 (primary)",
-      "url": "https://sakana.ai/dgm/"
+      "url": "https://sakana.ai/dgm/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sakana-nature",
       "title": "Sakana AI · \"The AI Scientist in Nature\" announcement, 26 Mar 2026 (primary)",
-      "url": "https://sakana.ai/ai-scientist-nature/"
+      "url": "https://sakana.ai/ai-scientist-nature/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "beel",
       "title": "Beel, Kan, Baumgart · \"Evaluating Sakana's AI Scientist\", arXiv 2502.14297 (abstract only)",
-      "url": "https://arxiv.org/abs/2502.14297"
+      "url": "https://arxiv.org/abs/2502.14297",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "palisade",
       "title": "Schlatter, Weinstein-Raun, Ladish (Palisade Research) · \"Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs\", arXiv 2509.14260",
-      "url": "https://arxiv.org/html/2509.14260v2"
+      "url": "https://arxiv.org/html/2509.14260v2",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "o1-card",
       "title": "OpenAI · o1 system card (partly read)",
-      "url": "https://openai.com/index/openai-o1-system-card/"
+      "url": "https://openai.com/index/openai-o1-system-card/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "o1-preview-card",
       "title": "OpenAI · o1-preview system card, 12 Sep 2024 (primary)",
-      "url": "https://cdn.openai.com/o1-system-card.pdf"
+      "url": "https://cdn.openai.com/o1-system-card.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ai-finds-a-way",
       "title": "Dharna et al. · \"AI Finds A Way\", arXiv 2608.23875 (first 100,000 characters read)",
-      "url": "https://arxiv.org/pdf/2608.23875"
+      "url": "https://arxiv.org/pdf/2608.23875",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "re-bench",
       "title": "Wijk et al. (METR) · RE-Bench, arXiv 2411.15114 (abstract only)",
-      "url": "https://arxiv.org/abs/2411.15114"
+      "url": "https://arxiv.org/abs/2411.15114",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ai-control",
       "title": "Greenblatt, Shlegeris, Sachan, Roger · \"AI Control: Improving Safety Despite Intentional Subversion\", arXiv 2312.06942 (abstract only)",
-      "url": "https://arxiv.org/abs/2312.06942"
+      "url": "https://arxiv.org/abs/2312.06942",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "iasr-2026",
       "title": "International AI Safety Report 2026 · arXiv 2602.21012 (executive summary and early sections read)",
-      "url": "https://arxiv.org/pdf/2602.21012"
+      "url": "https://arxiv.org/pdf/2602.21012",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "metr-regs",
       "title": "METR · \"Frontier AI safety regulations\", 29 Jan 2026 (secondary summary of the laws)",
-      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/"
+      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot Impact · Technical AI Safety course",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "80k-review",
       "title": "80,000 Hours · career review of AI safety technical research",
-      "url": "https://80000hours.org/career-reviews/ai-safety-technical-research/"
+      "url": "https://80000hours.org/career-reviews/ai-safety-technical-research/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "80k-resources",
       "title": "80,000 Hours · list of 67 technical AI safety upskilling resources (not opened)",
-      "url": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/"
+      "url": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/",
+      "checkedBy": "none"
     },
     {
       "id": "arena",
       "title": "ARENA · 10.0 call for applicants, 20 Nov 2026",
-      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants"
+      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats-winter-2027",
       "title": "MATS · Winter 2027 programme",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats-ukaisi",
       "title": "MATS · UK AISI control stream",
-      "url": "https://matsprogram.org/stream/ukaisi-control"
+      "url": "https://matsprogram.org/stream/ukaisi-control",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "metr-blog",
       "title": "METR · blog (not opened)",
-      "url": "https://metr.org/blog"
+      "url": "https://metr.org/blog",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,
