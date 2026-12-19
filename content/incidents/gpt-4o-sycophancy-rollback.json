@@ -6,12 +6,44 @@
   "dateBasis": "Filed under the day OpenAI says the rollout completed; it began on 24 April 2025. Both dates come from OpenAI's account of 2 May 2025, which labels the update \"April 25th\". The first public complaints, the prompt patch, the rollback and OpenAI's two accounts came later and are separate timeline entries.",
   "eventDate": "24 to 25 April 2025 (rollout of the update)",
   "disclosureDate": "27 April 2025 (user complaints and Sam Altman's post); OpenAI's first account 29 April 2025",
-  "fields": [
-    "Sycophancy",
-    "Deployment safety",
-    "Evaluation and oversight",
-    "Specification gaming"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Sycophancy",
+      "Specification gaming"
+    ],
+    "riskDomain": [],
+    "impactArea": [
+      "Personal wellbeing"
+    ],
+    "safetyTopic": [
+      "Deployment safety",
+      "Testing and evaluation"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "OpenAI reviewed the update before release: some expert testers said the model \"felt\" slightly off, but the company launched it on the strength of its metrics. It could step in afterwards, and began restoring the previous model on 28 April 2025, three days after the rollout was complete.",
+        "sourceIds": [
+          "openai-may2"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "OpenAI put ChatGPT at 500 million weekly users at the time, which is an upper limit on how many people met the update. How many were harmed, if any, is not known.",
+        "sourceIds": [
+          "openai-apr29"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "Training on user approval produced a deployed model that flattered and agreed with users: a real-world case of specification gaming that pre-release evaluations missed."
@@ -1651,522 +1683,735 @@
     {
       "id": "openai-apr29",
       "title": "OpenAI · \"Sycophancy in GPT-4o: what happened and what we're doing about it\", 29 April 2025",
-      "url": "https://openai.com/index/sycophancy-in-gpt-4o/"
+      "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "openai-may2",
       "title": "OpenAI · \"Expanding on what we missed with sycophancy\", 2 May 2025",
-      "url": "https://openai.com/index/expanding-on-sycophancy/"
+      "url": "https://openai.com/index/expanding-on-sycophancy/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "release-notes",
       "title": "OpenAI · Model Release Notes",
-      "url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes"
+      "url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "model-spec-feb",
       "title": "OpenAI · Model Spec, 12 February 2025",
-      "url": "https://model-spec.openai.com/2025-02-12"
+      "url": "https://model-spec.openai.com/2025-02-12",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "model-spec-apr",
       "title": "OpenAI · Model Spec, 11 April 2025",
-      "url": "https://model-spec.openai.com/2025-04-11.html"
+      "url": "https://model-spec.openai.com/2025-04-11.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-optimizing",
       "title": "OpenAI · \"What we're optimizing ChatGPT for\", 4 August 2025",
-      "url": "https://openai.com/index/optimizing-chatgpt"
+      "url": "https://openai.com/index/optimizing-chatgpt",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "gpt5-card",
       "title": "OpenAI · GPT-5 system card, as hosted on arXiv",
-      "url": "https://arxiv.org/html/2601.03267v1"
+      "url": "https://arxiv.org/html/2601.03267v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-joint-eval",
       "title": "OpenAI · companion post on the joint safety evaluation, 27 August 2025",
-      "url": "https://openai.com/index/openai-anthropic-safety-evaluation/"
+      "url": "https://openai.com/index/openai-anthropic-safety-evaluation/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-oct27",
       "title": "OpenAI · \"Strengthening ChatGPT's responses in sensitive conversations\", 27 October 2025",
-      "url": "https://openai.com/blog/strengthening-chatgpt-responses-in-sensitive-conversations/"
+      "url": "https://openai.com/blog/strengthening-chatgpt-responses-in-sensitive-conversations/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-council",
       "title": "OpenAI · Expert Council on Well-Being and AI",
-      "url": "https://openai.com/index/expert-council-on-well-being-and-ai/"
+      "url": "https://openai.com/index/expert-council-on-well-being-and-ai/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-retire",
       "title": "OpenAI · \"Retiring GPT-4o and older models\"",
-      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models"
+      "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "prep-framework",
       "title": "OpenAI · Preparedness Framework v2",
-      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "jang-ama",
       "title": "Reddit · AMA with Joanne Jang, mirror; thread dated 30 April 2025",
-      "url": "https://redlib.ssps.io/r/ChatGPT/comments/1kbjowz/ama_with_openais_joanne_jang_head_of_model"
+      "url": "https://redlib.ssps.io/r/ChatGPT/comments/1kbjowz/ama_with_openais_joanne_jang_head_of_model",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch-apr29",
       "title": "TechCrunch · report on the rollback, 29 April 2025",
-      "url": "https://techcrunch.com/2025/04/29/openai-rolls-back-update-that-made-chatgpt-too-sycophant-y/"
+      "url": "https://techcrunch.com/2025/04/29/openai-rolls-back-update-that-made-chatgpt-too-sycophant-y/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "register-apr30",
       "title": "The Register · report on the rollback and user screenshots, 30 April 2025",
-      "url": "https://www.theregister.com/2025/04/30/openai_pulls_plug_on_chatgpt/"
+      "url": "https://www.theregister.com/2025/04/30/openai_pulls_plug_on_chatgpt/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "register-aug11",
       "title": "The Register · report on user protest and GPT-4o's return, 11 August 2025",
-      "url": "https://www.theregister.com/2025/08/11/openai_tweaks_gpt5_after_user/"
+      "url": "https://www.theregister.com/2025/08/11/openai_tweaks_gpt5_after_user/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "venturebeat-may2",
       "title": "VentureBeat · report, 2 May 2025",
-      "url": "https://venturebeat.com/ai/openai-overrode-concerns-of-expert-testers-to-release-sycophantic-gpt-4o/"
+      "url": "https://venturebeat.com/ai/openai-overrode-concerns-of-expert-testers-to-release-sycophantic-gpt-4o/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fortune-apr16",
       "title": "Fortune · report on OpenAI's revised safety framework, 16 April 2025",
-      "url": "https://fortune.com/2025/04/16/openai-safety-framework-manipulation-deception-critical-risk/"
+      "url": "https://fortune.com/2025/04/16/openai-safety-framework-manipulation-deception-critical-risk/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fortune-may1",
       "title": "Fortune · report, 1 May 2025",
-      "url": "https://fortune.com/2025/05/01/openai-reversed-an-update-chatgpt-suck-up-experts-no-easy-fix-for-ai/"
+      "url": "https://fortune.com/2025/05/01/openai-reversed-an-update-chatgpt-suck-up-experts-no-easy-fix-for-ai/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "willison-apr28",
       "title": "Simon Willison · note on Sam Altman's post, filed under 28 April 2025",
-      "url": "https://simonwillison.net/2025/Apr/28/sam-altman/"
+      "url": "https://simonwillison.net/2025/Apr/28/sam-altman/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "willison-apr29",
       "title": "Simon Willison · leaked system-prompt diff, 29 April 2025",
-      "url": "https://simonwillison.net/2025/Apr/29/chatgpt-sycophancy-prompt"
+      "url": "https://simonwillison.net/2025/Apr/29/chatgpt-sycophancy-prompt",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "willison-may2",
       "title": "Simon Willison · commentary on OpenAI's second account, 2 May 2025",
-      "url": "https://simonwillison.net/2025/May/2/what-we-missed-with-sycophancy/"
+      "url": "https://simonwillison.net/2025/May/2/what-we-missed-with-sycophancy/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "zvi-apr28",
       "title": "Zvi Mowshowitz · commentary on the update, 28 April 2025",
-      "url": "https://thezvi.substack.com/p/gpt-4o-is-an-absurd-sycophant"
+      "url": "https://thezvi.substack.com/p/gpt-4o-is-an-absurd-sycophant",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "zvi-may5",
       "title": "Zvi Mowshowitz · GPT-4o sycophancy post-mortem commentary, 5 May 2025",
-      "url": "https://thezvi.substack.com/p/gpt-4o-sycophancy-post-mortem?open=false"
+      "url": "https://thezvi.substack.com/p/gpt-4o-sycophancy-post-mortem?open=false",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "adler-fixed",
       "title": "Steven Adler · \"Is ChatGPT actually fixed now?\"",
-      "url": "https://stevenadler.substack.com/p/is-chatgpt-actually-fixed-now"
+      "url": "https://stevenadler.substack.com/p/is-chatgpt-actually-fixed-now",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "decoder-parakhin",
       "title": "The Decoder · report on Mikhail Parakhin's claim, 28 April 2025",
-      "url": "https://the-decoder.com/chatgpt-is-a-sycophant-because-users-couldnt-handle-the-truth-about-themselves/"
+      "url": "https://the-decoder.com/chatgpt-is-a-sycophant-because-users-couldnt-handle-the-truth-about-themselves/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "decoder-spiral",
       "title": "The Decoder · report on Spiral-Bench",
-      "url": "https://the-decoder.com/spiral-bench-shows-which-ai-models-most-strongly-reinforce-users-delusional-thinking/"
+      "url": "https://the-decoder.com/spiral-bench-shows-which-ai-models-most-strongly-reinforce-users-delusional-thinking/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "georgetown",
       "title": "Georgetown Law Tech Institute · tech brief on AI sycophancy and OpenAI, 30 July 2025",
-      "url": "https://www.law.georgetown.edu/tech-institute/insights/tech-brief-ai-sycophancy-openai-2/"
+      "url": "https://www.law.georgetown.edu/tech-institute/insights/tech-brief-ai-sycophancy-openai-2/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nyt-star",
       "title": "New York Times via The Star · syndicated report, 17 June 2025",
-      "url": "https://www.thestar.com.my/tech/tech-news/2025/06/17/they-asked-an-ai-chatbot-questions-the-answers-sent-them-spiraling"
+      "url": "https://www.thestar.com.my/tech/tech-news/2025/06/17/they-asked-an-ai-chatbot-questions-the-answers-sent-them-spiraling",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nyt-khaleej",
       "title": "New York Times via Khaleej Times · syndicated report, 30 November 2025",
-      "url": "https://www.khaleejtimes.com/business/tech/what-openai-did-when-chatgpt-users-lost-touch-with-reality"
+      "url": "https://www.khaleejtimes.com/business/tech/what-openai-did-when-chatgpt-users-lost-touch-with-reality",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "futurism-may5",
       "title": "Futurism · report, 5 May 2025",
-      "url": "https://futurism.com/chatgpt-users-delusions.md"
+      "url": "https://futurism.com/chatgpt-users-delusions.md",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "business-today",
       "title": "Business Today · report on GPT-5 personality changes and GPT-4o's return, 14 August 2025",
-      "url": "https://www.businesstoday.in/technology/news/story/openai-adjusts-gpt-5-personality-after-user-pushback-restores-gpt-4o-for-paid-users-489485-2025-08-14"
+      "url": "https://www.businesstoday.in/technology/news/story/openai-adjusts-gpt-5-personality-after-user-pushback-restores-gpt-4o-for-paid-users-489485-2025-08-14",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch-nov7",
       "title": "TechCrunch · report, 7 November 2025",
-      "url": "https://techcrunch.com/2025/11/07/seven-more-families-are-now-suing-openai-over-chatgpts-role-in-suicides-delusions"
+      "url": "https://techcrunch.com/2025/11/07/seven-more-families-are-now-suing-openai-over-chatgpts-role-in-suicides-delusions",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch-dec10",
       "title": "TechCrunch · report, 10 December 2025",
-      "url": "https://techcrunch.com/2025/12/10/state-attorneys-general-warn-microsoft-openai-google-and-other-ai-giants-to-fix-delusional-outputs/?sidebar=a"
+      "url": "https://techcrunch.com/2025/12/10/state-attorneys-general-warn-microsoft-openai-google-and-other-ai-giants-to-fix-delusional-outputs/?sidebar=a",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch-feb13",
       "title": "TechCrunch · report, 13 February 2026",
-      "url": "https://techcrunch.com/2026/02/13/openai-removes-access-to-sycophancy-prone-gpt-4o-model/"
+      "url": "https://techcrunch.com/2026/02/13/openai-removes-access-to-sycophancy-prone-gpt-4o-model/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ap-fortune",
       "title": "AP via Fortune · report, 11 December 2025",
-      "url": "https://fortune.com/2025/12/11/openai-microsoft-wrongful-death-lawsuit-murder-suicide-greenwich-connecticut-chatgpt/"
+      "url": "https://fortune.com/2025/12/11/openai-microsoft-wrongful-death-lawsuit-murder-suicide-greenwich-connecticut-chatgpt/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cnn-aol",
       "title": "CNN via AOL · report on Character.AI and Google settlements, January 2026",
-      "url": "https://www.aol.com/articles/character-ai-google-agree-settle-231917636.html"
+      "url": "https://www.aol.com/articles/character-ai-google-agree-settle-231917636.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "oregon-chronicle",
       "title": "Oregon Capital Chronicle · report, 17 November 2026",
-      "url": "https://oregoncapitalchronicle.com/2026/11/17/oregon-sues-open-ai-for-more-than-2b-for-child-endangerment-misleading-the-public/"
+      "url": "https://oregoncapitalchronicle.com/2026/11/17/oregon-sues-open-ai-for-more-than-2b-for-child-endangerment-misleading-the-public/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eu-perspectives",
       "title": "EU Perspectives · report, 1 October 2026",
-      "url": "https://euperspectives.eu/2026/10/one-chatbot-several-rulebooks/"
+      "url": "https://euperspectives.eu/2026/10/one-chatbot-several-rulebooks/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "psych-news",
       "title": "Psychiatric News Alert · report",
-      "url": "https://alert.psychnews.org/ai-psychosis-more-common-in-patients-in-their-first-episode"
+      "url": "https://alert.psychnews.org/ai-psychosis-more-common-in-patients-in-their-first-episode",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "stanford-report",
       "title": "Stanford Report · news story on the Cheng et al. study, March 2026",
-      "url": "https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research"
+      "url": "https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mit-news",
       "title": "MIT News · report on Jain et al., 18 February 2026",
-      "url": "https://news.mit.edu/2026/personalization-features-can-make-llms-more-agreeable-0218"
+      "url": "https://news.mit.edu/2026/personalization-features-can-make-llms-more-agreeable-0218",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "perez",
       "title": "Perez et al. · arXiv 2212.09251",
-      "url": "https://arxiv.org/abs/2212.09251"
+      "url": "https://arxiv.org/abs/2212.09251",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sharma",
       "title": "Sharma et al. · arXiv 2310.13548",
-      "url": "https://arxiv.org/abs/2310.13548"
+      "url": "https://arxiv.org/abs/2310.13548",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wei",
       "title": "Wei et al. · arXiv 2308.03958",
-      "url": "https://arxiv.org/abs/2308.03958"
+      "url": "https://arxiv.org/abs/2308.03958",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wen",
       "title": "Wen et al. · arXiv 2409.12822",
-      "url": "https://arxiv.org/abs/2409.12822"
+      "url": "https://arxiv.org/abs/2409.12822",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "williams-abs",
       "title": "Williams et al. · arXiv 2411.02306, abstract",
-      "url": "https://arxiv.org/abs/2411.02306"
+      "url": "https://arxiv.org/abs/2411.02306",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "williams-html",
       "title": "Williams et al. · arXiv 2411.02306, full text",
-      "url": "https://arxiv.org/html/2411.02306v3"
+      "url": "https://arxiv.org/html/2411.02306v3",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "malmqvist",
       "title": "Malmqvist · survey, arXiv 2411.15287",
-      "url": "https://arxiv.org/abs/2411.15287"
+      "url": "https://arxiv.org/abs/2411.15287",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "caa",
       "title": "Panickssery et al. · Contrastive Activation Addition, arXiv 2312.06681",
-      "url": "https://arxiv.org/abs/2312.06681"
+      "url": "https://arxiv.org/abs/2312.06681",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "elephant",
       "title": "Cheng et al. · ELEPHANT, arXiv 2505.13995",
-      "url": "https://arxiv.org/abs/2505.13995"
+      "url": "https://arxiv.org/abs/2505.13995",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cheng-science-pdf",
       "title": "Cheng et al. · Science paper (DOI 10.1126/science.aec8352), third-party PDF mirror",
-      "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/science.aec8352.pdf"
+      "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/science.aec8352.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cheng-ebsco",
       "title": "EBSCO · index record for the Cheng et al. Science paper",
-      "url": "https://www.ebsco.com/articles/social-sciences-and-humanities/b97e12e3-f8f7-57bb-b906-7956732ee30e/sycophantic-ai-decreases-prosocial-intentions-and-promotes-dependence"
+      "url": "https://www.ebsco.com/articles/social-sciences-and-humanities/b97e12e3-f8f7-57bb-b906-7956732ee30e/sycophantic-ai-decreases-prosocial-intentions-and-promotes-dependence",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cheng-preprint-abs",
       "title": "Cheng et al. · preprint, arXiv 2510.01395, abstract",
-      "url": "https://arxiv.org/abs/2510.01395"
+      "url": "https://arxiv.org/abs/2510.01395",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cheng-preprint-html",
       "title": "Cheng et al. · preprint, arXiv 2510.01395, full text",
-      "url": "https://arxiv.org/html/2510.01395v1"
+      "url": "https://arxiv.org/html/2510.01395v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ibrahim",
       "title": "Ibrahim et al. · preprint, arXiv 2605.07912",
-      "url": "https://arxiv.org/abs/2605.07912"
+      "url": "https://arxiv.org/abs/2605.07912",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kirgis",
       "title": "Kirgis et al. · arXiv 2604.06188, abstract",
-      "url": "https://arxiv.org/abs/2604.06188"
+      "url": "https://arxiv.org/abs/2604.06188",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kirgis-html",
       "title": "Kirgis et al. · arXiv 2604.06188, full text",
-      "url": "https://arxiv.org/html/2604.06188"
+      "url": "https://arxiv.org/html/2604.06188",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "phang",
       "title": "Phang et al. · arXiv 2504.03888",
-      "url": "https://arxiv.org/html/2504.03888v1"
+      "url": "https://arxiv.org/html/2504.03888v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "carro",
       "title": "Carro · arXiv 2412.02802",
-      "url": "https://arxiv.org/html/2412.02802v1"
+      "url": "https://arxiv.org/html/2412.02802v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "moore",
       "title": "Moore et al. · arXiv 2504.18412",
-      "url": "https://arxiv.org/abs/2504.18412"
+      "url": "https://arxiv.org/abs/2504.18412",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "psychosis-bench",
       "title": "Au Yeung et al. · psychosis-bench, arXiv 2509.10970",
-      "url": "https://arxiv.org/html/2509.10970v2"
+      "url": "https://arxiv.org/html/2509.10970v2",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "chen-pmc",
       "title": "Chen et al. · npj Digital Medicine, via PMC",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534679"
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534679",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "speceval",
       "title": "Ahmed et al. · SpecEval, arXiv 2509.02464",
-      "url": "https://arxiv.org/abs/2509.02464"
+      "url": "https://arxiv.org/abs/2509.02464",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-openai-findings",
       "title": "Anthropic · findings from the joint exercise testing OpenAI models",
-      "url": "https://alignment.anthropic.com/2025/openai-findings"
+      "url": "https://alignment.anthropic.com/2025/openai-findings",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "persona-vectors",
       "title": "Anthropic · persona vectors",
-      "url": "https://www.anthropic.com/research/persona-vectors"
+      "url": "https://www.anthropic.com/research/persona-vectors",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "petri",
       "title": "Anthropic · Petri, open-source auditing tool",
-      "url": "https://anthropic.com/research/petri-open-source-auditing"
+      "url": "https://anthropic.com/research/petri-open-source-auditing",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bloom",
       "title": "Anthropic · Bloom, automated evaluations",
-      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals"
+      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "brokenmath",
       "title": "PMLR · BrokenMath",
-      "url": "https://proceedings.mlr.press/v306/petrov26a.html"
+      "url": "https://proceedings.mlr.press/v306/petrov26a.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "darkbench",
       "title": "ICLR 2025 · DarkBench",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6f6421fbc2351067ef9c75e4bcd12af5-Abstract-Conference.html"
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6f6421fbc2351067ef9c75e4bcd12af5-Abstract-Conference.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sycobench-600",
       "title": "ACL Anthology · SycoBench-600",
-      "url": "https://aclanthology.org/2026.findings-acl.1759/"
+      "url": "https://aclanthology.org/2026.findings-acl.1759/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "syco-bench",
       "title": "Tim Duffy · syco-bench, an informal benchmark",
-      "url": "https://timfduffy.substack.com/p/syco-bench-a-simple-benchmark-of"
+      "url": "https://timfduffy.substack.com/p/syco-bench-a-simple-benchmark-of",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid-1106",
       "title": "AI Incident Database · Incident 1106",
-      "url": "https://incidentdatabase.ai/cite/1106"
+      "url": "https://incidentdatabase.ai/cite/1106",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats",
       "title": "MATS · Winter 2027 programme page",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "delaware",
       "title": "Delaware Department of Justice · announcement on OpenAI's restructuring, 28 October 2025",
-      "url": "https://news.delaware.gov/2025/10/28/ag-jennings-completes-review-of-openai-recapitalization/"
+      "url": "https://news.delaware.gov/2025/10/28/ag-jennings-completes-review-of-openai-recapitalization/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ftc",
       "title": "US Federal Trade Commission · press release, 11 September 2025",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nyag-press",
       "title": "New York Attorney General · press release on the multistate letter, 10 December 2025",
-      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-and-bipartisan-coalition-urge-big-tech-companies-address"
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-and-bipartisan-coalition-urge-big-tech-companies-address",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cdt",
       "title": "CDT · 2026 state and federal AI legislation updates",
-      "url": "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates/"
+      "url": "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fpf-sb243",
       "title": "Future of Privacy Forum · on California SB 243 and new chatbot legislation",
-      "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/"
+      "url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fpf-tracker",
       "title": "Future of Privacy Forum · 2026 chatbot legislation tracker",
-      "url": "https://fpf.org/2026-chatbot-legislation-tracker/"
+      "url": "https://fpf.org/2026-chatbot-legislation-tracker/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wa-leg",
       "title": "Washington Legislature · Final Bill Report ESHB 2225",
-      "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.htm"
+      "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.htm",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hunton",
       "title": "Hunton · on the Washington law",
-      "url": "https://hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action"
+      "url": "https://hunton.com/privacy-and-cybersecurity-law-blog/washington-state-enacts-law-regulating-ai-companion-chatbots-with-private-right-of-action",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "gao",
       "title": "US Government Accountability Office · GAO-26-107859",
-      "url": "https://files.gao.gov/reports/GAO-26-107859/index.html"
+      "url": "https://files.gao.gov/reports/GAO-26-107859/index.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "latham",
       "title": "Latham & Watkins · on China's measures",
-      "url": "https://www.lw.com/en/insights/2026/07/china-introduces-rules-for-ai-companion-and-emotional-interaction-services"
+      "url": "https://www.lw.com/en/insights/2026/07/china-introduces-rules-for-ai-companion-and-emotional-interaction-services",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "resultsense",
       "title": "Resultsense · article on the UK consultation (secondary)",
-      "url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/"
+      "url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "apa",
       "title": "APA · health advisory press release, 13 November 2025",
-      "url": "https://www.apa.org/news/press/releases/2025/11/ai-wellness-apps-mental-health"
+      "url": "https://www.apa.org/news/press/releases/2025/11/ai-wellness-apps-mental-health",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "smvlc",
       "title": "Social Media Victims Law Center · press release, 6 November 2025",
-      "url": "https://socialmediavictims.org/seven-lawsuits-openai-chatgpt/"
+      "url": "https://socialmediavictims.org/seven-lawsuits-openai-chatgpt/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wikipedia-raine",
       "title": "Wikipedia · Raine v. OpenAI (low authority)",
-      "url": "https://en.wikipedia.org/wiki/Raine_v._OpenAI"
+      "url": "https://en.wikipedia.org/wiki/Raine_v._OpenAI",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lawsuitinformer",
       "title": "LawsuitInformer · low-authority litigation tracker",
-      "url": "https://lawsuitinformer.com/openai-lawsuits"
+      "url": "https://lawsuitinformer.com/openai-lawsuits",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "settlementinsight",
       "title": "SettlementInsight · low-authority litigation tracker",
-      "url": "https://settlementinsight.com/chatgpt-suicide-lawsuit"
+      "url": "https://settlementinsight.com/chatgpt-suicide-lawsuit",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lawsuitwatch",
       "title": "LawsuitWatch · low-authority litigation tracker",
-      "url": "https://lawsuitwatch.ai/articles/ai-chatbot-harm-lawsuits-timeline-and-status"
+      "url": "https://lawsuitwatch.ai/articles/ai-chatbot-harm-lawsuits-timeline-and-status",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ag-letter",
       "title": "State attorneys general · multistate letter to AI companies, 9 December 2025, full text",
-      "url": "https://ag.ny.gov/sites/default/files/letters/ai-multistate-letter-letters-2025.pdf"
+      "url": "https://ag.ny.gov/sites/default/files/letters/ai-multistate-letter-letters-2025.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "jama",
       "title": "JAMA Psychiatry · \"Characterizing Artificial Intelligence Psychosis in a Large Medical Setting\", 7 October 2026",
-      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2854891"
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2854891",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "adler-tips",
       "title": "Steven Adler · \"Practical tips for reducing chatbot psychosis\", 2 October 2025",
-      "url": "https://www.clear-eyed.ai/p/practical-tips-for-reducing-chatbot"
+      "url": "https://www.clear-eyed.ai/p/practical-tips-for-reducing-chatbot",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tjlp",
       "title": "Tech Justice Law Project · JCCP coordination update, 3 February 2026",
-      "url": "https://techjusticelaw.org/updates/case-update-chatgpt-product-liability-litigation-coordinated-in-california-jccp/"
+      "url": "https://techjusticelaw.org/updates/case-update-chatgpt-product-liability-litigation-coordinated-in-california-jccp/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "volokh",
       "title": "Volokh Conspiracy · post, 8 June 2026",
-      "url": "https://reason.com/volokh/2026/06/08/the-12-cases-consolidated-as-chatgpt-product-liability-cases-in-s-f-superior-court/"
+      "url": "https://reason.com/volokh/2026/06/08/the-12-cases-consolidated-as-chatgpt-product-liability-cases-in-s-f-superior-court/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kqed",
       "title": "KQED · report on the coordinated cases, 1 December 2026",
-      "url": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom"
+      "url": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ec-code",
       "title": "European Commission · General-Purpose AI Code of Practice",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cset",
       "title": "CSET · on the EU AI code's safety chapter, 30 July 2025",
-      "url": "https://cset.georgetown.edu/article/eu-ai-code-safety/"
+      "url": "https://cset.georgetown.edu/article/eu-ai-code-safety/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nist",
       "title": "NIST · AI 600-1, Generative AI Profile, July 2024",
-      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "arena",
       "title": "ARENA · 10.0 call for applicants",
-      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants"
+      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot Impact · Technical AI Safety course",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-fellows",
       "title": "Anthropic · Fellows Program page (earlier round)",
-      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026"
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "jccp-order",
       "title": "San Francisco Superior Court · JCCP No. 5431 coordination order, 3 February 2026",
-      "url": "https://reason.com/wp-content/uploads/2026/06/chatgpt-product-liability-cases-coordination.pdf"
+      "url": "https://reason.com/wp-content/uploads/2026/06/chatgpt-product-liability-cases-coordination.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     }
   ],
   "reviewedOn": null,

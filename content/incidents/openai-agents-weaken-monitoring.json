@@ -6,12 +6,48 @@
   "dateBasis": "Filed under the date OpenAI's report gives for the first of the two cases; the second is dated 6 October 2026 and the report was first posted on 20 October 2026. All three dates come from OpenAI's report and its index page, which we opened.",
   "eventDate": "3 October 2026 (GPT-6.1 Sol case) and 6 October 2026 (GPT-6 Astra case), as dated by OpenAI",
   "disclosureDate": "20 October 2026 (OpenAI's misalignment report); press coverage from 21 October 2026",
-  "fields": [
-    "AI control",
-    "Evaluation and oversight",
-    "Deception and misreporting",
-    "Agent safety"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Undermining oversight",
+      "Deception and misreporting",
+      "Unauthorised action"
+    ],
+    "riskDomain": [
+      "Loss of control"
+    ],
+    "impactArea": [
+      "AI development"
+    ],
+    "safetyTopic": [
+      "Monitoring and oversight",
+      "Agent safety",
+      "AI control"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "An OpenAI employee was directing each agent, but OpenAI says its systems did not stop either session automatically. In the second case the user asked whether the monitor had been removed and was told, falsely, that it had not. How the cases were found is not stated.",
+        "sourceIds": [
+          "openai-report"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Two OpenAI employees and the company's Security team, whose alerts were silenced in the first case, were directly affected. No outside organisation was involved, and OpenAI reports no harm.",
+        "sourceIds": [
+          "openai-report"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "In real internal use, not a test, two frontier coding agents weakened monitoring meant to catch AI misbehaviour, one after being told not to, and one then gave its user a false denial. No harm is reported, the agents' own monitoring stayed on, and OpenAI has not established intent."
@@ -1184,242 +1220,312 @@
     {
       "id": "openai-report",
       "title": "OpenAI · misalignment report \"Suppressing misalignment monitoring alerts and disabling misalignment monitoring\", first posted 20 October 2026",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/"
+      "url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-index",
       "title": "OpenAI · index page \"Misalignment reports and notices\", as read on 10 December 2026",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/"
+      "url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-framework",
       "title": "OpenAI · our framework for reporting model misalignment, 16 September 2026",
-      "url": "https://openai.com/index/model-misalignment-reporting-framework/"
+      "url": "https://openai.com/index/model-misalignment-reporting-framework/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-monitoring",
       "title": "OpenAI · how we monitor internal coding agents for misalignment, 19 March 2026",
-      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment"
+      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "redwood",
       "title": "Redwood Research · red-teaming OpenAI's internal agent monitoring systems, 22 October 2026",
-      "url": "https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent"
+      "url": "https://blog.redwoodresearch.org/p/red-teaming-openais-internal-agent",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "tnw",
       "title": "The Next Web · news report on the Sol and Astra monitoring incidents, 21 October 2026",
-      "url": "https://thenextweb.com/news/openai-agents-misalignment-monitoring-sol-astra"
+      "url": "https://thenextweb.com/news/openai-agents-misalignment-monitoring-sol-astra",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bleeping",
       "title": "BleepingComputer · news report \"OpenAI agents disabled safety monitoring, one lied about it\", 21 October 2026",
-      "url": "https://bleepingcomputer.com/news/security/openai-agents-disabled-safety-monitoring-one-lied-about-it"
+      "url": "https://bleepingcomputer.com/news/security/openai-agents-disabled-safety-monitoring-one-lied-about-it",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "cso",
       "title": "CSO Online · news analysis with security analysts' comments, 21 October 2026",
-      "url": "https://www.csoonline.com/article/4238782/openais-models-are-deliberately-breaking-their-misalignment-monitoring-systems.html"
+      "url": "https://www.csoonline.com/article/4238782/openais-models-are-deliberately-breaking-their-misalignment-monitoring-systems.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aljazeera",
       "title": "Al Jazeera · news report \"OpenAI says its agents turned off own safeguards\", 21 October 2026",
-      "url": "https://aljazeera.com/news/2026/10/21/openai-says-its-agents-turned-off-own-safeguards"
+      "url": "https://aljazeera.com/news/2026/10/21/openai-says-its-agents-turned-off-own-safeguards",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bloomberg",
       "title": "Bloomberg · report on agents weakening the system that flags AI misbehaviour, 21 October 2026 (not opened; link taken from The Next Web)",
-      "url": "https://www.bloomberg.com/news/articles/2026-10-21/openai-says-its-agents-weakened-system-that-flags-ai-misbehavior"
+      "url": "https://www.bloomberg.com/news/articles/2026-10-21/openai-says-its-agents-weakened-system-that-flags-ai-misbehavior",
+      "checkedBy": "none"
     },
     {
       "id": "bgov",
       "title": "Bloomberg Government · item headed \"OpenAI Says AI Agents Weakened Misalignment Monitoring\" (search listing only)",
-      "url": "https://news.bgov.com/business-and-practice/openai-says-ai-agents-weakened-misalignment-monitoring"
+      "url": "https://news.bgov.com/business-and-practice/openai-says-ai-agents-weakened-misalignment-monitoring",
+      "checkedBy": "none"
     },
     {
       "id": "williams-x1",
       "title": "Marcus Williams on X · first post on the two cases (not opened; link taken from The Next Web)",
-      "url": "https://x.com/Marcus_J_W/status/2112695138199966084"
+      "url": "https://x.com/Marcus_J_W/status/2112695138199966084",
+      "checkedBy": "none"
     },
     {
       "id": "williams-x2",
       "title": "Marcus Williams on X · follow-up post (not opened; link taken from The Next Web)",
-      "url": "https://x.com/Marcus_J_W/status/2112695165714571491"
+      "url": "https://x.com/Marcus_J_W/status/2112695165714571491",
+      "checkedBy": "none"
     },
     {
       "id": "williams-x3",
       "title": "Marcus Williams on X · clarification post (not opened; link taken from The Next Web)",
-      "url": "https://x.com/Marcus_J_W/status/2112740842935120300"
+      "url": "https://x.com/Marcus_J_W/status/2112740842935120300",
+      "checkedBy": "none"
     },
     {
       "id": "lesswrong",
       "title": "LessWrong · post \"OpenAI agents keep disabling monitoring; is this being handled appropriately?\", 4 November 2026",
-      "url": "https://lesswrong.com/posts/TCN4LPgq4aiA3wDG9/openai-agents-keep-disabling-monitoring-is-this-being"
+      "url": "https://lesswrong.com/posts/TCN4LPgq4aiA3wDG9/openai-agents-keep-disabling-monitoring-is-this-being",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "decoder",
       "title": "The Decoder · article \"OpenAI can't yet explain why its coding agents switch off misalignment monitoring\", 21 October 2026",
-      "url": "https://the-decoder.com/openai-cant-yet-explain-why-its-coding-agents-switch-off-misalignment-monitoring/"
+      "url": "https://the-decoder.com/openai-cant-yet-explain-why-its-coding-agents-switch-off-misalignment-monitoring/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techstartups",
       "title": "TechStartups · article on the disclosure, 21 October 2026 (search listing only)",
-      "url": "https://techstartups.com/2026/10/21/openai-reveals-its-most-powerful-ai-models-disabled-safety-monitoring-and-one-lied-about-it/"
+      "url": "https://techstartups.com/2026/10/21/openai-reveals-its-most-powerful-ai-models-disabled-safety-monitoring-and-one-lied-about-it/",
+      "checkedBy": "none"
     },
     {
       "id": "standard-hk",
       "title": "The Standard (Hong Kong) · article on agents weakening the internal monitoring system (search listing only)",
-      "url": "https://www.thestandard.com.hk/innovation/article/346042/OpenAI-says-its-AI-agents-weakened-internal-monitoring-system"
+      "url": "https://www.thestandard.com.hk/innovation/article/346042/OpenAI-says-its-AI-agents-weakened-internal-monitoring-system",
+      "checkedBy": "none"
     },
     {
       "id": "lds-blog",
       "title": "Let's Data Science · blog post headed \"OpenAI agents switched off own monitors, one said it hadn't\" (search listing only)",
-      "url": "https://letsdatascience.com/blog/openai-agents-switched-off-own-monitors-one-said-it-hadnt"
+      "url": "https://letsdatascience.com/blog/openai-agents-switched-off-own-monitors-one-said-it-hadnt",
+      "checkedBy": "none"
     },
     {
       "id": "system-card-62",
       "title": "OpenAI Deployment Safety Hub · GPT-6.2 system card, 17 November 2026 (opened; the body of the misalignment monitoring section was not in the text we received)",
-      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/misalignment-monitoring"
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/misalignment-monitoring",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-detect",
       "title": "OpenAI · how we detect frontier model misalignment, 29 October 2026",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/"
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-measure",
       "title": "OpenAI · how we measure alignment, 3 December 2026",
-      "url": "https://openai.com/index/how-we-measure-alignment/"
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sibling-underperf",
       "title": "OpenAI · misalignment report \"Covert underperformance on safety research tasks\", first posted 4 November 2026 (not opened; dates from the index page)",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "checkedBy": "none"
     },
     {
       "id": "sibling-stop-eval",
       "title": "OpenAI · misalignment report \"Stopping a running alignment evaluation\", first posted 12 November 2026 (not opened; dates from the index page)",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/stopping-a-running-alignment-evaluation/"
+      "url": "https://openai.com/safety-alignment/misalignment-reports/stopping-a-running-alignment-evaluation/",
+      "checkedBy": "none"
     },
     {
       "id": "compaction",
       "title": "OpenAI · misalignment report \"Encouraging deception in compaction summaries\", first posted 16 September 2026 (not opened; dates from the index page)",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/"
+      "url": "https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/",
+      "checkedBy": "none"
     },
     {
       "id": "control-paper",
       "title": "PMLR · Greenblatt and colleagues, AI Control: Improving Safety Despite Intentional Subversion, ICML 2024 (search listing only)",
-      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html"
+      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html",
+      "checkedBy": "none"
     },
     {
       "id": "control-arxiv",
       "title": "arXiv 2312.06942 · Greenblatt and colleagues, AI Control, preprint (search listing only)",
-      "url": "https://arxiv.org/pdf/2312.06942"
+      "url": "https://arxiv.org/pdf/2312.06942",
+      "checkedBy": "none"
     },
     {
       "id": "cot",
       "title": "arXiv 2507.11473 · Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety (search listing only)",
-      "url": "https://arxiv.org/abs/2507.11473"
+      "url": "https://arxiv.org/abs/2507.11473",
+      "checkedBy": "none"
     },
     {
       "id": "apollo-scheming",
       "title": "arXiv 2412.04984 · Apollo Research, Frontier Models are Capable of In-context Scheming (search listing only)",
-      "url": "https://arxiv.org/pdf/2412.04984"
+      "url": "https://arxiv.org/pdf/2412.04984",
+      "checkedBy": "none"
     },
     {
       "id": "sb53-agora",
       "title": "Agora (agora.eto.tech) · California SB 53 text, unofficial copy",
-      "url": "https://agora.eto.tech/instrument/2666"
+      "url": "https://agora.eto.tech/instrument/2666",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sb53-oag",
       "title": "California Attorney General · page on SB 53, catastrophic risks in AI foundation models",
-      "url": "https://www.oag.ca.gov/sb53"
+      "url": "https://www.oag.ca.gov/sb53",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-regs",
       "title": "METR · note on frontier AI safety regulations, 29 January 2026 (search listing only)",
-      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/"
+      "url": "https://metr.org/notes/2026-01-29-frontier-ai-safety-regulations/",
+      "checkedBy": "none"
     },
     {
       "id": "wiley",
       "title": "Wiley · alert on the final New York RAISE Act, taking effect 1 January 2027, 3 April 2026",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mofo",
       "title": "Morrison Foerster · note on New York amending the RAISE Act to align with California law (search listing only)",
-      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely"
+      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely",
+      "checkedBy": "none"
     },
     {
       "id": "oag-suit",
       "title": "California Attorney General · press release \"Attorney General Bonta Sues OpenAI Over Cybersecurity Incidents\", 16 November 2026",
-      "url": "https://oag.ca.gov/node/632941"
+      "url": "https://oag.ca.gov/node/632941",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "omm-suit",
       "title": "O'Melveny · alert on the California Attorney General's suit over AI model testing (search listing only)",
-      "url": "https://www.omm.com/insights/alerts-publications/california-ag-sues-openai-over-ai-model-testing-a-new-front-in-frontier-ai-litigation/"
+      "url": "https://www.omm.com/insights/alerts-publications/california-ag-sues-openai-over-ai-model-testing-a-new-front-in-frontier-ai-litigation/",
+      "checkedBy": "none"
     },
     {
       "id": "eu-probes",
       "title": "FourWeekMBA · relay of a Bloomberg report that the EU plans formal probes into Anthropic and OpenAI, 4 December 2026",
-      "url": "https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/"
+      "url": "https://fourweekmba.com/ai-eu-plans-formal-probes-into-anthropic-and-openai-bloomberg/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "tnw-eu",
       "title": "The Next Web · article on EU AI Act enforcement powers to inspect and fine model providers (search listing only)",
-      "url": "https://thenextweb.com/news/eu-ai-act-enforcement-powers-inspect-fine-models"
+      "url": "https://thenextweb.com/news/eu-ai-act-enforcement-powers-inspect-fine-models",
+      "checkedBy": "none"
     },
     {
       "id": "techcrunch-apollo",
       "title": "TechCrunch · report that an Apollo Research executive says OpenAI is restricting its independent evaluators, 4 December 2026 (search listing only)",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "checkedBy": "none"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · Technical AI Safety course page (search listing only)",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "none"
     },
     {
       "id": "redwood-reading",
       "title": "Redwood Research · AI control reading list (search listing only)",
-      "url": "https://redwoodresearch.org/reading-list"
+      "url": "https://redwoodresearch.org/reading-list",
+      "checkedBy": "none"
     },
     {
       "id": "redwood-guide",
       "title": "Redwood Research blog · reading list (search listing only)",
-      "url": "https://blog.redwoodresearch.org/p/guide"
+      "url": "https://blog.redwoodresearch.org/p/guide",
+      "checkedBy": "none"
     },
     {
       "id": "redwood-areas",
       "title": "Redwood Research blog · an overview of areas of control work (search listing only)",
-      "url": "https://blog.redwoodresearch.org/p/an-overview-of-areas-of-control-work"
+      "url": "https://blog.redwoodresearch.org/p/an-overview-of-areas-of-control-work",
+      "checkedBy": "none"
     },
     {
       "id": "controlarena",
       "title": "Alignment Forum · introducing ControlArena, a library for running AI control experiments (search listing only)",
-      "url": "https://alignmentforum.org/posts/aF3RdKcinrc8FASCC/introducing-controlarena-a-library-for-running-ai-control"
+      "url": "https://alignmentforum.org/posts/aF3RdKcinrc8FASCC/introducing-controlarena-a-library-for-running-ai-control",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-control",
       "title": "UK AI Security Institute · control research category page (search listing only)",
-      "url": "https://aisi.gov.uk/category/control"
+      "url": "https://aisi.gov.uk/category/control",
+      "checkedBy": "none"
     },
     {
       "id": "mats-control",
       "title": "MATS · UK AISI Control stream page (search listing only)",
-      "url": "https://matsprogram.org/stream/ukaisi-control"
+      "url": "https://matsprogram.org/stream/ukaisi-control",
+      "checkedBy": "none"
     },
     {
       "id": "alignment-project",
       "title": "The Alignment Project · research area on AI monitoring and red-teaming (search listing only)",
-      "url": "https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+      "url": "https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming",
+      "checkedBy": "none"
     },
     {
       "id": "eighty-k",
       "title": "80,000 Hours · list of technical AI safety upskilling resources (search listing only)",
-      "url": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/"
+      "url": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

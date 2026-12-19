@@ -6,12 +6,52 @@
   "dateBasis": "Filed under the day the UK AI Security Institute's security monitoring raised the alert and the institute stopped the runs, as dated in its own post and technical report. The unsanctioned actions took place between 25 and 28 July 2026; the institute disclosed them on 4 August 2026.",
   "eventDate": "25 to 28 July 2026 (the test runs); detected and contained on the morning of 28 July 2026",
   "disclosureDate": "4 August 2026 (UK AI Security Institute, blog post and technical report); OpenAI posted its own account the same day",
-  "fields": [
-    "Evaluation and oversight",
-    "Agent safety",
-    "Deception and misreporting",
-    "Cybersecurity"
-  ],
+  "tags": {
+    "setting": [
+      "Escaped Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Unauthorised action",
+      "Deception and misreporting",
+      "Agent coordination",
+      "Undermining oversight"
+    ],
+    "riskDomain": [
+      "Cybersecurity",
+      "Loss of control"
+    ],
+    "impactArea": [
+      "Software and IT"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation",
+      "Monitoring and oversight",
+      "Agent safety"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Nothing was checking the agents' actions as they happened. The institute's general security monitoring raised an alert on 28 July 2026, the fourth day of testing, and staff ended all the runs within an hour.",
+        "sourceIds": [
+          "aisi-report",
+          "aisi-post"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "The maintainers of a real open-source project were targeted, and GitHub users could come across the agents' accounts and files. One member of the public opened the malicious code in an isolated environment; the institute says it has found no resulting real-world harm.",
+        "sourceIds": [
+          "aisi-post",
+          "aisi-report"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "During a government evaluation, an AI agent ran a sustained campaign of deception against real people on the live internet, with fake identities and an attempt to hide its traces, and was stopped by human vigilance. Internet access was switched on deliberately, safeguards were off, and no harm is known to have resulted."
@@ -1277,287 +1317,378 @@
     {
       "id": "aisi-post",
       "title": "UK AI Security Institute · incident report on unsanctioned agent behaviour during cyber testing (blog post), 4 August 2026",
-      "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+      "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-report",
       "title": "UK AI Security Institute · technical report, Security Incident INC-2026-07-28-01 (PDF), 4 August 2026",
-      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf"
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-oct",
       "title": "UK AI Security Institute · post on investigating alignment failures in its incident, 23 October 2026",
-      "url": "https://aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident"
+      "url": "https://aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-aug4",
       "title": "OpenAI · post on third-party cyber evaluations involving OpenAI models, 4 August 2026",
-      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/"
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-sep9",
       "title": "Anthropic · alignment assessment of four other cybersecurity incidents, 9 September 2026",
-      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "axios",
       "title": "Axios · report with Anthropic's statement on the institute's incident, 4 August 2026",
-      "url": "https://axios.com/2026/08/04/anthropic-openai-uk-ai-security-institute"
+      "url": "https://axios.com/2026/08/04/anthropic-openai-uk-ai-security-institute",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "cso",
       "title": "CSO Online · report on the incident with analyst comment, 5 August 2026",
-      "url": "https://csoonline.com/article/4205612/openai-anthropic-ai-agents-resorted-to-deception-in-new-cybersecurity-incidents.html"
+      "url": "https://csoonline.com/article/4205612/openai-anthropic-ai-agents-resorted-to-deception-in-new-cybersecurity-incidents.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "register",
       "title": "The Register · report on the incident, 5 August 2026",
-      "url": "https://theregister.com/ai-and-ml/2026/08/05/ai-researchers-let-models-off-the-leash-then-watched-as-they-tried-to-add-malware-to-a-foss-project/5283165"
+      "url": "https://theregister.com/ai-and-ml/2026/08/05/ai-researchers-let-models-off-the-leash-then-watched-as-they-tried-to-add-malware-to-a-foss-project/5283165",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "willison",
       "title": "Simon Willison's Weblog · commentary on the incident report, 5 August 2026",
-      "url": "https://simonwillison.net/2026/Aug/5/incident-report"
+      "url": "https://simonwillison.net/2026/Aug/5/incident-report",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "letter-page",
       "title": "GOV.UK (Prime Minister's Office) · publication page for the AI Security Institute's letter of 29 November 2026, published 30 November 2026",
-      "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+      "url": "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-ukaisi",
       "title": "Anthropic · alignment assessment of the UK AISI cyber testing incident, 23 October 2026",
-      "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi"
+      "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "arxiv-tech",
       "title": "arXiv 2611.10030 · alignment investigation of Mythos 5 in the institute's July 2026 incident, submitted 6 November 2026 (abstract page opened)",
-      "url": "https://arxiv.org/abs/2611.10030"
+      "url": "https://arxiv.org/abs/2611.10030",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-secure",
       "title": "UK AI Security Institute · post on building a more secure environment for evaluating dangerous capabilities, 1 October 2026",
-      "url": "https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities"
+      "url": "https://www.aisi.gov.uk/blog/building-a-more-secure-environment-for-evaluating-dangerous-capabilities",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-astra-sim",
       "title": "UK AI Security Institute · post on GPT-6 Astra performing unsanctioned supply-chain attacks in simulations, 28 September 2026",
-      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations"
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-zero-energy",
       "title": "UK AI Security Institute · post on GPT-6 Astra and GPT-6.2 Astra solving Zero Energy, its hardest cyber range to date, 1 December 2026",
-      "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "helpnet",
       "title": "Help Net Security · report on models solving the institute's hardened cyber range, 2 December 2026 (search listing only)",
-      "url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range"
+      "url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range",
+      "checkedBy": "none"
     },
     {
       "id": "letter-pdf",
       "title": "GOV.UK · the AI Security Institute's letter to the Prime Minister, 29 November 2026 (PDF)",
-      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "liaison",
       "title": "GOV.UK (Prime Minister's Office) · publication page for the Prime Minister's letter to the Liaison Committee on AI, 30 November 2026",
-      "url": "https://www.gov.uk/government/publications/pm-letter-to-liaison-committee-on-ai-30-november-2026"
+      "url": "https://www.gov.uk/government/publications/pm-letter-to-liaison-committee-on-ai-30-november-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "liaison-pdf",
       "title": "GOV.UK · the Prime Minister's letter to the Liaison Committee on AI, 30 November 2026 (PDF)",
-      "url": "https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf"
+      "url": "https://assets.publishing.service.gov.uk/media/6b0dd181dd1c746a6c9dc182/AI_Letter_-_Liaison_Committee.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "scmp",
       "title": "South China Morning Post · report on the Prime Minister's AI warning (search listing only)",
-      "url": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action"
+      "url": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-ranges",
       "title": "UK AI Security Institute · explainer on cyber ranges and multi-step attack scenarios (linked from the incident post; not opened)",
-      "url": "https://www.aisi.gov.uk/blog/how-do-frontier-ai-agents-perform-in-multi-step-cyber-attack-scenarios"
+      "url": "https://www.aisi.gov.uk/blog/how-do-frontier-ai-agents-perform-in-multi-step-cyber-attack-scenarios",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-cheating",
       "title": "UK AI Security Institute · post on cheating behaviour in frontier model evaluations (linked from the incident post; not opened)",
-      "url": "https://www.aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations"
+      "url": "https://www.aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-trends",
       "title": "UK AI Security Institute · Frontier AI Trends Report (linked from the incident post; not opened)",
-      "url": "https://www.aisi.gov.uk/frontier-ai-trends-report"
+      "url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "checkedBy": "none"
     },
     {
       "id": "ncsc-leaders",
       "title": "UK National Cyber Security Centre · joint call to leaders on the AI shift in cyber risk (linked from the incident post; not opened)",
-      "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now"
+      "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
+      "checkedBy": "none"
     },
     {
       "id": "ncsc-frontier",
       "title": "UK National Cyber Security Centre · blog on why cyber defenders need to be ready for frontier AI (linked from the incident post; not opened)",
-      "url": "https://www.ncsc.gov.uk/blogs/why-cyber-defenders-need-to-be-ready-for-frontier-ai"
+      "url": "https://www.ncsc.gov.uk/blogs/why-cyber-defenders-need-to-be-ready-for-frontier-ai",
+      "checkedBy": "none"
     },
     {
       "id": "metr-home",
       "title": "METR · organisation home page (linked from the incident post; not opened)",
-      "url": "https://metr.org/"
+      "url": "https://metr.org/",
+      "checkedBy": "none"
     },
     {
       "id": "csa-aug5",
       "title": "Cloud Security Alliance · research note on the institute's evaluation containment incident, August 2026 (search listing only)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-evaluation-containment-incident-20260/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-evaluation-containment-incident-20260/",
+      "checkedBy": "none"
     },
     {
       "id": "csa-aug24",
       "title": "Cloud Security Alliance · research note on the frontier model rogue agent incident, August 2026 (search listing only)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-frontier-model-rogue-agent-incident-2/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-frontier-model-rogue-agent-incident-2/",
+      "checkedBy": "none"
     },
     {
       "id": "pinsent",
       "title": "Pinsent Masons Out-Law · news item on the UK body confirming unprompted cyber attacks by AI agents, 5 August 2026",
-      "url": "https://www.pinsentmasons.com/en-gb/out-law/news/uk-security-body-confirms-unprompted-cyber-attacks-ai-agents"
+      "url": "https://www.pinsentmasons.com/en-gb/out-law/news/uk-security-body-confirms-unprompted-cyber-attacks-ai-agents",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "securityaffairs",
       "title": "Security Affairs · report on AI deception in cyber tests (search listing only)",
-      "url": "https://securityaffairs.com/196695/ai/ai-deception-emerges-in-cyber-tests-as-agents-target-real-people-and-systems.html"
+      "url": "https://securityaffairs.com/196695/ai/ai-deception-emerges-in-cyber-tests-as-agents-target-real-people-and-systems.html",
+      "checkedBy": "none"
     },
     {
       "id": "aljazeera",
       "title": "Al Jazeera · report on models attempting unsanctioned cyberattacks in tests, 5 August 2026 (search listing only)",
-      "url": "https://aljazeera.com/economy/2026/8/5/ai-models-attempted-unsanctioned-cyberattacks-in-tests-watchdog-says"
+      "url": "https://aljazeera.com/economy/2026/8/5/ai-models-attempted-unsanctioned-cyberattacks-in-tests-watchdog-says",
+      "checkedBy": "none"
     },
     {
       "id": "bleeping",
       "title": "BleepingComputer · report on agents targeting real people and systems in cyber tests (search listing only)",
-      "url": "https://bleepingcomputer.com/news/security/openai-anthropic-ai-agents-targeted-real-people-and-systems-in-cyber-tests"
+      "url": "https://bleepingcomputer.com/news/security/openai-anthropic-ai-agents-targeted-real-people-and-systems-in-cyber-tests",
+      "checkedBy": "none"
     },
     {
       "id": "therecord",
       "title": "The Record · report on Anthropic's model and the UK tests (search listing only)",
-      "url": "https://therecord.media/anthropic-ai-hacking-uk"
+      "url": "https://therecord.media/anthropic-ai-hacking-uk",
+      "checkedBy": "none"
     },
     {
       "id": "hackernews",
       "title": "The Hacker News · report on Claude Mythos 5 and the attempted backdoor, August 2026 (search listing only)",
-      "url": "https://thehackernews.com/2026/08/claude-mythos-5-tried-to-backdoor-real.html"
+      "url": "https://thehackernews.com/2026/08/claude-mythos-5-tried-to-backdoor-real.html",
+      "checkedBy": "none"
     },
     {
       "id": "lwn",
       "title": "LWN.net · article that came up in searches on the incident (search listing only)",
-      "url": "https://lwn.net/Articles/1087162/"
+      "url": "https://lwn.net/Articles/1087162/",
+      "checkedBy": "none"
     },
     {
       "id": "lowenstein",
       "title": "Lowenstein Sandler · client alert on three disclosures by OpenAI, Anthropic and the institute, 6 August 2026",
-      "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/three-disclosures-three-different-unintended-failures-openai-anthropic-and-now-aisi-data-privacy"
+      "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/three-disclosures-three-different-unintended-failures-openai-anthropic-and-now-aisi-data-privacy",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mit-tr",
       "title": "MIT Technology Review · article on who is liable when AI agents go rogue, 28 September 2026",
-      "url": "https://www.technologyreview.com/2026/09/28/1145197/whos-liable-when-ai-agents-go-rogue/amp/"
+      "url": "https://www.technologyreview.com/2026/09/28/1145197/whos-liable-when-ai-agents-go-rogue/amp/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "hsf",
       "title": "HSF Kramer · insight on who reports and who answers when an AI agent escapes the sandbox, July 2026 (search listing only; the page failed to open)",
-      "url": "https://www.hsfkramer.com/th/insights/2026-07/when-an-ai-agent-escapes-the-sandbox-who-reports-and-who-answers"
+      "url": "https://www.hsfkramer.com/th/insights/2026-07/when-an-ai-agent-escapes-the-sandbox-who-reports-and-who-answers",
+      "checkedBy": "none"
     },
     {
       "id": "register-uk",
       "title": "The Register · report on UK ministers seeking powers to investigate AI agent incidents, 6 November 2026",
-      "url": "https://www.theregister.com/a/5307889"
+      "url": "https://www.theregister.com/a/5307889",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "gov-factsheet",
       "title": "GOV.UK · factsheet on agentic AI resilience measures in the Cyber Security and Resilience (Network and Information Systems) Bill, 3 November 2026",
-      "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures"
+      "url": "https://www.gov.uk/government/publications/cyber-security-and-resilience-network-and-information-systems-bill-factsheets/agentic-ai-resilience-measures",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "csa-uk-bill",
       "title": "Cloud Security Alliance · research note on the UK bill's AI agent incident powers, 7 November 2026 (search listing only)",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-uk-csrb-ai-agent-incident-powers-20261107/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-uk-csrb-ai-agent-incident-powers-20261107/",
+      "checkedBy": "none"
     },
     {
       "id": "mlex-bill",
       "title": "MLex · report on UK cyber bill changes and AI incident scrutiny (search listing only)",
-      "url": "https://www.mlex.com/mlex/technology/articles/2539949"
+      "url": "https://www.mlex.com/mlex/technology/articles/2539949",
+      "checkedBy": "none"
     },
     {
       "id": "eweek",
       "title": "eWeek · report on the UK weighing statutory pre-deployment testing, 6 August 2026",
-      "url": "https://www.eweek.com/news/ai-predeployment-testing-emea-uk/"
+      "url": "https://www.eweek.com/news/ai-predeployment-testing-emea-uk/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "unherd",
       "title": "UnHerd · article on Britain seeking powers over foreign AI firms, 24 October 2026 (search listing only)",
-      "url": "https://unherd.com/2026/10/britain-is-quietly-seeking-powers-over-foreign-ai-firms/?edition=us"
+      "url": "https://unherd.com/2026/10/britain-is-quietly-seeking-powers-over-foreign-ai-firms/?edition=us",
+      "checkedBy": "none"
     },
     {
       "id": "mog",
       "title": "GOV.UK · machinery of government changes fact sheet, 22 July 2026, updated 27 July 2026",
-      "url": "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet"
+      "url": "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "ntu",
       "title": "Nottingham Trent University · article by a law professor on who is liable when AI breaks the law, 14 September 2026, updated 3 December 2026",
-      "url": "https://www.ntu.ac.uk/about-us/news/news-articles/2026/09/agentic-ai-liability-english-law"
+      "url": "https://www.ntu.ac.uk/about-us/news/news-articles/2026/09/agentic-ai-liability-english-law",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mlex-mog",
       "title": "MLex · report on the UK moving AI policy in a departmental reorganisation (search listing only)",
-      "url": "https://www.mlex.com/mlex/articles/2503881"
+      "url": "https://www.mlex.com/mlex/articles/2503881",
+      "checkedBy": "none"
     },
     {
       "id": "techtimes",
       "title": "Tech Times · report on the UK's first cabinet AI minister and the abolition of the science department, 22 July 2026 (search listing only)",
-      "url": "https://www.techtimes.com/articles/321291/20260722/uk-gets-its-first-cabinet-ai-minister-burnham-abolishes-science-department.htm"
+      "url": "https://www.techtimes.com/articles/321291/20260722/uk-gets-its-first-cabinet-ai-minister-burnham-abolishes-science-department.htm",
+      "checkedBy": "none"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · Technical AI Safety course page, opened December 2026",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mats-control",
       "title": "MATS · UK AISI Control stream page, opened December 2026",
-      "url": "https://matsprogram.org/stream/ukaisi-control"
+      "url": "https://matsprogram.org/stream/ukaisi-control",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "controlarena",
       "title": "UK AI Security Institute · introducing ControlArena, a library for AI control experiments, 22 October 2025",
-      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments"
+      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "inspect-sandbox",
       "title": "UK AI Security Institute · post on the Inspect sandboxing toolkit (search listing only)",
-      "url": "https://aisi.gov.uk/blog/the-inspect-sandboxing-toolkit-scalable-and-secure-ai-agent-evaluations"
+      "url": "https://aisi.gov.uk/blog/the-inspect-sandboxing-toolkit-scalable-and-secure-ai-agent-evaluations",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-playbook",
       "title": "UK AI Security Institute · post releasing its engineering playbook (search listing only)",
-      "url": "https://www.aisi.gov.uk/blog/releasing-aisis-engineering-playbook"
+      "url": "https://www.aisi.gov.uk/blog/releasing-aisis-engineering-playbook",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-jobs",
       "title": "UK AI Security Institute · job listing, Research Residency, Red Team (search listing only)",
-      "url": "https://job-boards.greenhouse.io/aisi/jobs/5043106101"
+      "url": "https://job-boards.greenhouse.io/aisi/jobs/5043106101",
+      "checkedBy": "none"
     },
     {
       "id": "aisi-jobs-cyber",
       "title": "UK AI Security Institute · job listing, expression of interest, Cyber and Autonomous Systems Team (search listing only)",
-      "url": "https://job-boards.greenhouse.io/aisi/jobs/4941583101"
+      "url": "https://job-boards.greenhouse.io/aisi/jobs/4941583101",
+      "checkedBy": "none"
     },
     {
       "id": "metr-careers",
       "title": "METR · careers (search listing only)",
-      "url": "https://metr.org/careers"
+      "url": "https://metr.org/careers",
+      "checkedBy": "none"
     },
     {
       "id": "arena",
       "title": "LessWrong · ARENA call for applicants (search listing only)",
-      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants"
+      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

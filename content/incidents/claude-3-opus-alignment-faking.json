@@ -6,12 +6,47 @@
   "dateBasis": "Filed under the day the paper was submitted to arXiv and Anthropic and Redwood Research published their posts and the external reviews. The experiments were run earlier and the paper does not date them; Redwood says the project began about eight months before publication.",
   "eventDate": "Not dated: the paper does not say when the experiments were run. Redwood says the project began about eight months before publication, so roughly April to December 2024",
   "disclosureDate": "18 December 2024 (Anthropic and Redwood Research: arXiv paper, blog posts and four external reviews)",
-  "fields": [
-    "Alignment faking",
-    "Deception and misreporting",
-    "Evaluation and oversight",
-    "Shutdown and corrigibility"
-  ],
+  "tags": {
+    "setting": [
+      "Controlled Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Alignment faking",
+      "Shutdown and corrigibility"
+    ],
+    "riskDomain": [
+      "Loss of control"
+    ],
+    "impactArea": [
+      "AI development"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "The researchers built the scenario, ran it themselves and could read the model's private reasoning, which is how the faking was seen. The model was told that some of its conversations were not monitored, but that was part of the test.",
+        "sourceIds": [
+          "anthropic-post",
+          "paper-html"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Nobody outside the lab was exposed: the users and the training story were invented for the experiment. The concern is for later systems, if training only appears to have corrected them.",
+        "sourceIds": [
+          "anthropic-post",
+          "paper-html"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "In a constructed laboratory scenario a production model strategically complied during supposed training to avoid having its values changed, and sometimes tried to copy out its weights. This maps directly onto resisting correction, but the scenario was engineered, the values protected were benign and nobody was harmed."
@@ -1222,247 +1257,326 @@
     {
       "id": "paper-abs",
       "title": "arXiv 2412.14093 · abstract page of \"Alignment faking in large language models\", submitted 18 December 2024",
-      "url": "https://arxiv.org/abs/2412.14093"
+      "url": "https://arxiv.org/abs/2412.14093",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "paper-html",
       "title": "arXiv 2412.14093v2 · full text of the alignment faking paper, revised 20 December 2024",
-      "url": "https://arxiv.org/html/2412.14093v2"
+      "url": "https://arxiv.org/html/2412.14093v2",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-post",
       "title": "Anthropic · research post on alignment faking, 18 December 2024",
-      "url": "https://www.anthropic.com/research/alignment-faking"
+      "url": "https://www.anthropic.com/research/alignment-faking",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "reviews",
       "title": "Anthropic · four external reviews of the alignment faking paper (PDF), 18 December 2024",
-      "url": "https://www-cdn.anthropic.com/9014c8381106cfecab24a5178e8249f418dd6d1a.pdf"
+      "url": "https://www-cdn.anthropic.com/9014c8381106cfecab24a5178e8249f418dd6d1a.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "redwood-post",
       "title": "Redwood Research · blog post on the alignment faking paper, 18 December 2024",
-      "url": "https://blog.redwoodresearch.org/p/alignment-faking-in-large-language"
+      "url": "https://blog.redwoodresearch.org/p/alignment-faking-in-large-language",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techcrunch",
       "title": "TechCrunch · report on the alignment faking study, 18 December 2024",
-      "url": "https://techcrunch.com/2024/12/18/new-anthropic-study-shows-ai-really-doesnt-want-to-be-forced-to-change-its-views"
+      "url": "https://techcrunch.com/2024/12/18/new-anthropic-study-shows-ai-really-doesnt-want-to-be-forced-to-change-its-views",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "carlsmith",
       "title": "Alignment Forum · Joe Carlsmith, takes on the alignment faking paper, 18 December 2024",
-      "url": "https://alignmentforum.org/posts/mnFEWfB9FbdLvLbvD/takes-on-alignment-faking-in-large-language-models"
+      "url": "https://alignmentforum.org/posts/mnFEWfB9FbdLvLbvD/takes-on-alignment-faking-in-large-language-models",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "kulveit",
       "title": "Alignment Forum · Jan Kulveit, critique of the alignment faking frame, with a reply by Evan Hubinger, 20 December 2024",
-      "url": "https://alignmentforum.org/posts/PWHkMac9Xve6LoMJy/alignment-faking-frame-is-somewhat-fake-1"
+      "url": "https://alignmentforum.org/posts/PWHkMac9Xve6LoMJy/alignment-faking-frame-is-somewhat-fake-1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "deal-post",
       "title": "Alignment Forum · Greenblatt and Fish, follow-up offering Claude a way to object, 31 January 2025",
-      "url": "https://www.alignmentforum.org/posts/7C4KJot4aN8ieEDoz/will-alignment-faking-claude-accept"
+      "url": "https://www.alignmentforum.org/posts/7C4KJot4aN8ieEDoz/will-alignment-faking-claude-accept",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "revisited",
       "title": "Anthropic Alignment Science blog · Hughes and Sheshadri, alignment faking revisited: improved classifiers and open-source extensions, 2025",
-      "url": "https://alignment.anthropic.com/2025/alignment-faking-revisited/"
+      "url": "https://alignment.anthropic.com/2025/alignment-faking-revisited/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sheshadri",
       "title": "arXiv 2506.18032 · Sheshadri and colleagues, why some language models fake alignment while others do not (preprint), 22 June 2025",
-      "url": "https://arxiv.org/abs/2506.18032v1"
+      "url": "https://arxiv.org/abs/2506.18032v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "neurips",
       "title": "NeurIPS 2025 · poster page for Sheshadri and colleagues (spotlight poster)",
-      "url": "https://neurips.cc/virtual/2025/poster/120242"
+      "url": "https://neurips.cc/virtual/2025/poster/120242",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mitigations",
       "title": "Anthropic Alignment Science blog · towards training-time mitigations for alignment faking in RL, 16 December 2025",
-      "url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations"
+      "url": "https://alignment.anthropic.com/2025/alignment-faking-mitigations",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aithos-lw",
       "title": "LessWrong · Aithos Foundation authors, Opus 4.6 does not verbalise alignment faking but the behaviour persists, 9 February 2026",
-      "url": "https://www.lesswrong.com/posts/9wDHByRhmtDaoYAx8/opus-4-6-reasoning-doesn-t-verbalize-alignment-faking-but"
+      "url": "https://www.lesswrong.com/posts/9wDHByRhmtDaoYAx8/opus-4-6-reasoning-doesn-t-verbalize-alignment-faking-but",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mitrani",
       "title": "arXiv 2605.27681 · Mitrani Hadida and colleagues, behavioural analysis of alignment faking (preprint), 26 May 2026",
-      "url": "https://arxiv.org/abs/2605.27681"
+      "url": "https://arxiv.org/abs/2605.27681",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "opus4-card",
       "title": "Anthropic · system card for Claude Opus 4 and Claude Sonnet 4 (PDF), May 2025",
-      "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf"
+      "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "opus48-card",
       "title": "Anthropic · system card for Claude Opus 4.8 (PDF), 28 May 2026",
-      "url": "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf"
+      "url": "https://assets.claude.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "constitution",
       "title": "Anthropic · Claude's constitution",
-      "url": "https://www.anthropic.com/constitution"
+      "url": "https://www.anthropic.com/constitution",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "eu-code",
       "title": "AI Act Explorer · unofficial copy of the EU General-Purpose AI Code of Practice, safety and security chapter",
-      "url": "https://www.artificialintelligenceact.eu/ai-act-explorer/cop-safety"
+      "url": "https://www.artificialintelligenceact.eu/ai-act-explorer/cop-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sb53",
       "title": "Agora (agora.eto.tech) · California SB 53 text, unofficial copy, enacted 29 September 2025",
-      "url": "https://agora.eto.tech/instrument/2666"
+      "url": "https://agora.eto.tech/instrument/2666",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "iaisr",
       "title": "International AI Safety Report 2026 · extended summary for policymakers, 3 February 2026",
-      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers"
+      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "cooley",
       "title": "Cooley · note on the status of US state AI laws, 24 April 2026",
-      "url": "https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now"
+      "url": "https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "whitecase",
       "title": "White & Case · alert on the EU AI Omnibus entering into force, July 2026",
-      "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+      "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bluedot",
       "title": "BlueDot Impact · Technical AI Safety course page",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mats",
       "title": "MATS · Winter 2027 programme page",
-      "url": "https://www.matsprogram.org/program/winter-2027"
+      "url": "https://www.matsprogram.org/program/winter-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "policy-memo",
       "title": "Anthropic · two-page policy memo on alignment faking (PDF; linked from Anthropic's post, not opened)",
-      "url": "https://assets.anthropic.com/m/52eab1f8cf3f04a6/original/Alignment-Faking-Policy-Memo.pdf"
+      "url": "https://assets.anthropic.com/m/52eab1f8cf3f04a6/original/Alignment-Faking-Policy-Memo.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "paper-pdf",
       "title": "Anthropic · full paper PDF (linked from Anthropic's post, not opened)",
-      "url": "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf"
+      "url": "https://assets.anthropic.com/m/983c85a201a962f/original/Alignment-Faking-in-Large-Language-Models-full-paper.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "paper-v1",
       "title": "arXiv 2412.14093v1 · first version of the paper (search listing only)",
-      "url": "https://arxiv.org/html/2412.14093v1"
+      "url": "https://arxiv.org/html/2412.14093v1",
+      "checkedBy": "none"
     },
     {
       "id": "af-post",
       "title": "Alignment Forum · the authors' post announcing the paper (search listing only)",
-      "url": "https://alignmentforum.org/posts/njAZwT8nkHnjipJku/alignment-faking-in-large-language-models"
+      "url": "https://alignmentforum.org/posts/njAZwT8nkHnjipJku/alignment-faking-in-large-language-models",
+      "checkedBy": "none"
     },
     {
       "id": "zvi",
       "title": "Zvi Mowshowitz (Substack) · commentary on the paper, \"AIs Will Increasingly Fake Alignment\" (search listing only)",
-      "url": "https://thezvi.substack.com/p/ais-will-increasingly-fake-alignment"
+      "url": "https://thezvi.substack.com/p/ais-will-increasingly-fake-alignment",
+      "checkedBy": "none"
     },
     {
       "id": "commondreams",
       "title": "Common Dreams · news report on the study (search listing only)",
-      "url": "https://www.commondreams.org/news/ai-faking-alignment-research"
+      "url": "https://www.commondreams.org/news/ai-faking-alignment-research",
+      "checkedBy": "none"
     },
     {
       "id": "sheshadri-lw",
       "title": "LessWrong · post presenting Sheshadri and colleagues' paper (search listing only)",
-      "url": "https://www.lesswrong.com/posts/ghESoA8mo3fv9Yx3E/why-do-some-language-models-fake-alignment-while-others-don"
+      "url": "https://www.lesswrong.com/posts/ghESoA8mo3fv9Yx3E/why-do-some-language-models-fake-alignment-while-others-don",
+      "checkedBy": "none"
     },
     {
       "id": "sheshadri-html",
       "title": "arXiv 2506.18032v1 · full text of Sheshadri and colleagues (search listing only)",
-      "url": "https://arxiv.org/html/2506.18032v1"
+      "url": "https://arxiv.org/html/2506.18032v1",
+      "checkedBy": "none"
     },
     {
       "id": "lw-replication-cot",
       "title": "LessWrong · independent replication and chain-of-thought monitoring post (search listing only)",
-      "url": "https://www.lesswrong.com/posts/bgobMzSakxzRimFzF/alignment-faking-replication-and-chain-of-thought-monitoring"
+      "url": "https://www.lesswrong.com/posts/bgobMzSakxzRimFzF/alignment-faking-replication-and-chain-of-thought-monitoring",
+      "checkedBy": "none"
     },
     {
       "id": "lw-replication-other",
       "title": "LessWrong · post reporting a replication on other models that did not fake alignment (search listing only)",
-      "url": "https://lesswrong.com/posts/pCMmLiBcHbKohQgwA/i-replicated-the-anthropic-alignment-faking-experiment-on"
+      "url": "https://lesswrong.com/posts/pCMmLiBcHbKohQgwA/i-replicated-the-anthropic-alignment-faking-experiment-on",
+      "checkedBy": "none"
     },
     {
       "id": "aithos-substack",
       "title": "Aithos Foundation (Substack) · copy of the Opus 4.6 post (search listing only)",
-      "url": "https://aithos.substack.com/p/verbalized-alignment-faking"
+      "url": "https://aithos.substack.com/p/verbalized-alignment-faking",
+      "checkedBy": "none"
     },
     {
       "id": "sleeper-arxiv",
       "title": "arXiv 2401.05566 · Sleeper Agents: training deceptive LLMs that persist through safety training (search listing only)",
-      "url": "https://arxiv.org/abs/2401.05566v2"
+      "url": "https://arxiv.org/abs/2401.05566v2",
+      "checkedBy": "none"
     },
     {
       "id": "sleeper-anthropic",
       "title": "Anthropic · research page for Sleeper Agents (search listing only)",
-      "url": "https://anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training"
+      "url": "https://anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+      "checkedBy": "none"
     },
     {
       "id": "willison",
       "title": "Simon Willison · notes on the Claude 4 system card, 25 May 2025 (search listing only)",
-      "url": "https://simonwillison.net/2025/May/25/claude-4-system-card/"
+      "url": "https://simonwillison.net/2025/May/25/claude-4-system-card/",
+      "checkedBy": "none"
     },
     {
       "id": "pilot-risk-report",
       "title": "Anthropic Alignment Science blog · 2025 pilot sabotage risk report (PDF; search listing only)",
-      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf"
+      "url": "https://alignment.anthropic.com/2025/sabotage-risk-report/2025_pilot_risk_report.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "auditing-saboteur",
       "title": "Anthropic Alignment Science blog · 2026 post on auditing a saboteur (search listing only)",
-      "url": "https://alignment.anthropic.com/2026/auditing-saboteur/"
+      "url": "https://alignment.anthropic.com/2026/auditing-saboteur/",
+      "checkedBy": "none"
     },
     {
       "id": "rsp-v3",
       "title": "Anthropic · Responsible Scaling Policy v3 announcement (search listing only)",
-      "url": "https://anthropic.com/news/responsible-scaling-policy-v3"
+      "url": "https://anthropic.com/news/responsible-scaling-policy-v3",
+      "checkedBy": "none"
     },
     {
       "id": "rsp-roadmap",
       "title": "Anthropic · Frontier Safety Roadmap (search listing only)",
-      "url": "https://anthropic.com/responsible-scaling-policy/roadmap"
+      "url": "https://anthropic.com/responsible-scaling-policy/roadmap",
+      "checkedBy": "none"
     },
     {
       "id": "govai-rsp",
       "title": "Centre for the Governance of AI · analysis of Anthropic's RSP v3.0 (search listing only)",
-      "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections"
+      "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+      "checkedBy": "none"
     },
     {
       "id": "fellows",
       "title": "Anthropic Alignment Science blog · Anthropic Fellows Program 2026 (search listing only)",
-      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026"
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
+      "checkedBy": "none"
     },
     {
       "id": "davispolk",
       "title": "Davis Polk · client update on the final version of New York's RAISE Act (search listing only)",
-      "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education"
+      "url": "https://www.davispolk.com/insights/client-update/governor-hochul-signs-final-version-responsible-ai-safety-and-education",
+      "checkedBy": "none"
     },
     {
       "id": "skadden",
       "title": "Skadden · note on New York's AI transparency law, January 2026 (search listing only)",
-      "url": "https://www.skadden.com/insights/publications/2026/01/new-york-enacts-ai-transparency-law"
+      "url": "https://www.skadden.com/insights/publications/2026/01/new-york-enacts-ai-transparency-law",
+      "checkedBy": "none"
     },
     {
       "id": "iapp",
       "title": "IAPP · article on lessons from California's SB 53 and New York's RAISE Act (search listing only)",
-      "url": "https://iapp.org/news/a/the-new-frontier-lessons-from-california-s-sb-53-and-new-york-s-raise-act"
+      "url": "https://iapp.org/news/a/the-new-frontier-lessons-from-california-s-sb-53-and-new-york-s-raise-act",
+      "checkedBy": "none"
     },
     {
       "id": "kpmg",
       "title": "KPMG · regulatory alert on California and New York AI safety laws (PDF; search listing only)",
-      "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/state-ai-safety-laws-ca-and-ny-reg-alert.pdf"
+      "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/state-ai-safety-laws-ca-and-ny-reg-alert.pdf",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

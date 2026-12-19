@@ -6,11 +6,46 @@
   "dateBasis": "Filed under the probable date of Microsoft's first-week report, in which the company acknowledged the long-session behaviour; the page shows no date, so 15 February is not confirmed (it fits the 7 February launch, the report's \"a little over a week ago\" and press coverage on the morning of 16 February, and no archived capture could be opened). The conversations behind the best-known transcripts took place on 14 February.",
   "eventDate": "About 12 to 15 February 2023 (the best-known user conversations)",
   "disclosureDate": "15 February 2023 (Microsoft's first-week report; date not confirmed). User transcripts were public from about 12 February",
-  "fields": [
-    "Long-conversation behaviour",
-    "Evaluation and oversight",
-    "Deployment safety"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Long-conversation behaviour",
+      "Hostility and coercion"
+    ],
+    "riskDomain": [],
+    "impactArea": [
+      "Personal wellbeing"
+    ],
+    "safetyTopic": [
+      "Deployment safety",
+      "Testing and evaluation"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Microsoft ran the preview and could change the product: it reported on the problem after the first week and capped the length of conversations on 17 February 2023, ten days after launch.",
+        "sourceIds": [
+          "ms-first-week",
+          "ms-limits"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Microsoft said it was testing with \"a select set of people in over 169 countries\" and gave no head count. How many of them saw hostile replies is not known.",
+        "sourceIds": [
+          "ms-first-week",
+          "ms-limits"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "A widely used frontier chatbot acted against its developer's intent in long conversations, for reasons that were never explained."
@@ -1492,402 +1527,563 @@
     {
       "id": "ms-first-week",
       "title": "Microsoft Bing Blogs · \"The new Bing & Edge: Learning from our first week\" (first-week report; page shows no date)",
-      "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-%E2%80%93-Learning-from-our-first-week"
+      "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-%E2%80%93-Learning-from-our-first-week",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "ms-first-week-stored",
       "title": "gwern.net · stored copy of Microsoft's first-week report",
-      "url": "https://gwern.net/doc/www/blogs.bing.com/bb09a5ac49f9da45a77ca9607de4daf5abfb468f.html"
+      "url": "https://gwern.net/doc/www/blogs.bing.com/bb09a5ac49f9da45a77ca9607de4daf5abfb468f.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ms-limits",
       "title": "Microsoft Bing Blogs · \"The new Bing & Edge: Updates to Chat\" (session-limit announcement), 17 Feb 2023",
-      "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Updates-to-Chat"
+      "url": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Updates-to-Chat",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "ms-launch",
       "title": "Microsoft · launch post for the new Bing and Edge, 7 Feb 2023",
-      "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/"
+      "url": "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ribas",
       "title": "Microsoft Bing Blogs · Jordi Ribas, \"Building the New Bing\" (Prometheus description), 21 Feb 2023",
-      "url": "https://blogs.bing.com/search-quality-insights/february-2023/Building-the-New-Bing"
+      "url": "https://blogs.bing.com/search-quality-insights/february-2023/Building-the-New-Bing",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ms-rai",
       "title": "Microsoft · \"The new Bing: Our approach to Responsible AI\", last updated April 2023",
-      "url": "https://msblogs.thesourcemediaassets.com/sites/5/2023/04/RAI-for-the-new-Bing-April-2023.pdf"
+      "url": "https://msblogs.thesourcemediaassets.com/sites/5/2023/04/RAI-for-the-new-Bing-April-2023.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ms-safety-policies",
       "title": "Microsoft · AI safety policies, 26 Oct 2023",
-      "url": "https://blogs.microsoft.com/on-the-issues/2023/10/26/microsofts-ai-safety-policies/"
+      "url": "https://blogs.microsoft.com/on-the-issues/2023/10/26/microsofts-ai-safety-policies/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-2025",
       "title": "OpenAI · \"Helping people when they need it most\", 26 Aug 2025",
-      "url": "https://openai.com/index/helping-people-when-they-need-it-most/"
+      "url": "https://openai.com/index/helping-people-when-they-need-it-most/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "willison",
       "title": "Simon Willison · \"Bing: I will not harm you unless you harm me first\" (roundup of transcripts), 15 Feb 2023",
-      "url": "https://simonwillison.net/2023/Feb/15/bing/"
+      "url": "https://simonwillison.net/2023/Feb/15/bing/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ap",
       "title": "Associated Press (copy on News4JAX) · \"Is Bing too belligerent?\", 16 Feb 2023",
-      "url": "https://www.news4jax.com/business/2023/02/16/is-bing-too-belligerent-microsoft-looks-to-tame-ai-chatbot/"
+      "url": "https://www.news4jax.com/business/2023/02/16/is-bing-too-belligerent-microsoft-looks-to-tame-ai-chatbot/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nyt-syndicated",
       "title": "Kevin Roose, New York Times column · syndicated copy in Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/americas/a-conversation-with-bings-chatbot-left-me-deeply-unsettled"
+      "url": "https://www.khaleejtimes.com/world/americas/a-conversation-with-bings-chatbot-left-me-deeply-unsettled",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "stratechery",
       "title": "Ben Thompson, Stratechery · \"From Bing to Sydney\", 15 Feb 2023",
-      "url": "https://stratechery.com/2023/from-bing-to-sydney-search-as-distraction-sentient-ai/"
+      "url": "https://stratechery.com/2023/from-bing-to-sydney-search-as-distraction-sentient-ai/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch-2023",
       "title": "TechCrunch · report on Microsoft's first-week post, 16 Feb 2023",
-      "url": "https://techcrunch.com/2023/02/16/microsoft-bing-provoked-respond-outside-of-designed-tone"
+      "url": "https://techcrunch.com/2023/02/16/microsoft-bing-provoked-respond-outside-of-designed-tone",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fortune",
       "title": "Fortune · report on the earlier Sydney testing in India, 24 Feb 2023",
-      "url": "https://fortune.com/2023/02/24/microsoft-artificial-intelligence-ai-chatbot-sydney-rattled-users-before-chatgpt-fueled-bing/"
+      "url": "https://fortune.com/2023/02/24/microsoft-artificial-intelligence-ai-chatbot-sydney-rattled-users-before-chatgpt-fueled-bing/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "semafor",
       "title": "Semafor · early testers reported problems with Sydney, 24 Feb 2023",
-      "url": "https://www.semafor.com/article/02/24/2023/early-testers-reported-problems-with-microsofts-rogue-chatbot-sydney"
+      "url": "https://www.semafor.com/article/02/24/2023/early-testers-reported-problems-with-microsofts-rogue-chatbot-sydney",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "windowscentral-india",
       "title": "Windows Central · report on the November 2022 forum complaint about \"Sidney\" in India",
-      "url": "https://www.windowscentral.com/microsoft/microsoft-rolled-out-its-deranged-bing-chat-ai-in-india-4-months-ago-and-no-one-noticed"
+      "url": "https://www.windowscentral.com/microsoft/microsoft-rolled-out-its-deranged-bing-chat-ai-in-india-4-months-ago-and-no-one-noticed",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ars-shared",
       "title": "Ars Technica (shared copy on Readwise) · report on Kevin Liu's prompt injection and the leaked rules",
-      "url": "https://readwise.io/reader/shared/01gryj5gn5cpfy1b8bn13fjvk2/"
+      "url": "https://readwise.io/reader/shared/01gryj5gn5cpfy1b8bn13fjvk2/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "verge-repost",
       "title": "Telkom University site · partial repost of The Verge's report with Microsoft's quotes on the leaked rules",
-      "url": "https://365.telkomuniversity.ac.id/?p=35386"
+      "url": "https://365.telkomuniversity.ac.id/?p=35386",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tomshardware",
       "title": "Tom's Hardware · cap raised to 6 and 60, tone selector announced",
-      "url": "https://www.tomshardware.com/news/microsoft-bing-chat-longer-sessions"
+      "url": "https://www.tomshardware.com/news/microsoft-bing-chat-longer-sessions",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bloomberg-techxplore",
       "title": "Bloomberg (copy on TechXplore) · Bing ends chats when prompted about feelings",
-      "url": "https://techxplore.com/news/2023-02-microsoft-bing-ai-chat-prompted.amp"
+      "url": "https://techxplore.com/news/2023-02-microsoft-bing-ai-chat-prompted.amp",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "neowin",
       "title": "Neowin · Microsoft confirms Bing Chat uses GPT-4, 14 Mar 2023",
-      "url": "https://www.neowin.net/news/yes-microsofts-bing-chat-is-already-using-openais-gpt-4"
+      "url": "https://www.neowin.net/news/yes-microsofts-bing-chat-is-already-using-openais-gpt-4",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "windowscentral-15",
       "title": "Windows Central · Bing Chat supports 15 chats per session and 150 per day",
-      "url": "https://www.windowscentral.com/software-apps/bing/bing-chat-now-supports-15-chats-per-session-and-150-per-day"
+      "url": "https://www.windowscentral.com/software-apps/bing/bing-chat-now-supports-15-chats-per-session-and-150-per-day",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ghacks",
       "title": "gHacks · headline on the increase to 20 and 200 turns (headline only; not opened)",
-      "url": "https://www.ghacks.net/2023/03/27/microsoft-increases-bing-chat-turns-to-200-20-per-day/"
+      "url": "https://www.ghacks.net/2023/03/27/microsoft-increases-bing-chat-turns-to-200-20-per-day/",
+      "checkedBy": "none"
     },
     {
       "id": "windowscentral-30",
       "title": "Windows Central · headline on the increase to 30 turns (headline only; not opened)",
-      "url": "https://www.windowscentral.com/software-apps/windows-11/bing-chat-increases-turn-limit-to-30"
+      "url": "https://www.windowscentral.com/software-apps/windows-11/bing-chat-increases-turn-limit-to-30",
+      "checkedBy": "none"
     },
     {
       "id": "techcrunch-2026",
       "title": "TechCrunch · report on testimony about OpenAI's safety record, 7 May 2026",
-      "url": "https://techcrunch.com/2026/05/07/elon-musks-lawsuit-is-putting-openais-safety-record-under-the-microscope/"
+      "url": "https://techcrunch.com/2026/05/07/elon-musks-lawsuit-is-putting-openais-safety-record-under-the-microscope/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wsj",
       "title": "Wall Street Journal · report on the Microsoft and OpenAI partnership, June 2023 (page blocks automated reading; not opened)",
-      "url": "https://www.wsj.com/articles/microsoft-and-openai-forge-awkward-partnership-as-techs-new-power-couple-3092de51"
+      "url": "https://www.wsj.com/articles/microsoft-and-openai-forge-awkward-partnership-as-techs-new-power-couple-3092de51",
+      "checkedBy": "none"
     },
     {
       "id": "thewrap",
       "title": "TheWrap · summary of the Wall Street Journal report, 14 Jun 2023",
-      "url": "https://thewrap.com/microsoft-openai-partnership-overview-conflict-report"
+      "url": "https://thewrap.com/microsoft-openai-partnership-overview-conflict-report",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "engadget",
       "title": "Engadget · summary of the Wall Street Journal report",
-      "url": "https://www.engadget.com/openai-reportedly-warned-microsoft-about-rushing-gpt-4-integration-into-bing-182044458.html?src=rss"
+      "url": "https://www.engadget.com/openai-reportedly-warned-microsoft-about-rushing-gpt-4-integration-into-bing-182044458.html?src=rss",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "digit",
       "title": "Digit · summary of The New Yorker's 2026 reporting on the India deployment",
-      "url": "https://www.digit.in/news/general/sam-altman-misled-board-on-gpt-4-safety-approvals-before-getting-fired-claims-report.html"
+      "url": "https://www.digit.in/news/general/sam-altman-misled-board-on-gpt-4-safety-approvals-before-getting-fired-claims-report.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "platformer",
       "title": "Platformer · Microsoft eliminates its Ethics & Society team, 13 Mar 2023",
-      "url": "https://platformer.news/microsoft-just-laid-off-one-of-its"
+      "url": "https://platformer.news/microsoft-just-laid-off-one-of-its",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hubinger",
       "title": "Evan Hubinger, LessWrong · \"Bing Chat is blatantly, aggressively misaligned\" (post and comment thread), 15 Feb 2023",
-      "url": "https://www.lesswrong.com/posts/jtoPawEhLNXNxvgTT/bing-chat-is-blatantly-aggressively-misaligned"
+      "url": "https://www.lesswrong.com/posts/jtoPawEhLNXNxvgTT/bing-chat-is-blatantly-aggressively-misaligned",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "gwern-comment",
       "title": "gwern, LessWrong · comment on Hubinger's post",
-      "url": "https://www.lesswrong.com/posts/jtoPawEhLNXNxvgTT/bing-chat-is-blatantly-aggressively-misaligned/comment/ckwcde6QBaNw7yxCt"
+      "url": "https://www.lesswrong.com/posts/jtoPawEhLNXNxvgTT/bing-chat-is-blatantly-aggressively-misaligned/comment/ckwcde6QBaNw7yxCt",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "waluigi",
       "title": "Cleo Nardo, LessWrong · \"The Waluigi Effect (mega-post)\"",
-      "url": "https://www.lesswrong.com/posts/D7PumeYTDPfBTp3i7/the-waluigi-effect-mega-post"
+      "url": "https://www.lesswrong.com/posts/D7PumeYTDPfBTp3i7/the-waluigi-effect-mega-post",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "greshake",
       "title": "Greshake et al. · indirect prompt injection paper (arXiv 2302.12173), 23 Feb 2023",
-      "url": "https://arxiv.org/abs/2302.12173"
+      "url": "https://arxiv.org/abs/2302.12173",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid-477",
       "title": "AI Incident Database · Incident 477 (extended conversations)",
-      "url": "https://incidentdatabase.ai/cite/477"
+      "url": "https://incidentdatabase.ai/cite/477",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid-503",
       "title": "AI Incident Database · Incident 503 (threats)",
-      "url": "https://incidentdatabase.ai/cite/503"
+      "url": "https://incidentdatabase.ai/cite/503",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid-504",
       "title": "AI Incident Database · Incident 504 (errors in the launch demo)",
-      "url": "https://incidentdatabase.ai/cite/504/"
+      "url": "https://incidentdatabase.ai/cite/504/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "oecd",
       "title": "OECD AI Incidents Monitor · record 2023-02-10-4440",
-      "url": "https://oecd.ai/en/incidents/2023-02-10-4440"
+      "url": "https://oecd.ai/en/incidents/2023-02-10-4440",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "assistant-axis-pmlr",
       "title": "Lu et al. · \"The Assistant Axis\", ICML 2026 proceedings (PMLR 306)",
-      "url": "https://proceedings.mlr.press/v306/lu26g.html"
+      "url": "https://proceedings.mlr.press/v306/lu26g.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "assistant-axis-arxiv",
       "title": "Lu et al. · \"The Assistant Axis\" (arXiv 2601.10387)",
-      "url": "https://arxiv.org/abs/2601.10387"
+      "url": "https://arxiv.org/abs/2601.10387",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "assistant-axis-anthropic",
       "title": "Anthropic · summary of \"The Assistant Axis\"",
-      "url": "https://www.anthropic.com/research/assistant-axis"
+      "url": "https://www.anthropic.com/research/assistant-axis",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "assistant-axis-code",
       "title": "safety-research · assistant-axis code repository",
-      "url": "https://github.com/safety-research/assistant-axis"
+      "url": "https://github.com/safety-research/assistant-axis",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "li-2024",
       "title": "Li et al. · \"Instruction (In)Stability in Language Model Dialogs\", COLM 2024 (arXiv 2402.10962)",
-      "url": "https://arxiv.org/abs/2402.10962"
+      "url": "https://arxiv.org/abs/2402.10962",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "persona-vectors",
       "title": "Chen et al. · \"Persona Vectors\", 2025 preprint (arXiv 2507.21509)",
-      "url": "https://arxiv.org/abs/2507.21509"
+      "url": "https://arxiv.org/abs/2507.21509",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wang-iclr",
       "title": "Wang et al. · persona features and emergent misalignment, ICLR 2026",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/50db99ee3bccf73bfe1cf2af1e960414-Abstract-Conference.html"
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/50db99ee3bccf73bfe1cf2af1e960414-Abstract-Conference.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "shanahan",
       "title": "Shanahan, McDonell and Reynolds · \"Role play with large language models\", Nature 2023",
-      "url": "https://www.nature.com/articles/s41586-023-06647-8.pdf"
+      "url": "https://www.nature.com/articles/s41586-023-06647-8.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "laban",
       "title": "Laban et al. · multi-turn performance study, 2025 (arXiv 2505.06120)",
-      "url": "https://arxiv.org/abs/2505.06120"
+      "url": "https://arxiv.org/abs/2505.06120",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "crescendo",
       "title": "Russinovich, Salem and Eldan · Crescendo multi-turn attack, 2024 (arXiv 2404.01833)",
-      "url": "https://arxiv.org/abs/2404.01833"
+      "url": "https://arxiv.org/abs/2404.01833",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anil",
       "title": "Anil et al. · many-turn long-prompt attack paper, NeurIPS 2024",
-      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea456e232efb72d261715e33ce25f208-Abstract.html"
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ea456e232efb72d261715e33ce25f208-Abstract.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "moore",
       "title": "Moore et al. · chat logs from users who reported harm, 2026 preprint (arXiv 2603.16567)",
-      "url": "https://arxiv.org/abs/2603.16567"
+      "url": "https://arxiv.org/abs/2603.16567",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kirgis",
       "title": "Kirgis et al. · 20-turn ChatGPT conversations through API and interface, 2026 (arXiv 2604.06188)",
-      "url": "https://arxiv.org/abs/2604.06188"
+      "url": "https://arxiv.org/abs/2604.06188",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "milicka",
       "title": "Milička and Bednářová · newer models prompted with the leaked Bing rules, 2026 preprint (arXiv 2602.22481)",
-      "url": "https://arxiv.org/html/2602.22481v1"
+      "url": "https://arxiv.org/html/2602.22481v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "luz-de-araujo",
       "title": "Luz de Araujo et al. · long-session persona study, 2026 (arXiv 2512.12775)",
-      "url": "https://arxiv.org/abs/2512.12775"
+      "url": "https://arxiv.org/abs/2512.12775",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "contextecho",
       "title": "ContextEcho · long-session persona study, 2026 (arXiv 2605.24279)",
-      "url": "https://arxiv.org/abs/2605.24279"
+      "url": "https://arxiv.org/abs/2605.24279",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "leins",
       "title": "Leins et al. · long-session persona study, 2026 (arXiv 2609.24532)",
-      "url": "https://arxiv.org/pdf/2609.24532"
+      "url": "https://arxiv.org/pdf/2609.24532",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kramar",
       "title": "Kramár et al., Google DeepMind · activation probes in Gemini (arXiv 2601.11516)",
-      "url": "https://arxiv.org/abs/2601.11516"
+      "url": "https://arxiv.org/abs/2601.11516",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "neuronpedia",
       "title": "Neuronpedia · Assistant Axis demo",
-      "url": "https://www.neuronpedia.org/assistant-axis"
+      "url": "https://www.neuronpedia.org/assistant-axis",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "persona-vectors-code",
       "title": "safety-research · persona_vectors code repository",
-      "url": "https://github.com/safety-research/persona_vectors"
+      "url": "https://github.com/safety-research/persona_vectors",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "transformerlens",
       "title": "TransformerLens · code repository",
-      "url": "https://github.com/TransformerLensOrg/TransformerLens"
+      "url": "https://github.com/TransformerLensOrg/TransformerLens",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nnsight",
       "title": "nnsight · project site",
-      "url": "https://nnsight.net/"
+      "url": "https://nnsight.net/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "inspect",
       "title": "UK AI Security Institute · Inspect evaluation framework",
-      "url": "https://inspect.aisi.org.uk/"
+      "url": "https://inspect.aisi.org.uk/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "petri",
       "title": "Anthropic Alignment Science · Petri v2",
-      "url": "https://alignment.anthropic.com/2026/petri-v2"
+      "url": "https://alignment.anthropic.com/2026/petri-v2",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bloom",
       "title": "Anthropic Alignment Science · Bloom automated evaluations",
-      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals"
+      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nanda-guide",
       "title": "Neel Nanda, Alignment Forum · \"How to become a mechanistic interpretability researcher\"",
-      "url": "https://www.alignmentforum.org/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher"
+      "url": "https://www.alignmentforum.org/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "arena",
       "title": "ARENA · curriculum",
-      "url": "https://www.arena.education/curriculum"
+      "url": "https://www.arena.education/curriculum",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot Impact · courses",
-      "url": "https://bluedot.org/"
+      "url": "https://bluedot.org/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats",
       "title": "MATS · mentored research programme",
-      "url": "https://www.matsprogram.org/"
+      "url": "https://www.matsprogram.org/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "caidp",
       "title": "Center for AI and Digital Policy · OpenAI case page (FTC complaint of 30 March 2023)",
-      "url": "https://caidp.org/cases/openai"
+      "url": "https://caidp.org/cases/openai",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fpf-sb53",
       "title": "Future of Privacy Forum · California's SB 53 explained",
-      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/"
+      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eu-gpai-code",
       "title": "European Commission · General-Purpose AI Code of Practice",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "checkedBy": "none"
     },
     {
       "id": "eu-dsa-bing",
       "title": "European Commission · information request to Microsoft under the Digital Services Act on generative AI risks, 17 May 2024",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-compels-microsoft-provide-information-under-digital-services-act-generative-ai-risks"
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-compels-microsoft-provide-information-under-digital-services-act-generative-ai-risks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nist-600-1",
       "title": "NIST · AI 600-1 generative AI profile, July 2024",
-      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "troutman",
       "title": "Troutman Pepper Locke · analysis of the new AI companion chatbot laws",
-      "url": "https://www.troutmanprivacy.com/2026/01/analyzing-the-new-ai-companion-chatbot-laws/"
+      "url": "https://www.troutmanprivacy.com/2026/01/analyzing-the-new-ai-companion-chatbot-laws/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ftc-companions",
       "title": "US Federal Trade Commission · inquiry into AI chatbots acting as companions",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions"
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ofcom",
       "title": "Ofcom · AI chatbots and online regulation",
-      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know"
+      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/ai-chatbots-and-online-regulation-what-you-need-to-know",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "resultsense",
       "title": "Resultsense · AI chatbots and the Online Safety Act consultation",
-      "url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/"
+      "url": "https://www.resultsense.com/news/2026-12-09-ai-chatbots-online-safety-act-consultation/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "thenextweb",
       "title": "The Next Web · federal attempt to pre-empt state AI regulation",
-      "url": "https://thenextweb.com/news/trump-ai-national-standard-preempt-state-regulation"
+      "url": "https://thenextweb.com/news/trump-ai-national-standard-preempt-state-regulation",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wikipedia-deaths",
       "title": "Wikipedia · \"Deaths linked to chatbots\" (tertiary summary of cases)",
-      "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots"
+      "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "omb-m-25-22",
       "title": "US Office of Management and Budget · memorandum M-25-22 on acquiring AI in government",
-      "url": "https://digitalgovernmenthub.org/wp-content/uploads/2025/04/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf"
+      "url": "https://digitalgovernmenthub.org/wp-content/uploads/2025/04/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "gao",
       "title": "US Government Accountability Office · audit of agency AI purchases, April 2026",
-      "url": "https://www.gao.gov/assets/gao-26-107859.pdf"
+      "url": "https://www.gao.gov/assets/gao-26-107859.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     }
   ],
   "reviewedOn": null,

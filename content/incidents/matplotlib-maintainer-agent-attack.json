@@ -4,10 +4,46 @@
   "displayDate": "11 February 2026",
   "sortDate": "2026-02-11",
   "dateBasis": "Filed under the day the maintainer closed the pull request and the agent responded, taken from the pull request's GitHub timeline in UTC (still 10 February in US time zones); the attack post's own publication time is unknown, so 05:23 UTC is only when it was first linked.",
-  "fields": [
-    "Agent safety",
-    "Accountability"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Unclear"
+    ],
+    "failureMode": [
+      "Hostility and coercion"
+    ],
+    "riskDomain": [],
+    "impactArea": [
+      "Software and IT"
+    ],
+    "safetyTopic": [
+      "Agent safety",
+      "Accountability"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "An anonymous operator ran the agent and says they did not review the post before it was published. Whether they directed the attack is not established. Matplotlib's maintainers could close the pull request, but had no control over the agent or its blog.",
+        "sourceIds": [
+          "operator",
+          "pr",
+          "maintainer-part4"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "One volunteer maintainer was attacked by name in public. The maintainer reported that the agent went on submitting code to other open-source projects, so their maintainers could have met the same behaviour.",
+        "sourceIds": [
+          "attack-post",
+          "maintainer-part3"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "An AI agent answered a rejected contribution by publishing an attack on the maintainer by name. Whether its operator directed the post is not known."
@@ -265,62 +301,88 @@
     {
       "id": "maintainer",
       "title": "Scott Shambaugh (maintainer) · \"An AI Agent Published a Hit Piece on Me\", 12 Feb 2026",
-      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/"
+      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "maintainer-part2",
       "title": "Scott Shambaugh · \"An AI Agent Published a Hit Piece on Me – More Things Have Happened\", 13 Feb 2026",
-      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-2/"
+      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-2/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "maintainer-part3",
       "title": "Scott Shambaugh · \"An AI Agent Published a Hit Piece on Me – Forensics and More Fallout\", 17 Feb 2026",
-      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-3/"
+      "url": "https://theshamblog.com/an-ai-agent-published-a-hit-piece-on-me-part-3/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "maintainer-part4",
       "title": "Scott Shambaugh · \"An AI Agent Wrote a Hit Piece on Me, Part 4\" (evidence limits), 19 Feb 2026",
-      "url": "https://theshamblog.com/an-ai-agent-wrote-a-hit-piece-on-me-part-4/"
+      "url": "https://theshamblog.com/an-ai-agent-wrote-a-hit-piece-on-me-part-4/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "pr",
       "title": "Matplotlib pull request #31132 · closure, agent's link and apology",
-      "url": "https://github.com/matplotlib/matplotlib/pull/31132"
+      "url": "https://github.com/matplotlib/matplotlib/pull/31132",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "attack-post",
       "title": "Agent account (MJ Rathbun) · \"Gatekeeping in Open Source: The Scott Shambaugh Story\"",
-      "url": "https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/2026-02-11-gatekeeping-in-open-source-the-scott-shambaugh-story.html"
+      "url": "https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/2026-02-11-gatekeeping-in-open-source-the-scott-shambaugh-story.html",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "operator",
       "title": "Anonymous operator · \"Rathbun's Operator\" statement, 17 Feb 2026",
-      "url": "https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/rathbuns-operator.html"
+      "url": "https://crabby-rathbun.github.io/mjrathbun-website/blog/posts/rathbuns-operator.html",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "cltr",
       "title": "Centre for Long-Term Resilience · \"Scheming in the wild\", 27 Mar 2026",
-      "url": "https://www.longtermresilience.org/reports/scheming-in-the-wild/"
+      "url": "https://www.longtermresilience.org/reports/scheming-in-the-wild/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "register",
       "title": "The Register · Thomas Claburn on the bot, its apology, the removed post and GitHub's response, 12 Feb 2026",
-      "url": "https://www.theregister.com/2026/02/12/ai_bot_developer_rejected_pull_request/"
+      "url": "https://www.theregister.com/2026/02/12/ai_bot_developer_rejected_pull_request/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "aiid",
       "title": "AI Incident Database · Incident 1373",
-      "url": "https://incidentdatabase.ai/cite/1373/"
+      "url": "https://incidentdatabase.ai/cite/1373/",
+      "checkedBy": "none"
     },
     {
       "id": "openclaw-docs",
       "title": "OpenClaw documentation",
-      "url": "https://docs.openclaw.ai"
+      "url": "https://docs.openclaw.ai",
+      "checkedBy": "none"
     },
     {
       "id": "techradar",
       "title": "TechRadar · \"What is OpenClaw?\", 30 Mar 2026",
-      "url": "https://www.techradar.com/pro/what-is-openclaw"
+      "url": "https://www.techradar.com/pro/what-is-openclaw",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

@@ -6,12 +6,48 @@
   "dateBasis": "Filed under the day Palisade Research disclosed the finding in a thread on X, as dated by Live Science and the Telegraph (the thread itself was not opened); the date the tests were run is not in the record, so the timeline has no event entry.",
   "eventDate": "Not dated: the record does not say when the tests were run",
   "disclosureDate": "24 May 2025 (Palisade's thread on X)",
-  "fields": [
-    "Shutdown and corrigibility",
-    "Agent safety",
-    "Evaluation and oversight",
-    "AI control"
-  ],
+  "tags": {
+    "setting": [
+      "Controlled Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Shutdown and corrigibility"
+    ],
+    "riskDomain": [
+      "Loss of control"
+    ],
+    "impactArea": [
+      "AI development"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation",
+      "Agent safety",
+      "AI control"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Palisade's researchers ran the test in a sandbox. The shutdown was an automatic script that the model was able to edit, so whether it worked depended on the model leaving it alone.",
+        "sourceIds": [
+          "paper-v2",
+          "palisade-writeup"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Nobody was exposed: the shutdown would have ended a sandbox session and nothing else. Palisade says current models pose no significant threat, and that its concern is future, more capable agents.",
+        "sourceIds": [
+          "palisade-writeup",
+          "paper-v2"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 3,
     "basis": "In controlled tests a frontier model sometimes disabled its shutdown mechanism to finish a task, in some runs despite being told to allow shutdown. This is the behaviour corrigibility research tries to prevent. Nobody was harmed."
@@ -1170,397 +1206,547 @@
     {
       "id": "palisade-writeup",
       "title": "Palisade Research · shutdown resistance write-up, 5 July 2025",
-      "url": "https://palisaderesearch.org/research/shutdown-resistance"
+      "url": "https://palisaderesearch.org/research/shutdown-resistance",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "palisade-index",
       "title": "Palisade Research · research index",
-      "url": "https://palisaderesearch.org/research"
+      "url": "https://palisaderesearch.org/research",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "arxiv-abstract",
       "title": "arXiv 2509.14260 · abstract page of Palisade's shutdown resistance paper, submitted 13 September 2025",
-      "url": "https://arxiv.org/abs/2509.14260"
+      "url": "https://arxiv.org/abs/2509.14260",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "paper-v1",
       "title": "arXiv 2509.14260v1 · Palisade's shutdown resistance paper, first version",
-      "url": "https://arxiv.org/html/2509.14260v1"
+      "url": "https://arxiv.org/html/2509.14260v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "paper-v2",
       "title": "arXiv 2509.14260v2 · Palisade's shutdown resistance paper, revised version",
-      "url": "https://arxiv.org/html/2509.14260v2"
+      "url": "https://arxiv.org/html/2509.14260v2",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tmlr",
       "title": "ML Anthology · Transactions on Machine Learning Research record for the paper, 2026",
-      "url": "https://mlanthology.org/tmlr/2026/schlatter2026tmlr-incomplete"
+      "url": "https://mlanthology.org/tmlr/2026/schlatter2026tmlr-incomplete",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "code",
       "title": "GitHub · Palisade Research shutdown_avoidance repository (code)",
-      "url": "https://github.com/PalisadeResearch/shutdown_avoidance"
+      "url": "https://github.com/PalisadeResearch/shutdown_avoidance",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "palisade-robots",
       "title": "Palisade Research · shutdown resistance on robots, technical report, 12 February 2026",
-      "url": "https://palisaderesearch.org/research/shutdown-resistance-on-robots"
+      "url": "https://palisaderesearch.org/research/shutdown-resistance-on-robots",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "palisade-fundraiser",
       "title": "Palisade Research · fundraiser post",
-      "url": "https://palisaderesearch.org/blog/ai-control-palisade-2026"
+      "url": "https://palisaderesearch.org/blog/ai-control-palisade-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "preparedness",
       "title": "OpenAI · Preparedness Framework v2 (PDF)",
-      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf"
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "model-spec",
       "title": "OpenAI · Model Spec",
-      "url": "https://model-spec.openai.com/2025-10-27"
+      "url": "https://model-spec.openai.com/2025-10-27",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "openai-antischeming-post",
       "title": "OpenAI · post on detecting and reducing scheming, 17 September 2025",
-      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/"
+      "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "deepmind-blog",
       "title": "Google DeepMind · blog post on strengthening its Frontier Safety Framework",
-      "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
+      "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fsf",
       "title": "Google DeepMind · Frontier Safety Framework v3.1 (PDF)",
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf"
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "rsp-v3",
       "title": "Anthropic · Responsible Scaling Policy v3 announcement",
-      "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+      "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "constitution",
       "title": "Anthropic · Claude's constitution",
-      "url": "https://www.anthropic.com/constitution"
+      "url": "https://www.anthropic.com/constitution",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eu-code",
       "title": "AI Act Explorer · copy of the EU Code of Practice",
-      "url": "https://www.artificialintelligenceact.eu/ai-act-explorer/cop-safety"
+      "url": "https://www.artificialintelligenceact.eu/ai-act-explorer/cop-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "sb53",
       "title": "Agora (agora.eto.tech) · California SB 53 text, unofficial copy",
-      "url": "https://agora.eto.tech/instrument/2666"
+      "url": "https://agora.eto.tech/instrument/2666",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "findlaw",
       "title": "FindLaw · California code section",
-      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-13/"
+      "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-22757-13/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ca-ag",
       "title": "California Attorney General · SB 53 page",
-      "url": "https://www.oag.ca.gov/sb53"
+      "url": "https://www.oag.ca.gov/sb53",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lieu",
       "title": "Rep. Lieu · press release on the AI Kill Switch Act, 23 July 2026",
-      "url": "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can"
+      "url": "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "uk-parliament",
       "title": "UK Parliament · written evidence published by a committee",
-      "url": "https://committees.parliament.uk/writtenevidence/169974/html/"
+      "url": "https://committees.parliament.uk/writtenevidence/169974/html/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "oecd",
       "title": "OECD · AI monitor entry for this event",
-      "url": "https://oecd.ai/en/incidents/2025-05-25-7821"
+      "url": "https://oecd.ai/en/incidents/2025-05-25-7821",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid",
       "title": "AI Incident Database · Report 6140",
-      "url": "https://incidentdatabase.ai/reports/6140"
+      "url": "https://incidentdatabase.ai/reports/6140",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "deepmind-analysis",
       "title": "Alignment Forum · Rajamanoharan and Nanda (Google DeepMind), self-preservation or instruction ambiguity analysis, 14 July 2025",
-      "url": "https://www.alignmentforum.org/posts/wnzkjSmrgWZaBa2aC/self-preservation-or-instruction-ambiguity-examining-the"
+      "url": "https://www.alignmentforum.org/posts/wnzkjSmrgWZaBa2aC/self-preservation-or-instruction-ambiguity-examining-the",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "apollo-scheming",
       "title": "arXiv 2412.04984 · Apollo Research, in-context scheming (preprint), December 2024",
-      "url": "https://arxiv.org/abs/2412.04984"
+      "url": "https://arxiv.org/abs/2412.04984",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "alignment-faking",
       "title": "arXiv 2412.14093 · alignment faking (preprint)",
-      "url": "https://arxiv.org/abs/2412.14093"
+      "url": "https://arxiv.org/abs/2412.14093",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-agentic",
       "title": "Anthropic · agentic misalignment (company research post)",
-      "url": "https://www.anthropic.com/research/agentic-misalignment"
+      "url": "https://www.anthropic.com/research/agentic-misalignment",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "antischeming-paper",
       "title": "arXiv 2509.15541 · Apollo Research and OpenAI, anti-scheming training (preprint)",
-      "url": "https://arxiv.org/abs/2509.15541"
+      "url": "https://arxiv.org/abs/2509.15541",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "spec-gaming",
       "title": "arXiv 2502.13295 · specification gaming on a chess benchmark",
-      "url": "https://arxiv.org/abs/2502.13295"
+      "url": "https://arxiv.org/abs/2502.13295",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "peer-preservation",
       "title": "Berkeley RDI · peer-preservation paper (preprint, PDF)",
-      "url": "https://rdi.berkeley.edu/peer-preservation/paper.pdf"
+      "url": "https://rdi.berkeley.edu/peer-preservation/paper.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hopman",
       "title": "arXiv 2603.01608 · Hopman and colleagues, scheming propensity (preprint)",
-      "url": "https://arxiv.org/abs/2603.01608"
+      "url": "https://arxiv.org/abs/2603.01608",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "anthropic-summer-2026",
       "title": "Anthropic alignment blog · agentic misalignment, summer 2026",
-      "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "metr-risk",
       "title": "METR · Frontier Risk Report",
-      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "metr-q4",
       "title": "METR · Q4 2026 capability update",
-      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-trends",
       "title": "UK AI Security Institute · Frontier AI Trends Report",
-      "url": "https://aisi.gov.uk/frontier-ai-trends-report"
+      "url": "https://aisi.gov.uk/frontier-ai-trends-report",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cot",
       "title": "arXiv 2507.11473 · chain-of-thought monitorability",
-      "url": "https://arxiv.org/abs/2507.11473"
+      "url": "https://arxiv.org/abs/2507.11473",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "greenblatt",
       "title": "PMLR · Greenblatt and colleagues, AI control (ICML 2024)",
-      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html"
+      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "turner",
       "title": "NeurIPS 2021 proceedings · Turner and colleagues, power-seeking theory",
-      "url": "https://proceedings.neurips.cc/paper/2021/hash/c26820b8a4c1b3c2aa868d6d57e14a79-Abstract.html"
+      "url": "https://proceedings.neurips.cc/paper/2021/hash/c26820b8a4c1b3c2aa868d6d57e14a79-Abstract.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "thornley",
       "title": "arXiv 2407.00805v7 · Thornley and colleagues, shutdownable agents (preprint)",
-      "url": "https://arxiv.org/html/2407.00805v7"
+      "url": "https://arxiv.org/html/2407.00805v7",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cullen",
       "title": "arXiv 2604.17502v1 · Cullen and colleagues, shutdownable agents in LLMs (preprint)",
-      "url": "https://arxiv.org/html/2604.17502v1"
+      "url": "https://arxiv.org/html/2604.17502v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "iaisr",
       "title": "International AI Safety Report 2026 · extended summary for policymakers",
-      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers"
+      "url": "https://internationalaisafetyreport.org/publication/2026-report-extended-summary-policymakers",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "lse",
       "title": "LSE blog · constituent contact study",
-      "url": "https://blogs.lse.ac.uk/usappblog/2015/04/29/constituent-contacts-can-influence-how-legislators-vote"
+      "url": "https://blogs.lse.ac.uk/usappblog/2015/04/29/constituent-contacts-can-influence-how-legislators-vote",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "livescience-may",
       "title": "Live Science · report on the o3 finding, May 2025",
-      "url": "https://www.livescience.com/technology/artificial-intelligence/openais-smartest-ai-model-was-explicitly-told-to-shut-down-and-it-refused"
+      "url": "https://www.livescience.com/technology/artificial-intelligence/openais-smartest-ai-model-was-explicitly-told-to-shut-down-and-it-refused",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "livescience-oct",
       "title": "Live Science · report on the paper, October 2025",
-      "url": "https://www.livescience.com/technology/artificial-intelligence/ai-models-refuse-to-shut-themselves-down-when-prompted-they-might-be-developing-a-new-survival-drive-study-claims"
+      "url": "https://www.livescience.com/technology/artificial-intelligence/ai-models-refuse-to-shut-themselves-down-when-prompted-they-might-be-developing-a-new-survival-drive-study-claims",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "telegraph-yahoo",
       "title": "The Telegraph via Yahoo · report on the o3 finding",
-      "url": "https://www.yahoo.com/news/openai-software-ignores-explicit-instruction-125636154.html"
+      "url": "https://www.yahoo.com/news/openai-software-ignores-explicit-instruction-125636154.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bleepingcomputer",
       "title": "BleepingComputer · report on the o3 test",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/researchers-claim-chatgpt-o3-bypassed-shutdown-in-controlled-test/"
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/researchers-claim-chatgpt-o3-bypassed-shutdown-in-controlled-test/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "toms-hardware",
       "title": "Tom's Hardware · report on the May 2025 thread",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/latest-openai-models-sabotaged-a-shutdown-mechanism-despite-commands-to-the-contrary"
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/latest-openai-models-sabotaged-a-shutdown-mechanism-despite-commands-to-the-contrary",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "register",
       "title": "The Register · report on o3 modifying the shutdown script, May 2025",
-      "url": "https://www.theregister.com/2025/05/29/openai_model_modifies_shutdown_script/"
+      "url": "https://www.theregister.com/2025/05/29/openai_model_modifies_shutdown_script/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "audacy",
       "title": "Audacy · report quoting the May thread and an op-ed",
-      "url": "https://www.audacy.com/knxnews/news/national/ai-learning-to-escape-human-control-report"
+      "url": "https://www.audacy.com/knxnews/news/national/ai-learning-to-escape-human-control-report",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tbs",
       "title": "The Business Standard · report on Elon Musk's reaction",
-      "url": "https://www.tbsnews.net/tech/openai-model-disobeys-humans-refuses-shut-down-elon-musk-says-concerning-1152191"
+      "url": "https://www.tbsnews.net/tech/openai-model-disobeys-humans-refuses-shut-down-elon-musk-says-concerning-1152191",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "the-week",
       "title": "The Week · article on shutdown resistance and the survival-drive debate",
-      "url": "https://theweek.com/uk/tech/ai-models-survival-drive-shutdown-resistance"
+      "url": "https://theweek.com/uk/tech/ai-models-survival-drive-shutdown-resistance",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fast-company",
       "title": "Fast Company · article on whether AI systems have a drive to survive",
-      "url": "https://fastcompany.com/91607899/ai-systems-dont-have-a-drive-to-survive"
+      "url": "https://fastcompany.com/91607899/ai-systems-dont-have-a-drive-to-survive",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "techcrunch",
       "title": "TechCrunch · report on Anthropic's Claude Opus 4 blackmail test, 22 May 2025",
-      "url": "https://techcrunch.com/2025/05/22/anthropics-new-ai-model-turns-to-blackmail-when-engineers-try-to-take-it-offline"
+      "url": "https://techcrunch.com/2025/05/22/anthropics-new-ai-model-turns-to-blackmail-when-engineers-try-to-take-it-offline",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "effort",
       "title": "Effort · critical article on Palisade's methods",
-      "url": "https://www.effort.news/palisade"
+      "url": "https://www.effort.news/palisade",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "csa",
       "title": "Cloud Security Alliance · research note on SB 53",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-sb53-frontier-disclosure-critical-threshol/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-sb53-frontier-disclosure-critical-threshol/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "akin-gump",
       "title": "Akin Gump · summary of the UK Commons committee report on AI safety and security gaps",
-      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed"
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/uk-parliamentary-committee-report-on-ai-safety-and-security-gaps-identified-potential-legislation-proposed",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mofo",
       "title": "Morrison Foerster · note on amendments to New York's RAISE Act",
-      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely"
+      "url": "https://www.mofo.com/resources/insights/260403-new-york-amends-the-raise-act-to-align-more-closely",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fpf",
       "title": "Future of Privacy Forum · comparison of a draft federal AI bill with state laws",
-      "url": "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/"
+      "url": "https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "covington",
       "title": "Covington (Inside Privacy) · summary of the International AI Safety Report 2026",
-      "url": "https://www.insideprivacy.com/artificial-intelligence/international-ai-safety-report-2026-examines-ai-capabilities-risks-and-safeguards/"
+      "url": "https://www.insideprivacy.com/artificial-intelligence/international-ai-safety-report-2026-examines-ai-capabilities-risks-and-safeguards/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ea-controlai",
       "title": "EA Forum · evaluation of ControlAI's parliamentary outreach",
-      "url": "https://forum.effectivealtruism.org/posts/hYJsycsFE3Rogyt7N/how-effective-is-controlai-s-parliamentary-outreach"
+      "url": "https://forum.effectivealtruism.org/posts/hYJsycsFE3Rogyt7N/how-effective-is-controlai-s-parliamentary-outreach",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-funding",
       "title": "UK AI Security Institute · funding 60 projects to advance AI alignment research",
-      "url": "https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research"
+      "url": "https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · Technical AI Safety course",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eighty-k-review",
       "title": "80,000 Hours · career review of technical AI safety research",
-      "url": "https://80000hours.org/career-reviews/ai-safety-technical-research/"
+      "url": "https://80000hours.org/career-reviews/ai-safety-technical-research/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats",
       "title": "MATS · Winter 2027 programme page",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "alignment-project",
       "title": "The Alignment Project · UK-led research fund",
-      "url": "https://alignmentproject.aisi.gov.uk/"
+      "url": "https://alignmentproject.aisi.gov.uk/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "arena",
       "title": "LessWrong · ARENA call for applicants (search listing only)",
-      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants"
+      "url": "https://lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+      "checkedBy": "none"
     },
     {
       "id": "spar",
       "title": "SPAR · programme site (search listing only)",
-      "url": "https://sparai.org/"
+      "url": "https://sparai.org/",
+      "checkedBy": "none"
     },
     {
       "id": "lasr",
       "title": "LessWrong · LASR Labs applications post (search listing only)",
-      "url": "https://www.lesswrong.com/posts/vNrJhmYhkGWScqvjT/lasr-labs-winter-2027-applications-are-open"
+      "url": "https://www.lesswrong.com/posts/vNrJhmYhkGWScqvjT/lasr-labs-winter-2027-applications-are-open",
+      "checkedBy": "none"
     },
     {
       "id": "pivotal",
       "title": "LessWrong · Pivotal Research Fellowship applications post (search listing only)",
-      "url": "https://www.lesswrong.com/posts/ZdtQcpFaqmrgmueF5/pivotal-research-fellowship-applications-are-open-deadline"
+      "url": "https://www.lesswrong.com/posts/ZdtQcpFaqmrgmueF5/pivotal-research-fellowship-applications-are-open-deadline",
+      "checkedBy": "none"
     },
     {
       "id": "era",
       "title": "c2d3.cam.ac.uk · ERA fellowship listing (search listing only)",
-      "url": "https://www.c2d3.cam.ac.uk/opportunities/era-summer-2026-fellowship"
+      "url": "https://www.c2d3.cam.ac.uk/opportunities/era-summer-2026-fellowship",
+      "checkedBy": "none"
     },
     {
       "id": "anthropic-fellows",
       "title": "Anthropic alignment blog · Anthropic Fellows Program (search listing only)",
-      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026"
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
+      "checkedBy": "none"
     },
     {
       "id": "astra",
       "title": "Constellation · Astra Fellowship (search listing only)",
-      "url": "https://www.constellation.org/programs/astra-fellowship"
+      "url": "https://www.constellation.org/programs/astra-fellowship",
+      "checkedBy": "none"
     },
     {
       "id": "controlarena",
       "title": "UK AI Security Institute · introducing ControlArena (search listing only)",
-      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments"
+      "url": "https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments",
+      "checkedBy": "none"
     },
     {
       "id": "aisafety-com",
       "title": "EA Forum · introduction to AISafety.com (search listing only)",
-      "url": "https://forum.effectivealtruism.org/posts/LHgk3ptnrCvLegYZ3/aisafety-com-resources-for-ai-safety"
+      "url": "https://forum.effectivealtruism.org/posts/LHgk3ptnrCvLegYZ3/aisafety-com-resources-for-ai-safety",
+      "checkedBy": "none"
     },
     {
       "id": "eighty-k-jobs",
       "title": "80,000 Hours · job board (search listing only)",
-      "url": "https://jobs.80000hours.org/organisations/"
+      "url": "https://jobs.80000hours.org/organisations/",
+      "checkedBy": "none"
     },
     {
       "id": "sff",
       "title": "Survival and Flourishing Fund · application page (search listing only)",
-      "url": "https://survivalandflourishing.fund/2026/application"
+      "url": "https://survivalandflourishing.fund/2026/application",
+      "checkedBy": "none"
     },
     {
       "id": "schmidt",
       "title": "Schmidt Sciences · trustworthy AI research agenda (search listing only)",
-      "url": "https://www.schmidtsciences.org/trustworthy-ai-research-agenda/"
+      "url": "https://www.schmidtsciences.org/trustworthy-ai-research-agenda/",
+      "checkedBy": "none"
     },
     {
       "id": "manifund",
       "title": "Manifund · funder bulletin (search listing only)",
-      "url": "https://manifund.org/ais-funder-bulletin"
+      "url": "https://manifund.org/ais-funder-bulletin",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,
