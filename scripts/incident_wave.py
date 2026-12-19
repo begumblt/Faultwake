@@ -31,6 +31,8 @@ BAND = 64               # height of one danger level
 JITTER = 21             # how far a point may sit from the middle of its band
 GAP_MIN, GAP_MAX = 104, 210
 LEAD_IN, LEAD_OUT = 230, 115
+FADE = 260              # the line fades out after the newest incident: what follows is not known
+ROOM = 2400             # drawn after the newest incident; the page shows half its width of it
 DIP_MIN = .2            # how far the line falls towards calm between incidents of the same day
 CALM_DAYS = 90          # and how fast it falls further: a larger number keeps it high for longer
 
@@ -89,8 +91,10 @@ def render_wave(points: list[dict]) -> str:
     if len(points) < MIN_POINTS:
         return ""
     placed = _place(points)
-    width = round(placed[-1]["x"] + LEAD_OUT)
-    d = _path(placed, width)
+    last = placed[-1]["x"]
+    end = round(last + LEAD_OUT)
+    width = round(last + ROOM)
+    d = _path(placed, end)
 
     lines = "".join(f'<line class="iw-grid" x1="0" x2="{width}" y1="{_middle(k) + BAND / 2:.0f}" y2="{_middle(k) + BAND / 2:.0f}"/>'
                     for k in SEVERITY)
@@ -107,8 +111,12 @@ def render_wave(points: list[dict]) -> str:
            f'<defs><linearGradient id="iw-grad" x1="0" y1="{top:.0f}" x2="0" y2="{BASE}" gradientUnits="userSpaceOnUse">'
            '<stop offset="0" style="stop-color:var(--signal)"/><stop offset=".45" style="stop-color:var(--signal)"/>'
            '<stop offset=".8" style="stop-color:var(--text);stop-opacity:.7"/>'
-           '<stop offset="1" style="stop-color:var(--text);stop-opacity:.4"/></linearGradient></defs>'
-           f'{lines}{years}<path class="wave-line" d="{d}" style="stroke:url(#iw-grad)"/>'
+           '<stop offset="1" style="stop-color:var(--text);stop-opacity:.4"/></linearGradient>'
+           f'<linearGradient id="iw-fade" x1="{end}" y1="0" x2="{end + FADE}" y2="0" gradientUnits="userSpaceOnUse">'
+           '<stop offset="0" style="stop-color:var(--text);stop-opacity:.4"/>'
+           '<stop offset="1" style="stop-color:var(--text);stop-opacity:0"/></linearGradient></defs>'
+           f'{lines}{years}<path class="wave-line" d="{d}" style="stroke:url(#iw-grad);stroke-linecap:butt"/>'
+           f'<path class="wave-line" d="M{end} {BASE} L{end + FADE} {BASE + .01}" style="stroke:url(#iw-fade);stroke-linecap:butt"/>'
            f'<path class="wave-pulse" d="{d}" pathLength="1000"/></svg>')
     links = "".join(
         f'<li style="left:{p["x"]}px;top:{p["y"]}px;--sev:var(--sev-{p["level"]})">'
@@ -123,6 +131,6 @@ def render_wave(points: list[dict]) -> str:
         f'<ul class="iw-levels" aria-hidden="true">{levels}</ul>'
         '<button type="button" class="iw-move" data-move="-1" aria-label="Earlier incidents" hidden>‹</button>'
         '<button type="button" class="iw-move" data-move="1" aria-label="Later incidents" hidden>›</button>'
-        f'<div class="iw-scroll"><div class="iw-track" style="width:{width}px;height:{HEIGHT}px">{svg}<ol>{links}</ol></div></div>'
+        f'<div class="iw-scroll"><div class="iw-track" style="width:calc({last}px + 50%);height:{HEIGHT}px">{svg}<ol>{links}</ol></div></div>'
         '<p class="iw-note wrap">Higher means more dangerous. Small height differences within a level have no meaning. '
         'The line falls further the longer the time between two incidents. They are in date order, with gaps not to scale. We chose which incidents to document, so the wave does not show a trend.</p></div>')

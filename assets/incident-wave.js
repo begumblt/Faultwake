@@ -1,4 +1,4 @@
-// The incident wave (scripts/incident_wave.py): opens at the newest incident, scrolls by
+// The incident wave (scripts/incident_wave.py): opens with the newest incident in the middle, scrolls by
 // dragging, arrow buttons and arrow keys, and names a point on hover, focus or first tap.
 (() => {
   const wave = document.querySelector(".iw");
@@ -126,6 +126,6 @@
   addEventListener("scroll", place, { passive: true });
   addEventListener("resize", () => { place(); ends(); });
 
-  view.scrollLeft = view.scrollWidth;
+  view.scrollLeft = view.scrollWidth;   // the newest incident in the middle
   ends();
 })();
