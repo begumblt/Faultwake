@@ -29,10 +29,10 @@ HEIGHT = 350            # of the drawing
 BASE = 292              # the calm line
 BAND = 64               # height of one danger level
 JITTER = 21             # how far a point may sit from the middle of its band
-GAP_MIN, GAP_MAX = 170, 290   # wider gaps make gentler slopes
-LEAD_IN, LEAD_OUT = 260, 115
-DIP_MIN = .4            # how far the line falls towards calm between incidents of the same day
-CALM_DAYS = 45          # and how fast it falls further: a larger number keeps it high for longer
+GAP_MIN, GAP_MAX = 104, 210
+LEAD_IN, LEAD_OUT = 230, 115
+DIP_MIN = .2            # how far the line falls towards calm between incidents of the same day
+CALM_DAYS = 90          # and how fast it falls further: a larger number keeps it high for longer
 
 
 def _chance(slug: str, what: str) -> float:
@@ -74,7 +74,7 @@ def _dip(a: dict, b: dict) -> tuple[float, float]:
 def _path(placed: list[dict], width: float) -> str:
     """A curve that is level at every crest and dip, so it has no corners and never rises
     above a point."""
-    stops = [(LEAD_IN - 130, BASE)]
+    stops = [(LEAD_IN - 100, BASE)]
     for a, b in zip([None, *placed], placed):
         stops += ([_dip(a, b)] if a else []) + [(b["x"], b["y"])]
     stops.append((placed[-1]["x"] + 105, BASE))
@@ -98,7 +98,7 @@ def render_wave(points: list[dict]) -> str:
     for i, p in enumerate(placed):
         year = date_key(p["sortDate"])[0]
         if year != seen:
-            x = (placed[i - 1]["x"] + p["x"]) / 2 if i else p["x"] - 110
+            x = (placed[i - 1]["x"] + p["x"]) / 2 if i else p["x"] - 85
             years += (f'<line class="iw-year-line" x1="{x:.0f}" x2="{x:.0f}" y1="8" y2="{BASE + 18}"/>'
                       f'<text class="iw-year" x="{x + 8:.0f}" y="22">{year}</text>')
             seen = year
