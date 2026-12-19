@@ -26,7 +26,7 @@ from html import escape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from case_page import LABELS, SEVERITY, next_band, review_notice, severity_meter, tag_pill, text, wave_svg  # noqa: E402
+from case_page import LABELS, SEVERITY, next_band, review_notice, severity_bars, severity_meter, tag_pill, text, wave_svg  # noqa: E402
 from incident_timeline import date_key  # noqa: E402
 from taxonomy import load_taxonomy  # noqa: E402
 
@@ -87,9 +87,11 @@ def render_filters(records: list[dict]) -> str:
         for value, name, description in g["options"]:
             n = sum(f'{g["key"]}:{value}' in m for m in matches)
             if n:
+                # Danger levels show the same bars as the cards.
+                bars = f'<span class="sev-{value}">{severity_bars(int(value))}</span>' if g["key"] == "danger" else ""
                 options += (
                     f'<label class="fopt"><input type="checkbox" value="{escape(value)}" data-name="{escape(name)}" autocomplete="off">'
-                    f'<span class="fopt-text"><span class="fopt-name">{escape(name)}</span>'
+                    f'<span class="fopt-text"><span class="fopt-name">{bars}{escape(name)}</span>'
                     f'<span class="fopt-desc">{escape(description)}</span></span>'
                     f'<span class="fopt-n"><span class="visually-hidden">cases: </span><span class="n">{n}</span></span></label>')
         if options:

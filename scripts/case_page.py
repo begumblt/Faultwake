@@ -273,6 +273,12 @@ def tag_pill(name: str) -> str:
             f' data-tip-group="{escape(group)}">{text(name)}</button>')
 
 
+def severity_bars(level: int) -> str:
+    """The four bars alone, for places that name the level next to them."""
+    bars = "".join(f'<i class="{"on" if k <= level else ""}"></i>' for k in range(1, 5))
+    return f'<span class="sev-bars" aria-hidden="true">{bars}</span>'
+
+
 def severity_meter(record: dict, with_state: bool = True) -> str:
     """Four rising bars, like a signal-strength meter, filled in red up to the level,
     with the level's name; never colour alone."""
@@ -284,9 +290,8 @@ def severity_meter(record: dict, with_state: bool = True) -> str:
     state = ("" if not with_state else
              '<span class="sev-state">draft rating</span>' if record.get("status") != "reviewed"
              else '<span class="sev-state sev-state-reviewed">reviewed</span>')
-    bars = "".join(f'<i class="{"on" if k <= level else ""}"></i>' for k in range(1, 5))
     return (f'<span class="sev sev-{level}" title="Severity {level} of 4: {escape(name)}">'
-            f'<span class="sev-bars" aria-hidden="true">{bars}</span>'
+            f'{severity_bars(level)}'
             f'<span class="sev-name">{escape(name)}<span class="visually-hidden"> severity, level {level} of 4</span></span>'
             f'{state}</span>')
 
