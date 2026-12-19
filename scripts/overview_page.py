@@ -30,6 +30,14 @@ from incident_timeline import date_key  # noqa: E402
 from incident_wave import render_wave  # noqa: E402
 from taxonomy import load_taxonomy  # noqa: E402
 
+# The five views of an entry: (label, short label for phones, anchor on the case page).
+VIEWS = (
+    ("General overview", "General", "general"),
+    ("Technical overview", "Technical", "technical"),
+    ("Technical gaps in safety", "Safety gaps", "gaps"),
+    ("Current technical research", "Research", "research"),
+    ("Advocacy & governance", "Governance", "governance"),
+)
 DEFAULT_TITLE = "Real AI incidents, documented for people who want to fix them"
 DEFAULT_INTRO = ("Each record follows one incident from the event to its disclosure. Every claim "
                  "is sourced and marked by how well it is established.")
@@ -112,8 +120,11 @@ def render_card(r: dict, published_status: str) -> str:
     case = f'cases/{escape(r["slug"])}/'
     draft = "" if r["status"] == published_status else '<span class="draft-note">Soon to be human reviewed</span>'
     tags = "".join(tag_pill(f) for f in r["cardTags"])
+    views = "".join(f'<a href="{case}#{anchor}"><span class="long">{escape(label)}</span>'
+                    f'<span class="short">{escape(short)}</span></a>'
+                    for label, short, anchor in VIEWS if r.get(anchor))
     n = len(r["sources"])
-    # The title's link covers the whole card (overview.css); the tags stay above it.
+    # The title's link covers the whole card (overview.css); the tags and views stay above it.
     return (
         f'<li class="inc" data-slug="{escape(r["slug"])}" data-sort="{escape(r["sortDate"])}"'
         + (f' style="--sev: var(--sev-{r["severity"]["level"]})"' if r.get("severity") else "")
@@ -125,6 +136,7 @@ def render_card(r: dict, published_status: str) -> str:
         f'<p class="inc-summary">{text(r["summary"])}</p>'
         f'<div class="inc-foot"><div class="inc-tags">{tags}</div>'
         f'<span class="inc-sources">{n} {"source" if n == 1 else "sources"}</span></div>'
+        + (f'<nav class="inc-views" aria-label="Views of this incident"><span>Read it as</span>{views}</nav>' if views else "") +
         '</article></li>')
 
 
