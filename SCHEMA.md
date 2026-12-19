@@ -5,7 +5,7 @@ Follows the "Shared implementation agreement" on the project page.
 One JSON file per incident: `content/incidents/<slug>.json`. The file name must equal `slug`.
 
 ```
-slug, title, displayDate, sortDate, dateBasis, eventDate, disclosureDate, fields[], severity, summary,
+slug, title, displayDate, sortDate, dateBasis, eventDate, disclosureDate, tags, context, severity, summary,
 lead[], relevance[], general[], uncertainty[], technical[], gaps[], research[], pathways[],
 governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdatedOn, status
 ```
@@ -21,7 +21,8 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `dateBasis` | string | One line on why the incident is filed under this date and how it was established, e.g. `"Date r/ChangeMyView moderators disclosed the experiment; the AI-generated comments were posted earlier."` Note anything undated or uncertain here. Other key dates belong in `timeline`, not here. |
 | `eventDate` | string | Optional; a warning when missing. When the incident itself happened, in the record's own words, e.g. `"2 October 2023, at night (San Francisco time)"`. If the record does not date it, say so: `"Not dated: the record does not say when the tests were run"`. Shown next to `disclosureDate` on the overview and the case page. |
 | `disclosureDate` | string | Optional; a warning when missing. When and by whom it became public, e.g. `"16 July 2026 (Hugging Face, naming no company); 21 July 2026 (OpenAI)"`. Never merge it with `eventDate`. |
-| `fields` | string[] | Affected research field(s). Shown on the cards and used as the filter tags on the overview, so reuse existing tags where one fits. |
+| `tags` | object | The record's tags, one list per group of `content/taxonomy.json`. See **Tags** below. Replaces `fields`. |
+| `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. |
 | `severity` | object | Optional; a warning when missing. `{ "level": 1-4, "basis": "one or two sentences" }`: how worrying the incident is for catastrophic and existential risk from advanced AI, on the four-level rubric below. It does not rate the harm done to the people involved. Shown on the overview card, on the case page (with `basis`) and as the colour of the card's timeline dot. While the record is a draft the rating is shown as a "draft rating"; the reviewer checks it with the rest of the record. |
 | `summary` | string | One sentence for the timeline card. Shown at the top of the case page only when there is no `lead`. |
 | `lead` | paragraph[] | Optional; a warning when missing. The opening under the title of the case page, usually one paragraph of 3–5 cited sentences: what the system did and to whom; the setting (real use or a controlled evaluation); what it was asked to do and how that differs from what it did; who reported it and when. Say "reportedly" or name the reporter when a claim is not independently established. |
@@ -35,7 +36,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `governance` | paragraph[] | Actor, decision, action, evidence to request. Mark a MAISSI proposal in its text. |
 | `verification` | paragraph[] | Optional; a warning when missing. Shown as **Verification notes**: how the record was checked, which sources could not be opened, which claims rest on one party, which widely repeated claims are overstated. |
 | `timeline` | timeline entry[] | Optional. The incident's key dates, drawn as a vertical line on the case page. Include an entry on `sortDate`; it is highlighted. Missing or empty gives a warning. |
-| `sources` | source[] | |
+| `sources` | source[] | With the key sources marked, and who checked each one. See **Key sources** below. |
 | `reviewedOn` | `null` or `YYYY-MM-DD` | Required once `status` is `reviewed`. |
 | `evidenceUpdatedOn` | `null` or `YYYY-MM-DD` | Optional. When the research evidence was last checked; shown as "Evidence updated" under Current technical research. Without it, `reviewedOn` is shown. |
 | `status` | `"draft"` or `"reviewed"` | Only `reviewed` records are published. A reviewer sets it after checking claims and links. |
@@ -54,8 +55,47 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 { "date": "2026-02-11T00:33", "displayDate": "11 February 2026, 00:33 UTC", "kind": "event", "text": "Maintainer closes the pull request.", "sourceIds": ["pr"] }
 
 // source
-{ "id": "hf", "title": "Hugging Face · affected organisation's disclosure", "url": "https://…" }
+{ "id": "hf", "title": "Hugging Face · affected organisation's disclosure", "url": "https://…",
+  "key": true, "checkedBy": "person", "checkedOn": "2026-12-19" }
+
+// tags: every group is written out; [] means that none applies
+{ "setting": ["Real Use"], "origin": ["AI Behaviour"], "failureMode": ["Unauthorised action"],
+  "riskDomain": [], "impactArea": ["Software and IT"], "safetyTopic": ["Agent safety", "Access control"] }
 ```
+
+### Tags
+
+`content/taxonomy.json` is the list of tags that exist, with the description readers see. Each record says which of them it has, spelled exactly as on the list. Danger Level is not a tag: it comes from `severity`.
+
+| Group | Per record |
+|---|---|
+| `setting` | exactly one |
+| `origin` | exactly one: what mainly drove the case. `Unclear` when the sources do not settle it. |
+| `failureMode` | any number, including none (a case of human misuse may have no AI failure) |
+| `riskDomain` | any number, including none |
+| `impactArea` | one or more |
+| `safetyTopic` | one or more |
+
+- Tag only what is central to the case, not everything it touches.
+- A tag that is not on the list stops the build, in drafts too. If no tag fits, ask for a new one; only the site session changes `content/taxonomy.json`. Renaming a tag means changing the records that use it.
+
+### Key sources
+
+- `"key": true` marks the 3 to 6 sources that the record's main claims rest on. The content session proposes them and the reviewer confirms or changes them. A record with fewer than 3 sources marks all of them.
+- `checkedBy` says who opened the source and compared it with the record: `person`, `ai` or `none`. Only set `person` when a person really did. `checkedOn` is the day of that check, and goes with `person` and `ai`.
+- Reviewers are not named.
+
+### What stops a build
+
+| Found | Draft | Reviewed |
+|---|---|---|
+| Tag or group that is not in `content/taxonomy.json`, or two tags where one is allowed | error | error |
+| `tags`, a tag group, or a part of `context` missing | warning | error |
+| Fewer than 3 (or than all, if there are fewer) or more than 6 key sources | warning | error |
+| Key source that no person has checked, or `checkedOn` missing | warning | error |
+| A source that is not key has no `checkedBy` | warning | warning |
+
+**Old format.** A record that still has `fields` and no `tags` only gets a warning, so that the site keeps building while the records are converted; none of the checks above apply to it. This goes away once all records have `tags`. Until the overview has its own filter groups, it and the case page show the Failure Mode, Risk Domain and Safety Topic tags where they showed `fields`.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:
@@ -87,7 +127,7 @@ def render_case(record: dict) -> str:  # complete HTML document
   `relevance` "Why it matters for AI safety", `general` "General overview" (with `uncertainty` at its end), `technical` "Technical overview", `gaps` "Technical gaps in safety", `research` "Current technical research" (with `pathways` at its end), `governance` "Advocacy & governance", `verification` "Verification notes", then **Sources**; then the dark band "Work on problems like this" (`#get-involved`: courses and fellowships, communities, free advising, from AISafety.com's worldwide listings) and the footer (the database's pages, places to start in AI safety, reporting an error on GitHub, Impressum). The five views are the user's standard names; a section without content is left out.
 - Citations: each paragraph cites its sources as footnote numbers (superscript links to `#ref-N`), numbered in reading order; Sources lists every source once, with its domain. Timeline entries link their text to their first source and show each source's domain.
 - Timeline: oldest first, a date column, a dot per entry in the colour of its `kind`, the kind as a small-capitals label, and "N months later" between far-apart dates. The first entry on `sortDate` gets the ringed dot. `research` and `context` entries fold under "Later research and wider context". A `displayDate` that adds to the date is shown as "Dated in the record as: …". Times are UTC. `build.py` has already validated the entries (`scripts/incident_timeline.py`).
-- A record that is not `reviewed` (drafts appear only in preview builds) gets a "Soon to be human reviewed" bar and the same label in place of a review date under the header; the overview shows the same bar when any record is a draft A `reviewed` record instead gets a green check badge, "Human reviewed `reviewedOn`" (`reviewed_badge` in `case_page.py`), under the header and as its Status; its overview card shows the severity's "reviewed" label in green instead.
+- A record that is not `reviewed` (drafts appear only in preview builds) gets a "Soon to be human reviewed" bar and the same label in place of a review date under the header; the overview shows the same bar when any record is a draft. A `reviewed` record instead gets a green check badge, "Human reviewed `reviewedOn`" (`reviewed_badge` in `case_page.py`), under the header and as its Status; its overview card shows the severity's "reviewed" label in green instead.
 - The hero holds only what the record states: filed-under date, `eventDate`, `disclosureDate`, fields, counts of sources and dated entries, counts of each verification label, status and `evidenceUpdatedOn`.
 - Paragraph `heading`s become subheadings. Mark `TODO` notes in drafts.
 - The page must contain the anchor IDs `general`, `technical`, `research` and `governance`, plus a footer link to the Impressum.

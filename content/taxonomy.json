@@ -1,0 +1,224 @@
+{
+  "groups": [
+    {
+      "id": "setting",
+      "name": "Setting",
+      "min": 1,
+      "max": 1,
+      "tags": [
+        {
+          "name": "Real Use",
+          "description": "It happened while people were really using the AI."
+        },
+        {
+          "name": "Controlled Test",
+          "description": "It happened in a test, and nothing outside was affected."
+        },
+        {
+          "name": "Escaped Test",
+          "description": "It began as a test but reached real people or systems."
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "name": "Origin",
+      "min": 1,
+      "max": 1,
+      "tags": [
+        {
+          "name": "AI Behaviour",
+          "description": "The AI did something harmful or unwanted that nobody asked it to do."
+        },
+        {
+          "name": "Human Misuse",
+          "description": "A person deliberately used AI to cause harm, deceive or break rules."
+        },
+        {
+          "name": "Unclear",
+          "description": "The record does not settle whether the AI or a person caused it."
+        }
+      ]
+    },
+    {
+      "id": "failureMode",
+      "name": "Failure Mode",
+      "min": 0,
+      "max": null,
+      "tags": [
+        {
+          "name": "Specification gaming",
+          "description": "The AI met the letter of its goal but not its purpose, for example by exploiting a loophole."
+        },
+        {
+          "name": "Alignment faking",
+          "description": "The AI acted as if it agreed with its training so that its real behaviour would not be changed."
+        },
+        {
+          "name": "Sandbagging",
+          "description": "The AI did worse than it could without saying so."
+        },
+        {
+          "name": "Sycophancy",
+          "description": "The AI told people what they wanted to hear instead of what was true or good for them."
+        },
+        {
+          "name": "Deception and misreporting",
+          "description": "The AI gave people false information, for example about what it did or who it was."
+        },
+        {
+          "name": "Shutdown and corrigibility",
+          "description": "The AI resisted being switched off, corrected or replaced."
+        },
+        {
+          "name": "Self-modification",
+          "description": "The AI changed its own code, settings or limits."
+        },
+        {
+          "name": "Long-conversation behaviour",
+          "description": "The AI's behaviour got worse or stranger as a conversation went on."
+        },
+        {
+          "name": "Unauthorised action",
+          "description": "The AI did something it had no permission to do."
+        },
+        {
+          "name": "Hostility and coercion",
+          "description": "The AI threatened, insulted or pressured someone."
+        },
+        {
+          "name": "Undermining oversight",
+          "description": "The AI weakened, dodged or hid from the checks meant to watch it."
+        },
+        {
+          "name": "Agent coordination",
+          "description": "Several AI agents shared information or worked together in ways nobody planned."
+        },
+        {
+          "name": "Misreading the situation",
+          "description": "The AI acted on a wrong picture of what was happening."
+        }
+      ]
+    },
+    {
+      "id": "riskDomain",
+      "name": "Risk Domain",
+      "min": 0,
+      "max": null,
+      "tags": [
+        {
+          "name": "Cybersecurity",
+          "description": "AI involved in attacking, breaking into or weakening computer systems."
+        },
+        {
+          "name": "Biosecurity",
+          "description": "AI that could help someone cause harm with diseases or toxins."
+        },
+        {
+          "name": "Persuasion",
+          "description": "AI used to change people's opinions or behaviour."
+        },
+        {
+          "name": "Loss of control",
+          "description": "AI acting outside the limits people set, or resisting them."
+        },
+        {
+          "name": "Synthetic media",
+          "description": "AI-made images, voices or text passed off as real or used to abuse someone."
+        }
+      ]
+    },
+    {
+      "id": "impactArea",
+      "name": "Impact Area",
+      "min": 1,
+      "max": null,
+      "tags": [
+        {
+          "name": "Health",
+          "description": "People's medical care or physical health."
+        },
+        {
+          "name": "Finance",
+          "description": "Money, banking, payments or markets."
+        },
+        {
+          "name": "Elections and politics",
+          "description": "Voting, campaigns or public debate."
+        },
+        {
+          "name": "Media",
+          "description": "News, social networks and other online content."
+        },
+        {
+          "name": "Transport",
+          "description": "Cars, roads and other ways of getting around."
+        },
+        {
+          "name": "Research",
+          "description": "Scientific work and the people who take part in it."
+        },
+        {
+          "name": "Software and IT",
+          "description": "Computer systems, code and the people who maintain them."
+        },
+        {
+          "name": "Personal wellbeing",
+          "description": "People's safety, dignity, privacy or mental health."
+        },
+        {
+          "name": "AI development",
+          "description": "AI companies and labs, and how they build and test their models."
+        },
+        {
+          "name": "Government",
+          "description": "Public bodies and the services they run."
+        }
+      ]
+    },
+    {
+      "id": "safetyTopic",
+      "name": "Safety Topic",
+      "min": 1,
+      "max": null,
+      "tags": [
+        {
+          "name": "Testing and evaluation",
+          "description": "How AI systems are tested for problems."
+        },
+        {
+          "name": "Monitoring and oversight",
+          "description": "How people watch AI systems in use and step in."
+        },
+        {
+          "name": "Misuse prevention",
+          "description": "Safeguards that stop people from using AI to cause harm."
+        },
+        {
+          "name": "Agent safety",
+          "description": "Keeping AI safe when it acts on its own, for example by using tools or running code."
+        },
+        {
+          "name": "AI control",
+          "description": "Limits that still hold if an AI tries to get around them."
+        },
+        {
+          "name": "Deployment safety",
+          "description": "Checks before and after an AI system is released to the public."
+        },
+        {
+          "name": "Access control",
+          "description": "Who, or which AI, can use which systems and abilities."
+        },
+        {
+          "name": "Incident reporting",
+          "description": "How incidents are disclosed, and to whom."
+        },
+        {
+          "name": "Accountability",
+          "description": "Who is responsible when an AI causes harm."
+        }
+      ]
+    }
+  ]
+}
