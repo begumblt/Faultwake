@@ -30,6 +30,38 @@
       "AI control"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-report"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "OpenAI",
+      "note": "Its own staff, in routine work",
+      "sourceIds": [
+        "openai-report"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "OpenAI",
+      "note": "Its own monitoring was weakened; it reports no harm",
+      "sourceIds": [
+        "openai-report"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-report"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
