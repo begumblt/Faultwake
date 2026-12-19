@@ -5,7 +5,9 @@
 Each point is {slug, title, date, sortDate, level, rating}. An incident's danger level sets the
 band its point sits in; inside the band a fixed offset, made from the slug, keeps points of
 one level from standing in a row. The offset never leaves the band and means nothing, which
-the note under the wave says. Every incident is its own crest: the line dips in between.
+the note under the wave says. Between incidents the line falls towards calm, further the longer
+the time between them: two close together share a ridge, and a lower one is reached without a
+dip of its own.
 Gaps grow with the time between incidents but have a smallest and largest size, so the wave
 is in date order and not to scale.
 
@@ -16,6 +18,7 @@ filters leave out.
 from __future__ import annotations
 
 import hashlib
+import math
 from datetime import date
 from html import escape
 
@@ -29,6 +32,8 @@ BAND = 64               # height of one danger level
 JITTER = 21             # how far a point may sit from the middle of its band
 GAP_MIN, GAP_MAX = 104, 210
 LEAD_IN, LEAD_OUT = 230, 150
+CALM_DAYS = 75          # the line falls about 2/3 of the way to calm in this many days
+DIP_MIN = 5             # a smaller dip than this is left out
 
 
 def _chance(slug: str, what: str) -> float:
@@ -56,22 +61,41 @@ def _place(points: list[dict]) -> list[dict]:
     return placed
 
 
+def _dip(a: dict, b: dict) -> tuple[float, float] | None:
+    """The lowest place of the line between two incidents, or None if it goes straight from one
+    to the other. The longer the time between them, the closer it comes to the calm line."""
+    days = _days(b["sortDate"]) - _days(a["sortDate"])
+    lower = max(a["y"], b["y"])
+    y = lower + (BASE - lower) * (1 - math.exp(-days / CALM_DAYS))
+    if y - lower < DIP_MIN:
+        return None
+    # Nearer to the lower incident, so both sides are about as steep.
+    share = (y - a["y"]) / ((y - a["y"]) + (y - b["y"]))
+    return a["x"] + (b["x"] - a["x"]) * min(.65, max(.35, share)), y
+
+
 def _path(placed: list[dict], width: float) -> str:
-    """A curve that is level at every crest and dip, so it has no corners and never rises
-    above a point."""
-    stops = [(LEAD_IN - 90, BASE)]
+    """A smooth curve through every incident and dip. It is level at each high and low and
+    keeps falling or rising in between, so it has no corners and never overshoots a point."""
+    stops = [(0, BASE), (LEAD_IN - 90, BASE)]
     for a, b in zip([None, *placed], placed):
-        if a:
-            lower = max(a["y"], b["y"])
-            depth = .55 + .4 * _chance(b["slug"], "dip")
-            stops.append(((a["x"] + b["x"]) / 2, lower + (BASE - lower) * depth))
-        stops.append((b["x"], b["y"]))
-    stops.append((placed[-1]["x"] + 80, BASE))
-    d = f"M0 {BASE} L{stops[0][0]:.1f} {BASE}"
-    for (x0, y0), (x1, y1) in zip(stops, stops[1:]):
-        k = (x1 - x0) * .46
-        d += f" C{x0 + k:.1f} {y0:.1f} {x1 - k:.1f} {y1:.1f} {x1:.1f} {y1:.1f}"
-    return d + f" L{width:.0f} {BASE}"
+        dip = _dip(a, b) if a else None
+        stops += ([dip] if dip else []) + [(b["x"], b["y"])]
+    stops += [(placed[-1]["x"] + 80, BASE), (width, BASE)]
+
+    steps = [((x1 - x0), (y1 - y0) / (x1 - x0)) for (x0, y0), (x1, y1) in zip(stops, stops[1:])]
+    slopes = [0.0]
+    for (w0, m0), (w1, m1) in zip(steps, steps[1:]):   # monotone cubic (Fritsch and Butland)
+        slopes.append(3 * (w0 + w1) / ((2 * w1 + w0) / m0 + (w1 + 2 * w0) / m1) if m0 * m1 > 0 else 0.0)
+    slopes.append(0.0)
+    d = f"M0 {BASE}"
+    for i, (w, _) in enumerate(steps):
+        (x0, y0), (x1, y1) = stops[i], stops[i + 1]
+        # A level end reaches further, which rounds the crests like the logo's.
+        k0, k1 = (w * (.44 if abs(m) < 1e-9 else 1 / 3) for m in slopes[i:i + 2])
+        d += (f" C{x0 + k0:.1f} {y0 + k0 * slopes[i]:.1f} {x1 - k1:.1f} {y1 - k1 * slopes[i + 1]:.1f}"
+              f" {x1:.1f} {y1:.1f}")
+    return d
 
 
 def render_wave(points: list[dict]) -> str:
@@ -114,4 +138,4 @@ def render_wave(points: list[dict]) -> str:
         '<button type="button" class="iw-move" data-move="1" aria-label="Later incidents" hidden>›</button>'
         f'<div class="iw-scroll"><div class="iw-track" style="width:{width}px;height:{HEIGHT}px">{svg}<ol>{links}</ol></div></div>'
         '<p class="iw-note wrap">Higher means more dangerous. Small height differences within a level have no meaning. '
-        'Incidents are in date order, with gaps not to scale. They are the ones we documented, so the wave does not show a trend.</p></div>')
+        'The line falls further the longer the time between two incidents. They are in date order, with gaps not to scale. We chose which incidents to document, so the wave does not show a trend.</p></div>')
