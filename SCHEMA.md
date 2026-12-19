@@ -65,7 +65,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 
 ### Tags
 
-`content/taxonomy.json` is the list of tags that exist, with the description readers see. Each record says which of them it has, spelled exactly as on the list. Danger Level is not a tag: it comes from `severity`.
+`content/taxonomy.json` is the list of tags that exist, with the description readers see and an `icon`: the name of a symbol in `assets/tag-icons.svg` (from the open-source set Lucide; its licence is in the file). A new tag needs an icon there, or the build stops. Each record says which of them it has, spelled exactly as on the list. Danger Level is not a tag: it comes from `severity`.
 
 | Group | Per record |
 |---|---|
@@ -96,7 +96,7 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
 
-The cards show the Setting, Failure Mode and Risk Domain tags; case pages also show Safety Topic. Origin and Impact Area are filters only.
+The cards show the tags of every group except Safety Topic, which only the case pages show.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:
