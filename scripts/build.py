@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from incident_timeline import validate_timeline  # noqa: E402
 from taxonomy import (  # noqa: E402
-    CARD_GROUPS, IMPACT_GROUPS, PAGE_GROUPS, check_context, check_key_sources, check_tags, load_taxonomy, shown_tags)
+    CARD_GROUPS, IMPACT_GROUPS, PAGE_GROUPS, check_actors, check_context, check_key_sources, check_tags, load_taxonomy, shown_tags)
 from text_marks import text as tx  # noqa: E402  (escape + mark TODO)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,7 +54,7 @@ LABELS = {
 }
 KNOWN_FIELDS = {
     "slug", "title", "displayDate", "sortDate", "dateBasis", "eventDate", "disclosureDate",
-    "tags", "context", "severity", "summary",
+    "tags", "actors", "context", "severity", "summary",
     *PARAGRAPH_LISTS, "timeline", "sources", "reviewedOn", "evidenceUpdatedOn", "status",
 }
 PUBLISHED_STATUS = "reviewed"
@@ -216,6 +216,8 @@ def validate(record: dict, path: Path, groups: list[dict] | None = None) -> tupl
             p.errors.append(f"{where}.url: must be an http(s) URL")
 
     check_key_sources(p, sources)
+    check_actors(p, record.get("actors"), source_ids,
+                 lambda where, value: _check_text(p, where, value, one_line=True))
     check_context(p, record.get("context"),
                   lambda where, para: _check_paragraph(p, where, para, source_ids, research=False))
 

@@ -13,6 +13,8 @@ from pathlib import Path
 TAXONOMY_FILE = Path(__file__).resolve().parent.parent / "content" / "taxonomy.json"
 ICONS_FILE = Path(__file__).resolve().parent.parent / "assets" / "tag-icons.svg"
 CONTEXT_PARTS = ("oversight", "exposure")
+# Who was involved (a record's `actors`), in the order shown: role -> its name on the page.
+ACTOR_ROLES = {"maker": "Made the AI", "operator": "Ran it", "affected": "Affected", "discloser": "Made it public"}
 CHECKED_BY = ("person", "ai", "none")
 KEY_SOURCES_MIN, KEY_SOURCES_MAX = 3, 6
 # Groups whose tags are shown on the overview's cards and on the case pages; all are filters.
@@ -115,6 +117,46 @@ def check_context(p, context: object, check_paragraph) -> None:
         else:
             for i, para in enumerate(items):
                 check_paragraph(f"context.{part}[{i}]", para)
+
+
+def check_actors(p, actors: object, source_ids: set[str], check_text) -> None:
+    """`check_text(where, value)` is build.py's check for one line of text."""
+    if actors is None:
+        # A warning for reviewed records too, until every record has the field.
+        p.warnings.append("actors: missing (who was involved)")
+        return
+    if not isinstance(actors, list):
+        p.errors.append("actors: must be a list")
+        return
+    roles = set()
+    for i, a in enumerate(actors):
+        where = f"actors[{i}]"
+        if not isinstance(a, dict):
+            p.errors.append(f"{where}: must be an object")
+            continue
+        extra = set(a) - {"role", "name", "aka", "note", "sourceIds"}
+        if extra:
+            p.errors.append(f"{where}: unknown field(s) {sorted(extra)}")
+        if a.get("role") in ACTOR_ROLES:
+            roles.add(a["role"])
+        else:
+            p.errors.append(f"{where}.role: must be one of {list(ACTOR_ROLES)}")
+        check_text(f"{where}.name", a.get("name"))
+        if a.get("note") is not None:
+            check_text(f"{where}.note", a["note"])
+        aka = a.get("aka", [])
+        if not isinstance(aka, list) or not all(isinstance(n, str) and n.strip() for n in aka):
+            p.errors.append(f"{where}.aka: must be a list of names")
+        ids = a.get("sourceIds")
+        if not isinstance(ids, list) or not all(isinstance(s, str) for s in ids):
+            p.errors.append(f"{where}.sourceIds: must be a list of strings")
+        elif not ids:
+            p.unfinished(f"{where}.sourceIds: needs a source")
+        else:
+            p.errors += [f"{where}.sourceIds: unknown source id {s!r}" for s in ids if s not in source_ids]
+    for role in ACTOR_ROLES:
+        if role not in roles:
+            p.unfinished(f"actors: nobody with role {role!r} (if the sources do not say, name it \"Not known\")")
 
 
 def check_key_sources(p, sources: list) -> None:
