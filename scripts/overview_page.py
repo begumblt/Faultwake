@@ -9,7 +9,7 @@ shared header and footer. Parts, top to bottom:
 - figures: counts taken from the records;
 - incidents: search, order and one filter per tag group (content/taxonomy.json) plus
   Danger Level (the record's `severity`), then the incidents on a vertical timeline,
-  grouped by year, each a short card that links to the case page;
+  grouped by year, each a short card outlined in its danger colour that links to the case page;
 - how we check: the four verification labels, the event/disclosure rule and the
   four-level severity rubric;
 - a dark band pointing readers to places to start in AI safety.

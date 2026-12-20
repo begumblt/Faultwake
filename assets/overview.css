@@ -143,10 +143,10 @@ html:not(.js) .filters { display: none; }
 .date-note:hover { color: var(--text); }
 .inc-card {
   position: relative; padding: var(--space-2) var(--space-3); background: var(--paper);
-  border: 1px solid var(--border); border-radius: var(--radius-md);
-  transition: border-color var(--duration-fast), box-shadow var(--duration-base);
+  border: 2px solid var(--sev, var(--border)); border-radius: var(--radius-md);
+  transition: box-shadow var(--duration-base);
 }
-.inc-card:hover { border-color: var(--accent); box-shadow: 0 6px 24px -12px color-mix(in srgb, var(--accent) 45%, transparent); }
+.inc-card:hover { box-shadow: 0 8px 26px -12px color-mix(in srgb, var(--sev, var(--accent)) 60%, transparent); }
 .inc-marks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
 .inc-card h3 { margin: 0 0 4px; }
 .inc-card h3 a { color: var(--text); text-decoration: none; }
