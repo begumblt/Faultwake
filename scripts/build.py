@@ -23,7 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from incident_timeline import validate_timeline  # noqa: E402
 from taxonomy import (  # noqa: E402
-    check_context, check_key_sources, check_tags, load_taxonomy, shown_tags)
+    CARD_GROUPS, PAGE_GROUPS, check_context, check_key_sources, check_tags, load_taxonomy, shown_tags)
 from text_marks import text as tx  # noqa: E402  (escape + mark TODO)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -304,7 +304,8 @@ def load_records(include_drafts: bool) -> list[dict]:
         if errors and publish:
             failed = True
         elif publish and not errors:
-            record["shownTags"] = shown_tags(record, groups)
+            record["cardTags"] = shown_tags(record, groups, CARD_GROUPS)
+            record["pageTags"] = shown_tags(record, groups, PAGE_GROUPS)
             published.append(record)
         elif not publish:
             skipped.append(f"{path.stem} ({record.get('status')})")

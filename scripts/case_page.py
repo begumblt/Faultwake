@@ -700,7 +700,7 @@ def render_case(record) -> str:
         draft_note = '<span class="draft-note">Soon to be human reviewed' + (
             f' · {todos} open TODO{"s" if todos != 1 else ""} {todo_mark("unfinished")}'
             if todos else "") + "</span>"
-    tags = "".join(tag_pill(f) for f in record["shownTags"])
+    tags = "".join(tag_pill(f) for f in record["pageTags"])
     basis = (f'<details class="basis"><summary>Why this date</summary>'
              f'<p>{text(record["dateBasis"])}</p></details>' if record.get("dateBasis") else "")
     title = escape(record["title"])
