@@ -6,12 +6,46 @@
   "dateBasis": "Filed under 10 September 2026, the date on Anthropic's own report, confirmed on the report PDF's cover and in press accounts; one outlet dates the publication a day later. The activity itself is dated only to a window, December 2025 to August 2026, with two cases placed in May 2026 by press accounts. The biology chapter of the report could not be opened, so case dates rest on press reports.",
   "eventDate": "December 2025 to August 2026 (the window Anthropic gives for the activity in the whole report; two of the biological cases are placed in May 2026 by press accounts)",
   "disclosureDate": "10 September 2026 (Anthropic's own threat report; no outside confirmation of the cases)",
-  "fields": [
-    "Misuse",
-    "Biosecurity",
-    "Access control",
-    "Incident reporting"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "Human Misuse"
+    ],
+    "failureMode": [],
+    "riskDomain": [
+      "Biosecurity"
+    ],
+    "impactArea": [
+      "Research"
+    ],
+    "safetyTopic": [
+      "Misuse prevention",
+      "Access control",
+      "Incident reporting"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Anthropic was watching and could block requests and ban accounts, but Fox News reports that one operator was back within days under new identities. In one case, a platform passed requests that Claude refused to another model with looser safeguards.",
+        "sourceIds": [
+          "ap-pbs",
+          "fox"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Nobody is known to have been harmed, and Anthropic says its findings do not show that Claude enabled an imminent attack. The possible exposure is to the wider public, because the same research can lead to a vaccine or to a more dangerous pathogen.",
+        "sourceIds": [
+          "fox",
+          "aljazeera"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "Real-world misuse, not a laboratory test: by Anthropic's account, safeguards meant to stop help with dangerous biological work were got round by framing, by routing and by re-registration, and some of the users were tied to state or military institutions. Anthropic says it is not claiming weapons intent and that nothing shows an imminent attack, and no uplift or harm is established, which keeps this below level 3."
@@ -1124,172 +1158,236 @@
     {
       "id": "anthropic-report-page",
       "title": "Anthropic · \"Detecting and countering misuse of AI: September 2026\", report page",
-      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026"
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-report-pdf",
       "title": "Anthropic · full September 2026 report (PDF), 10 September 2026",
-      "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf"
+      "url": "https://assets.claude.com/e50be2e51e7695dc4b1366a37a245a597377d3b5.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "anthropic-report-cdn",
       "title": "Anthropic · the same report under its original link (not opened)",
-      "url": "https://www-cdn.anthropic.com/e50be2e51e7695dc4b1366a37a245a597377d3b5/Anthropic-Detecting-and-countering-091026.pdf"
+      "url": "https://www-cdn.anthropic.com/e50be2e51e7695dc4b1366a37a245a597377d3b5/Anthropic-Detecting-and-countering-091026.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "fox",
       "title": "Fox News · the fullest press account of the five biological cases, 10 September 2026",
-      "url": "https://www.foxnews.com/politics/bioweapon-threat-exposed-anthropic-sounds-alarm-foreign-actors-plotting-virus-experiments.print"
+      "url": "https://www.foxnews.com/politics/bioweapon-threat-exposed-anthropic-sounds-alarm-foreign-actors-plotting-virus-experiments.print",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "ap-pbs",
       "title": "Associated Press via PBS NewsHour · report on the disclosure, 11 September 2026",
-      "url": "https://www.pbs.org/newshour/nation/anthropic-says-it-blocked-misuse-of-its-ai-that-could-have-supported-biological-weapons"
+      "url": "https://www.pbs.org/newshour/nation/anthropic-says-it-blocked-misuse-of-its-ai-that-could-have-supported-biological-weapons",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aljazeera",
       "title": "Al Jazeera · report with Anthropic's head of threat intelligence quoted, 11 September 2026",
-      "url": "https://www.aljazeera.com/news/2026/9/11/anthropic-warns-of-bids-to-use-ai-to-build-biological-weapons"
+      "url": "https://www.aljazeera.com/news/2026/9/11/anthropic-warns-of-bids-to-use-ai-to-build-biological-weapons",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techrepublic",
       "title": "TechRepublic · report listing the five cases and what was withheld, 11 September 2026",
-      "url": "https://www.techrepublic.com/article/news-anthropic-claude-bioweapon-research/"
+      "url": "https://www.techrepublic.com/article/news-anthropic-claude-bioweapon-research/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "gizmodo",
       "title": "Gizmodo · report on the five case studies and the evasion methods, 11 September 2026",
-      "url": "https://gizmodo.com/anthropic-claims-it-stopped-suspected-bioweapons-research-conducted-with-claude-2000810609"
+      "url": "https://gizmodo.com/anthropic-claims-it-stopped-suspected-bioweapons-research-conducted-with-claude-2000810609",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "commondreams",
       "title": "Common Dreams · report with a member of Congress on voluntary blocking, 10 September 2026",
-      "url": "https://www.commondreams.org/news/anthropic-bioweapons"
+      "url": "https://www.commondreams.org/news/anthropic-bioweapons",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "sciencenews",
       "title": "Science News · expert reaction to the avian influenza case, 26 October 2026",
-      "url": "https://www.sciencenews.org/article/claude-bird-flu-research-ai-biology"
+      "url": "https://www.sciencenews.org/article/claude-bird-flu-research-ai-biology",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-biorisk",
       "title": "Anthropic · \"LLMs and biorisk\", Frontier Red Team, 5 September 2025",
-      "url": "https://www.anthropic.com/research/biorisk"
+      "url": "https://www.anthropic.com/research/biorisk",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-asl3",
       "title": "Anthropic · activating AI Safety Level 3 protections, 22 May 2025",
-      "url": "https://www.anthropic.com/news/activating-asl3-protections"
+      "url": "https://www.anthropic.com/news/activating-asl3-protections",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-asl3-report",
       "title": "Anthropic · ASL-3 deployment safeguards report (not opened)",
-      "url": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf"
+      "url": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "anthropic-fable-bio",
       "title": "Anthropic · post on narrowing the biology classifier, 7 August 2026",
-      "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards"
+      "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-lsvp",
       "title": "Anthropic · Life Sciences Verification Program announcement, 17 September 2026",
-      "url": "https://anthropic.com/news/life-sciences-verification-program"
+      "url": "https://anthropic.com/news/life-sciences-verification-program",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "vct",
       "title": "Goetting and colleagues · Virology Capabilities Test, arXiv abstract page",
-      "url": "https://arxiv.org/abs/2504.16137"
+      "url": "https://arxiv.org/abs/2504.16137",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "lanl-uplift",
       "title": "Romero-Severson and colleagues · laboratory uplift pilot, arXiv abstract page",
-      "url": "https://arxiv.org/abs/2512.10960"
+      "url": "https://arxiv.org/abs/2512.10960",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "uplift-review",
       "title": "EA Forum (Humam Aziz) · review of biological uplift studies to mid-2026",
-      "url": "https://forum.effectivealtruism.org/posts/S6ydgTdTr8sXkfs9x/the-state-of-bio-uplift-research-in-mid-2026"
+      "url": "https://forum.effectivealtruism.org/posts/S6ydgTdTr8sXkfs9x/the-state-of-bio-uplift-research-in-mid-2026",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "nti-horizon",
       "title": "Nuclear Threat Initiative (Nikki Teran) · AI and biology horizon scan, spring 2026",
-      "url": "https://www.nti.org/analysis/articles/aixbio-horizon-scan-spring-2026/"
+      "url": "https://www.nti.org/analysis/articles/aixbio-horizon-scan-spring-2026/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "nti-dna",
       "title": "Nuclear Threat Initiative · analysis of the new US synthesis screening policy, 12 November 2026",
-      "url": "https://www.nti.org/risky-business/new-u-s-dna-screening-policy-covers-federal-grantees-what-about-everyone-else/"
+      "url": "https://www.nti.org/risky-business/new-u-s-dna-screening-policy-covers-federal-grantees-what-about-everyone-else/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "crs",
       "title": "Congressional Research Service via EveryCRSReport · AI and biosecurity issues, IF13269, 16 November 2026",
-      "url": "https://www.everycrsreport.com/files/2026-11-16_IF13269_4760769defddd3a1b57a8e629969e8e908a73419.html"
+      "url": "https://www.everycrsreport.com/files/2026-11-16_IF13269_4760769defddd3a1b57a8e629969e8e908a73419.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "eo-14292",
       "title": "US Government Publishing Office · Executive Order 14292, signed 5 May 2025",
-      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500561/html/DCPD-202500561.htm"
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500561/html/DCPD-202500561.htm",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "nstm6",
       "title": "White House · national policy for nucleic acid synthesis screening, November 2026 (not opened)",
-      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf"
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/NSTM-6-NASS-Policy.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "nih-implementation",
       "title": "National Institutes of Health · implementation notice for the 2025 executive order (not opened)",
-      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-112.html"
+      "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-112.html",
+      "checkedBy": "none"
     },
     {
       "id": "s3741",
       "title": "US Senate · Biosecurity Modernization and Innovation Act, bill text (not opened)",
-      "url": "https://www.cotton.senate.gov/imo/media/doc/biosecurity_modernization_and_innovation_act.pdf"
+      "url": "https://www.cotton.senate.gov/imo/media/doc/biosecurity_modernization_and_innovation_act.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "eu-art55",
       "title": "EU AI Act · Article 55, obligations for models with systemic risk",
-      "url": "https://artificialintelligenceact.eu/article/55/"
+      "url": "https://artificialintelligenceact.eu/article/55/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bwc",
       "title": "UN Geneva · media advisory on the final session of the BWC working group, 2 December 2026",
-      "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons"
+      "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-agent-bio",
       "title": "OpenAI Deployment Safety Hub · safeguards for high biological and chemical risk, 17 July 2025",
-      "url": "https://deploymentsafety.openai.com/chatgpt-agent/safeguards-for-high-biological-and-chemical-risk"
+      "url": "https://deploymentsafety.openai.com/chatgpt-agent/safeguards-for-high-biological-and-chemical-risk",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-gpt5-card",
       "title": "OpenAI · GPT-5 system card (PDF, not opened)",
-      "url": "https://cdn.openai.com/gpt-5-system-card.pdf"
+      "url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "fmf-agents",
       "title": "Frontier Model Forum · issue brief on frontier AI agents and biological tools (not opened)",
-      "url": "https://www.frontiermodelforum.org/uploads/2026/07/FMF-Issue-Brief-Frontier-AI-Agents-and-Biological-Tools-Preliminary-Risks-and-Considerations.pdf"
+      "url": "https://www.frontiermodelforum.org/uploads/2026/07/FMF-Issue-Brief-Frontier-AI-Agents-and-Biological-Tools-Preliminary-Risks-and-Considerations.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "fmf-grants",
       "title": "Frontier Model Forum · update on grant-making for AI and biology risk (not opened)",
-      "url": "https://www.frontiermodelforum.org/updates/latest-from-the-fmf-grant-making-to-address-ai-bio-risk-challenges/"
+      "url": "https://www.frontiermodelforum.org/updates/latest-from-the-fmf-grant-making-to-address-ai-bio-risk-challenges/",
+      "checkedBy": "none"
     },
     {
       "id": "bluedot",
       "title": "BlueDot · course listings, including a biosecurity course",
-      "url": "https://bluedot.org/courses"
+      "url": "https://bluedot.org/courses",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "eighty-k-bio",
       "title": "80,000 Hours · career review on pandemic prevention and biosecurity, updated May 2026",
-      "url": "https://80000hours.org/career-reviews/biorisk-research/"
+      "url": "https://80000hours.org/career-reviews/biorisk-research/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "lsvp-support",
       "title": "Anthropic support · page on the Life Sciences Verification Program (not opened)",
-      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program"
+      "url": "https://support.claude.com/en/articles/16975617-what-is-the-life-sciences-verification-program",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

@@ -7,7 +7,8 @@ shared header and footer. Parts, top to bottom:
 
 - hero: the site's title and intro (content/site.json) above a full-width signal wave;
 - figures: counts taken from the records;
-- incidents: a filter by theme and search, then the incidents on a vertical timeline,
+- incidents: search, order and one filter per tag group (content/taxonomy.json) plus
+  Danger Level (the record's `severity`), then the incidents on a vertical timeline,
   grouped by year, each card naming the event and its disclosure separately and
   linking to the five views of the full record;
 - how we check: the four verification labels, the event/disclosure rule and the
@@ -15,17 +16,19 @@ shared header and footer. Parts, top to bottom:
 - a dark band pointing readers to places to start in AI safety.
 
 Everything is plain HTML; assets/overview.js adds filtering and the sort order,
-and keeps the chosen themes in the URL (`?tags=…`).
+and keeps the whole selection in the URL (`?danger=3&failure-mode=sandbagging`).
 """
 from __future__ import annotations
 
+import re
 import sys
 from html import escape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from case_page import LABELS, SEVERITY, next_band, review_notice, severity_meter, text, wave_svg  # noqa: E402
+from case_page import LABELS, SEVERITY, next_band, review_notice, severity_bars, severity_meter, tag_pill, text, wave_svg  # noqa: E402
 from incident_timeline import date_key  # noqa: E402
+from taxonomy import load_taxonomy  # noqa: E402
 
 # The five views of an entry: (label, anchor on the case page).
 VIEWS = (
@@ -50,16 +53,65 @@ def date_row(r: dict) -> str:
             '</dl>')
 
 
+def url_name(name: str) -> str:
+    """A group id or tag name as it appears in the URL: 'failureMode' -> 'failure-mode'."""
+    spaced = re.sub(r"(?<=[a-z])(?=[A-Z])", "-", name)
+    return re.sub(r"[^a-z0-9]+", "-", spaced.lower()).strip("-")
+
+
+def filter_groups() -> list[dict]:
+    """The overview's filters in order: {key, name, options: [(value, name, description)]}."""
+    danger = {"key": "danger", "name": "Danger Level",
+              "options": [(str(k), name, meaning) for k, (name, meaning) in sorted(SEVERITY.items(), reverse=True)]}
+    return [danger] + [
+        {"key": url_name(g["id"]), "name": g["name"],
+         "options": [(url_name(t["name"]), t["name"], t["description"]) for t in g["tags"]]}
+        for g in load_taxonomy()]
+
+
+def filter_values(r: dict) -> set[str]:
+    """What a record matches, as 'key:value'."""
+    found = {f'danger:{r["severity"]["level"]}'} if r.get("severity") else set()
+    for group, tags in (r.get("tags") or {}).items():
+        found |= {f"{url_name(group)}:{url_name(t)}" for t in tags or []}
+    return found
+
+
+def render_filters(records: list[dict]) -> str:
+    """One button per filter, opening a list of options with their descriptions. Options no
+    record has are left out, and so is a filter without options."""
+    matches = [filter_values(r) for r in records]
+    out = ""
+    for g in filter_groups():
+        options = ""
+        for value, name, description in g["options"]:
+            n = sum(f'{g["key"]}:{value}' in m for m in matches)
+            if n:
+                # Danger levels show the same bars as the cards.
+                bars = f'<span class="sev-{value}">{severity_bars(int(value))}</span>' if g["key"] == "danger" else ""
+                options += (
+                    f'<label class="fopt"><input type="checkbox" value="{escape(value)}" data-name="{escape(name)}" autocomplete="off">'
+                    f'<span class="fopt-text"><span class="fopt-name">{bars}{escape(name)}</span>'
+                    f'<span class="fopt-desc">{escape(description)}</span></span>'
+                    f'<span class="fopt-n"><span class="visually-hidden">cases: </span><span class="n">{n}</span></span></label>')
+        if options:
+            out += (
+                f'<div class="fgroup" data-key="{g["key"]}"><button type="button" class="fbtn" aria-expanded="false"'
+                f' aria-controls="filter-{g["key"]}">{escape(g["name"])}<span class="fbtn-n" hidden></span></button>'
+                f'<div class="fpanel" id="filter-{g["key"]}" role="group" aria-label="{escape(g["name"])}" hidden>{options}</div></div>')
+    return out
+
+
 def render_card(r: dict, published_status: str) -> str:
     case = f'cases/{escape(r["slug"])}/'
     draft = "" if r["status"] == published_status else '<span class="draft-note">Soon to be human reviewed</span>'
-    tags = "".join(f'<span class="tag">{text(f)}</span>' for f in r["fields"])
+    tags = "".join(tag_pill(f) for f in r["shownTags"])
     views = "".join(f'<a href="{case}#{anchor}">{escape(label)}</a>'
                     for label, anchor in VIEWS if r.get(anchor))
     return (
         f'<li class="inc" data-slug="{escape(r["slug"])}" data-sort="{escape(r["sortDate"])}"'
         + (f' style="--sev: var(--sev-{r["severity"]["level"]})"' if r.get("severity") else "")
-        + f' data-tags="{escape("|".join(r["fields"]))}">'
+        + f' data-match="{escape(" ".join(sorted(filter_values(r))))}">'
         f'<p class="inc-when"><time datetime="{escape(r["sortDate"])}">{text(r["displayDate"])}</time></p>'
         '<article class="inc-card">'
         f'<div class="inc-tags">{severity_meter(r)}{draft}{tags}</div>'
@@ -131,20 +183,6 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
              + (f'<p class="draft-line">{"All" if drafts == n else f"{drafts} of"} {n} cases are soon to be human reviewed.</p>' if drafts else "")
              + "</div></section>")
 
-    counts: dict[str, int] = {}
-    for r in records:
-        for f in r["fields"]:
-            counts[f] = counts.get(f, 0) + 1
-    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
-    fold = len(ranked) > 10
-    chips = "".join(
-        f'<button type="button" class="chip{" chip-rare" if fold and c == 1 else ""}" data-tag="{escape(t)}"'
-        f' aria-pressed="false">{text(t)} <span class="chip-n">{c}</span></button>' for t, c in ranked)
-    rare = sum(1 for _, c in ranked if c == 1) if fold else 0
-    if rare:
-        chips += (f'<button type="button" class="chip-more" id="more-tags" aria-expanded="false">'
-                  f'More themes ({rare})</button>')
-
     groups: list[tuple[int, list[dict]]] = []
     for r in records:
         year = date_key(r["sortDate"])[0]
@@ -163,12 +201,14 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
         '<p class="intro">On a timeline, newest first. Each card keeps the date of the event apart '
         'from the date it became public.</p></div>'
         '<div class="filters" role="search">'
-        '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or theme" autocomplete="off"></label>'
-        '<label class="sort"><span>Order</span><select id="sort"><option value="new">Newest first</option>'
+        '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or tag" autocomplete="off"></label>'
+        '<label class="sort"><span>Order</span><select id="sort" autocomplete="off"><option value="new">Newest first</option>'
         '<option value="old">Oldest first</option></select></label>'
-        f'<div class="chips" role="group" aria-label="Themes"><button type="button" class="chip chip-all" data-tag=""'
-        f' aria-pressed="true">All <span class="chip-n">{n}</span></button>{chips}</div>'
-        f'<p class="shown" aria-live="polite"><span id="shown-count">{n}</span> of {n} shown</p></div>'
+        '<button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false"'
+        ' aria-controls="filter-groups">Filters<span class="fbtn-n" hidden></span></button>'
+        f'<div class="fgroups" id="filter-groups" role="group" aria-label="Filters">{render_filters(records)}</div>'
+        f'<div class="result"><p class="shown" aria-live="polite"><span id="shown-count">{n}</span> of {n} shown</p>'
+        '<div class="chosen" id="chosen"></div></div></div>'
         f'<div class="spine">{years_html}</div>'
         '<p class="empty" id="no-match" hidden>No incident matches these filters.</p>'
         '</div></section>')
@@ -200,4 +240,4 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
                             "claims and links soon.")
               .replace("#method-link", "#method") if drafts else "")
     body = f'<main id="main">{notice}{hero}{stats}{incidents}{method}{band}</main>'
-    return page(title, body, "", ["overview.css"], ["overview.js"])
+    return page(title, body, "", ["overview.css"], ["overview.js", "tips.js"])

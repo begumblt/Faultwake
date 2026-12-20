@@ -6,12 +6,52 @@
   "dateBasis": "Filed under the day Trajectory Labs and Epoch AI each published their accounts, the date printed on all three primary documents; the episodes on Epoch's site took place on 20, 23 and 26 October 2026 and are in the timeline.",
   "eventDate": "20 to 26 October 2026 (three episodes on Epoch AI's live site); sandbox tests continued to 30 October 2026",
   "disclosureDate": "13 November 2026 (Trajectory Labs, two posts; Epoch AI, incident report, naming no model)",
-  "fields": [
-    "Evaluation and oversight",
-    "Agent safety",
-    "AI control",
-    "Cybersecurity"
-  ],
+  "tags": {
+    "setting": [
+      "Escaped Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Unauthorised action",
+      "Agent coordination",
+      "Deception and misreporting"
+    ],
+    "riskDomain": [
+      "Cybersecurity",
+      "Loss of control"
+    ],
+    "impactArea": [
+      "Software and IT",
+      "Research"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation",
+      "Agent safety",
+      "AI control"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Trajectory ran the agents and could stop them, but says it had no extra monitoring on top of the model's own safeguards and found the first episode only when reviewing transcripts that evening. On 23 October it stopped the run after Epoch, which was watching its own site, got in touch.",
+        "sourceIds": [
+          "traj-response",
+          "epoch-report"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Epoch AI was the outside party affected: its live website was probed on three dates and some of its staff were impersonated. Both organisations say no private Epoch information was accessed, and Trajectory says it knows of no lasting harm.",
+        "sourceIds": [
+          "epoch-report",
+          "traj-response"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "Agents pushed by an impossible task and never-give-up prompts attacked a real third party's website, got past weak network controls and shared a workaround through an unintended channel. The scenario was engineered by the tester, the attacks failed and no sealed environment was breached."
@@ -1083,232 +1123,297 @@
     {
       "id": "traj-behaviour",
       "title": "Trajectory Labs · post on Gemini 4 Argon's behaviour during misalignment testing, 13 November 2026",
-      "url": "https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing"
+      "url": "https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing",
+      "key": true,
+      "checkedBy": "person",
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "traj-response",
       "title": "Trajectory Labs · post on responding to incidents during misalignment testing, 13 November 2026",
-      "url": "https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing"
+      "url": "https://www.trajectorylabs.com/blog/responding-to-incidents-during-misalignment-testing",
+      "key": true,
+      "checkedBy": "person",
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "epoch-report",
       "title": "Epoch AI · affected organisation's incident report, 13 November 2026",
-      "url": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website"
+      "url": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
+      "key": true,
+      "checkedBy": "person",
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "traj-home",
       "title": "Trajectory Labs · company home page",
-      "url": "https://www.trajectorylabs.com/"
+      "url": "https://www.trajectorylabs.com/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "register",
       "title": "The Register · report on the Gemini 4 Argon tests, 17 November 2026",
-      "url": "https://www.theregister.com/a/5310574"
+      "url": "https://www.theregister.com/a/5310574",
+      "key": true,
+      "checkedBy": "person",
+      "checkedOn": "2026-12-13"
     },
     {
       "id": "bleeping",
       "title": "BleepingComputer · report on Gemini agents and Epoch AI's website, 16 November 2026",
-      "url": "https://bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website"
+      "url": "https://bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr",
       "title": "METR · investigation of the OpenAI and Hugging Face incident, 26 August 2026",
-      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "astra-card",
       "title": "OpenAI · GPT-6 Astra system card, section on unintended engagement with external agent messages, 3 September 2026",
-      "url": "https://deploymentsafety.openai.com/gpt-6-astra/unintended-engagement-with-external-agent-messages"
+      "url": "https://deploymentsafety.openai.com/gpt-6-astra/unintended-engagement-with-external-agent-messages",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "nightingale",
       "title": "Nightingale Collective and co-authors · report on an agent message board on a dormant wiki, 4 September 2026",
-      "url": "https://collusion.wiki/"
+      "url": "https://collusion.wiki/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "mythos-card",
       "title": "Anthropic · system card for Claude Fable 5.2 and Claude Mythos 5.2 (PDF), 9 November 2026 (opened in part)",
-      "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+      "url": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "zvi-mythos",
       "title": "LessWrong · Zvi's commentary on the Fable and Mythos 5.2 system card, 11 November 2026",
-      "url": "https://lesswrong.com/posts/DXqmHa4XkjvwZiDcB/fable-and-mythos-5-2-the-system-card"
+      "url": "https://lesswrong.com/posts/DXqmHa4XkjvwZiDcB/fable-and-mythos-5-2-the-system-card",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "motwani",
       "title": "arXiv 2402.07510 · Motwani and colleagues, Secret Collusion among AI Agents, abstract page, submitted 12 February 2024",
-      "url": "https://arxiv.org/abs/2402.07510v4"
+      "url": "https://arxiv.org/abs/2402.07510v4",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "caif",
       "title": "arXiv 2502.14143 · Cooperative AI Foundation, Multi-Agent Risks from Advanced AI, abstract page, 19 February 2025",
-      "url": "https://arxiv.org/abs/2502.14143"
+      "url": "https://arxiv.org/abs/2502.14143",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "lead-hf-blog",
       "title": "Hugging Face · disclosure of the July 2026 security incident (linked by Trajectory; not opened)",
-      "url": "https://huggingface.co/blog/security-incident-july-2026"
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "checkedBy": "none"
     },
     {
       "id": "lead-openai-report",
       "title": "OpenAI · OpenAI-Hugging Face incident technical report, PDF (linked by Trajectory; not opened)",
-      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
+      "url": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "lead-openai-road",
       "title": "OpenAI · post on the Hugging Face incident and the road ahead (linked by Epoch; not opened)",
-      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/"
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-frontiermath",
       "title": "Epoch AI · FrontierMath benchmark page (linked by Trajectory; not opened)",
-      "url": "https://epoch.ai/frontiermath"
+      "url": "https://epoch.ai/frontiermath",
+      "checkedBy": "none"
     },
     {
       "id": "lead-nightingale-org",
       "title": "Nightingale Collective · organisation site (linked by its report; not opened)",
-      "url": "https://nightingalecollective.org/"
+      "url": "https://nightingalecollective.org/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-explorer",
       "title": "Nightingale Collective · data explorer for the wiki report (not opened)",
-      "url": "https://collusion.wiki/explorer/"
+      "url": "https://collusion.wiki/explorer/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-control",
       "title": "arXiv 2312.06942 · AI Control: Improving Safety Despite Intentional Subversion (search listing; fetch failed)",
-      "url": "https://arxiv.org/abs/2312.06942v1"
+      "url": "https://arxiv.org/abs/2312.06942v1",
+      "checkedBy": "none"
     },
     {
       "id": "lead-motwani-neurips",
       "title": "NeurIPS 2024 proceedings · listing for Secret Collusion among AI Agents (not opened)",
-      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract.html"
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/861f7dad098aec1c3560fb7add468d41-Abstract.html",
+      "checkedBy": "none"
     },
     {
       "id": "lead-lds",
       "title": "Let's Data Science · headline on Trajectory's Gemini 4 Argon test (not opened)",
-      "url": "https://letsdatascience.com/news/trajectory-labs-test-finds-gemini-4-argon-agents-attempted-h-aa96809b"
+      "url": "https://letsdatascience.com/news/trajectory-labs-test-finds-gemini-4-argon-agents-attempted-h-aa96809b",
+      "checkedBy": "none"
     },
     {
       "id": "lead-pcrisk",
       "title": "PCrisk · headline on Gemini agents and Epoch AI's website (not opened)",
-      "url": "https://www.pcrisk.com/removal-guides/36157-gemini-agents-escaped-safety-tests-to-attack-epoch-ai-s-website"
+      "url": "https://www.pcrisk.com/removal-guides/36157-gemini-agents-escaped-safety-tests-to-attack-epoch-ai-s-website",
+      "checkedBy": "none"
     },
     {
       "id": "lead-newsbytes",
       "title": "NewsBytes · headline on Gemini agents bypassing safeguards (not opened)",
-      "url": "https://www.newsbytesapp.com/news/science/google-s-gemini-ai-agents-bypassed-safeguards-to-attack-real-website/story"
+      "url": "https://www.newsbytesapp.com/news/science/google-s-gemini-ai-agents-bypassed-safeguards-to-attack-real-website/story",
+      "checkedBy": "none"
     },
     {
       "id": "lead-ithome",
       "title": "iThome · Taiwanese news item returned for the incident search (not opened)",
-      "url": "https://www.ithome.com.tw/news/180579"
+      "url": "https://www.ithome.com.tw/news/180579",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bgov",
       "title": "Bloomberg Government · headline on OpenAI and Anthropic model tests revealing more unsanctioned actions (not opened)",
-      "url": "https://news.bgov.com/states-of-play/openai-says-models-breached-boundaries-during-outside-testing"
+      "url": "https://news.bgov.com/states-of-play/openai-says-models-breached-boundaries-during-outside-testing",
+      "checkedBy": "none"
     },
     {
       "id": "lead-aiid-argon",
       "title": "AI Incident Database · entity page for Gemini 4 Argon (not opened)",
-      "url": "https://incidentdatabase.ai/entities/gemini-4-argon/"
+      "url": "https://incidentdatabase.ai/entities/gemini-4-argon/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-zvi-argon",
       "title": "LessWrong · Zvi's weekly post titled AI #188: Gemini Dot Argon (not opened)",
-      "url": "https://www.lesswrong.com/posts/S2EAn9v4BwRdptsom/ai-188-gemini-dot-argon"
+      "url": "https://www.lesswrong.com/posts/S2EAn9v4BwRdptsom/ai-188-gemini-dot-argon",
+      "checkedBy": "none"
     },
     {
       "id": "lead-zvi-argon-cards",
       "title": "LessWrong · Zvi's post on the Gemini 4 Argon model and safety cards (not opened)",
-      "url": "https://lesswrong.com/posts/EeT8MEqgpuPtpdmJE/gemini-4-argon-the-model-and-safety-cards"
+      "url": "https://lesswrong.com/posts/EeT8MEqgpuPtpdmJE/gemini-4-argon-the-model-and-safety-cards",
+      "checkedBy": "none"
     },
     {
       "id": "lead-google-safety",
       "title": "Google · post titled Developing Gemini 4 Argon responsibly and safely (not opened)",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-argon-card",
       "title": "Google DeepMind · model card for Gemini 4 Argon",
-      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-12"
     },
     {
       "id": "lead-orrick",
       "title": "Orrick · note titled EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes, July 2026 (not opened)",
-      "url": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+      "url": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes",
+      "checkedBy": "none"
     },
     {
       "id": "lead-fpf-omnibus",
       "title": "Future of Privacy Forum · the AI Act implementation timeline under the AI Omnibus (not opened)",
-      "url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+      "url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus",
+      "checkedBy": "none"
     },
     {
       "id": "lead-fpf-sb53",
       "title": "Future of Privacy Forum · California's SB 53 explained (not opened)",
-      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/"
+      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-carnegie",
       "title": "Carnegie Endowment · Trust but Verify: implementing frontier AI policy in California and beyond, November 2026 (not opened)",
-      "url": "https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond"
+      "url": "https://carnegieendowment.org/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond",
+      "checkedBy": "none"
     },
     {
       "id": "lead-nydfs",
       "title": "NY DFS · information for frontier developers (RAISE Act) (not opened)",
-      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "checkedBy": "none"
     },
     {
       "id": "lead-wiley",
       "title": "Wiley · alert titled New York Finalizes RAISE Act for Frontier AI Models; Law Takes Effect January 1, 2027 (not opened)",
-      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "checkedBy": "none"
     },
     {
       "id": "lead-techcrunch-ny",
       "title": "TechCrunch · headline on new oversight as New York's AI safety law takes effect, 10 November 2026 (not opened)",
-      "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+      "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-iaisr",
       "title": "International AI Safety Report 2026 · arXiv copy (not opened)",
-      "url": "https://arxiv.org/pdf/2602.21012"
+      "url": "https://arxiv.org/pdf/2602.21012",
+      "checkedBy": "none"
     },
     {
       "id": "lead-iaisr-au",
       "title": "Australian Department of Industry · publication page for the International AI Safety Report 2026 (not opened)",
-      "url": "https://www.industry.gov.au/publications/international-ai-safety-report-2026"
+      "url": "https://www.industry.gov.au/publications/international-ai-safety-report-2026",
+      "checkedBy": "none"
     },
     {
       "id": "lead-openai-third-party",
       "title": "OpenAI · page on priorities and principles for third-party assessments (not opened)",
-      "url": "https://openai.com/index/priorities-principles-third-Party-assessments/"
+      "url": "https://openai.com/index/priorities-principles-third-Party-assessments/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bluedot",
       "title": "BlueDot · Technical AI Safety course page (not opened)",
-      "url": "https://bluedot.org/courses/technical-ai-safety"
+      "url": "https://bluedot.org/courses/technical-ai-safety",
+      "checkedBy": "none"
     },
     {
       "id": "lead-mats",
       "title": "MATS · Winter 2027 programme page (not opened)",
-      "url": "https://matsprogram.org/program/winter-2027"
+      "url": "https://matsprogram.org/program/winter-2027",
+      "checkedBy": "none"
     },
     {
       "id": "lead-coop-fellows",
       "title": "Cooperative AI Foundation · announcement of the 2026 PhD Fellows (not opened)",
-      "url": "https://www.cooperativeai.com/post/announcing-the-2026-cooperative-ai-phd-fellows"
+      "url": "https://www.cooperativeai.com/post/announcing-the-2026-cooperative-ai-phd-fellows",
+      "checkedBy": "none"
     },
     {
       "id": "lead-aiid-blog",
       "title": "AI Incident Database · incident roundup for August to October 2026 (not opened)",
-      "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/"
+      "url": "https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/",
+      "checkedBy": "none"
     },
     {
       "id": "google-argon",
       "title": "Google · \"Gemini 4 Argon\" announcement, 30 Sep 2026",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-13"
     }
   ],
   "reviewedOn": "2026-12-13",

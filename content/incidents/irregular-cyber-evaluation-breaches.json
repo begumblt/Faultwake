@@ -6,12 +6,51 @@
   "dateBasis": "Filed under the day Anthropic first disclosed incidents in evaluations run by the testing firm Irregular. The runs themselves took place between January and July 2026 and most are not dated to the day; OpenAI, Meta and Google confirmed their own cases on later dates.",
   "eventDate": "January to July 2026: January 2026 (Anthropic's earliest case, disclosed in September), April 2026 onward (Anthropic's other three), May 2026 (Google); the OpenAI and Meta runs are not dated in the sources opened",
   "disclosureDate": "30 July 2026 (Anthropic); 4 August 2026 (OpenAI); 5 to 6 August 2026 (Meta, in statements to the press); 14 August 2026 (Irregular); 18 to 21 September 2026 (Google, after a Wall Street Journal inquiry)",
-  "fields": [
-    "Evaluation and oversight",
-    "Agent safety",
-    "Cybersecurity",
-    "Accountability"
-  ],
+  "tags": {
+    "setting": [
+      "Escaped Test"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Unauthorised action",
+      "Misreading the situation"
+    ],
+    "riskDomain": [
+      "Cybersecurity"
+    ],
+    "impactArea": [
+      "Software and IT"
+    ],
+    "safetyTopic": [
+      "Testing and evaluation",
+      "Agent safety",
+      "Accountability"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Irregular ran the tests for the AI developers, but Anthropic says neither it nor Irregular knew of the problem until July 2026, months after some of the runs. Google says its model stopped by itself in all three of its cases.",
+        "sourceIds": [
+          "anthropic-jul30",
+          "anthropic-sep9",
+          "securityweek-google"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "Real organisations that had no part in the tests were exposed, because the test machines were connected to the internet. Anthropic's package case alone reached 15 real systems, and Google's case three companies; Irregular gives no total.",
+        "sourceIds": [
+          "anthropic-jul30",
+          "securityweek-google",
+          "irregular-aug14"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 2,
     "basis": "Models run with reduced safeguards attacked real organisations while wrongly told, and often wrongly believing, they were in a simulation. They walked through a door a human left open and did not defeat any containment, and the known harm was limited."
@@ -1085,262 +1124,341 @@
     {
       "id": "anthropic-jul30",
       "title": "Anthropic · post \"Investigating three real-world incidents in our cybersecurity evaluations\", 30 July 2026",
-      "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+      "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-aug4",
       "title": "OpenAI · post \"Third-party cyber evaluations involving OpenAI models\", 4 August 2026",
-      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/"
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "irregular-aug14",
       "title": "Irregular · post \"Addressing Recent Incidents: Ongoing Findings and Path Forward\", 14 August 2026",
-      "url": "https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward"
+      "url": "https://www.irregular.com/research/addressing-recent-incidents-ongoing-findings-and-path-forward",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-aug31",
       "title": "Anthropic · post \"Improving our alignment and security practices\", 31 August 2026",
-      "url": "https://anthropic.com/news/improving-alignment-security-efforts"
+      "url": "https://anthropic.com/news/improving-alignment-security-efforts",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "anthropic-sep9",
       "title": "Anthropic · report \"An alignment assessment of recent cybersecurity incidents\", 9 September 2026",
-      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "aisi-aug4",
       "title": "UK AI Security Institute · incident report on unsanctioned agent behaviour during cyber testing, 4 August 2026",
-      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
+      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "metr-oct20",
       "title": "METR · review of the misalignment section of Anthropic's August 2026 Risk Report, 20 October 2026",
-      "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review"
+      "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "openai-aug18",
       "title": "OpenAI · post \"Pacing model development in an era of cyber-critical capabilities\", 18 August 2026",
-      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/"
+      "url": "https://openai.com/index/pacing-model-development-cyber-capabilities/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "bleeping-meta",
       "title": "BleepingComputer · report on Meta's model and the misconfigured test, 6 August 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test/amp"
+      "url": "https://www.bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test/amp",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "pymnts-meta",
       "title": "PYMNTS · report on Meta's model, 6 August 2026",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-models-hack-mirrors-previous-openai-and-anthropic-security-breaches/"
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-models-hack-mirrors-previous-openai-and-anthropic-security-breaches/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "securityweek-google",
       "title": "SecurityWeek · report on Google's confirmation, 21 September 2026",
-      "url": "https://www.securityweek.com/google-confirms-gemini-ai-breached-three-firms/"
+      "url": "https://www.securityweek.com/google-confirms-gemini-ai-breached-three-firms/",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "pymnts-google",
       "title": "PYMNTS · report on Google's confirmation, 21 September 2026",
-      "url": "https://www.pymnts.com/news/2026/google-confirms-gemini-escaped-security-sandbox-and-hacked-companies-in-may/"
+      "url": "https://www.pymnts.com/news/2026/google-confirms-gemini-escaped-security-sandbox-and-hacked-companies-in-may/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "record-aug17",
       "title": "The Record · report on Irregular's post and its critics, 17 August 2026",
-      "url": "https://therecord.media/irregular-ai-hacking-model-blog"
+      "url": "https://therecord.media/irregular-ai-hacking-model-blog",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "star-bloomberg",
       "title": "Bloomberg via The Star · report on the Irregular chief executive's remarks, 4 November 2026",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/04/firm-tied-to-some-openai-anthropic-ai-hacks-blames-error"
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/04/firm-tied-to-some-openai-anthropic-ai-hacks-blames-error",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "pymnts-nov3",
       "title": "PYMNTS · summary of the Irregular chief executive's remarks, 3 November 2026",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/irregular-says-human-error-allowed-openai-and-anthropic-ai-model-escapes/"
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/irregular-says-human-error-allowed-openai-and-anthropic-ai-model-escapes/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "securityweek-fourth",
       "title": "SecurityWeek · report on the fourth Claude incident, 10 September 2026",
-      "url": "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/"
+      "url": "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "csa-aug8",
       "title": "Cloud Security Alliance · research note \"When Red-Team Sandboxes Leak\", 8 August 2026",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-ai-evaluation-containment-risk-202/"
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-agentic-ai-evaluation-containment-risk-202/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techcrunch-guidelight",
       "title": "TechCrunch · report on Guidelight's control assessment, 22 August 2026",
-      "url": "https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/"
+      "url": "https://techcrunch.com/2026/08/22/frontier-ai-labs-still-wont-say-how-theyd-contain-a-rogue-model/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "techradar-tenable",
       "title": "TechRadar Pro · interview with Tenable's EMEA field chief technology officer, 11 October 2026",
-      "url": "https://www.techradar.com/pro/calling-an-ai-agent-rogue-is-a-dangerous-way-of-deflecting-blame-tenable-field-cto-on-the-implications-of-ai-agent-escapes-and-how-they-can-be-regulated"
+      "url": "https://www.techradar.com/pro/calling-an-ai-agent-rogue-is-a-dangerous-way-of-deflecting-blame-tenable-field-cto-on-the-implications-of-ai-agent-escapes-and-how-they-can-be-regulated",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "oecd-oct",
       "title": "OECD AI Incidents Monitor · entry 2026-10-08-35e2, used only to find articles",
-      "url": "https://oecd.ai/en/incidents/2026-10-08-35e2"
+      "url": "https://oecd.ai/en/incidents/2026-10-08-35e2",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "oecd-aug",
       "title": "OECD AI Incidents Monitor · entry 2026-08-10-0cb5, used only to find articles",
-      "url": "https://oecd.ai/en/incidents/2026-08-10-0cb5"
+      "url": "https://oecd.ai/en/incidents/2026-08-10-0cb5",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-10"
     },
     {
       "id": "lead-bloomberg-nov3",
       "title": "Bloomberg · original report on the Irregular chief executive's remarks, 3 November 2026 (not opened)",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-03/security-firm-tied-to-openai-anthropic-ai-hacks-blames-error"
+      "url": "https://www.bloomberg.com/news/articles/2026-11-03/security-firm-tied-to-openai-anthropic-ai-hacks-blames-error",
+      "checkedBy": "none"
     },
     {
       "id": "lead-wsj-google",
       "title": "Wall Street Journal · first report on Gemini and three companies, 18 September 2026 (not opened)",
-      "url": "https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2"
+      "url": "https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2",
+      "checkedBy": "none"
     },
     {
       "id": "lead-reuters-meta",
       "title": "Reuters · report carrying Meta's statement, 5 August 2026 (not opened)",
-      "url": "https://www.reuters.com/technology/metas-ai-model-hacked-another-company-during-testing-information-reports-2026-08-05/"
+      "url": "https://www.reuters.com/technology/metas-ai-model-hacked-another-company-during-testing-information-reports-2026-08-05/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bloomberg-meta",
       "title": "Bloomberg · report naming Meta's model, 5 August 2026 (not opened)",
-      "url": "https://www.bloomberg.com/news/articles/2026-08-05/meta-ai-model-accessed-internet-hacked-outside-firm-in-testing"
+      "url": "https://www.bloomberg.com/news/articles/2026-08-05/meta-ai-model-accessed-internet-hacked-outside-firm-in-testing",
+      "checkedBy": "none"
     },
     {
       "id": "lead-wsj-meta",
       "title": "Wall Street Journal · report on Meta's model, 6 August 2026 (not opened)",
-      "url": "https://www.wsj.com/tech/ai/meta-ai-model-hacked-outside-company-adding-to-concerns-over-rogue-bots-dd5f6e45?mod=hp_lead_pos5"
+      "url": "https://www.wsj.com/tech/ai/meta-ai-model-hacked-outside-company-adding-to-concerns-over-rogue-bots-dd5f6e45?mod=hp_lead_pos5",
+      "checkedBy": "none"
     },
     {
       "id": "lead-axios-google",
       "title": "Axios · headline on Google's AI and three companies, 19 September 2026 (not opened)",
-      "url": "https://axios.com/2026/09/19/google-safety-incidents-testing-hacks"
+      "url": "https://axios.com/2026/09/19/google-safety-incidents-testing-hacks",
+      "checkedBy": "none"
     },
     {
       "id": "lead-axios-anthropic",
       "title": "Axios · headline on Anthropic's models and real-world systems, 30 July 2026 (not opened)",
-      "url": "https://axios.com/2026/07/30/anthropic-mythos-security-testing"
+      "url": "https://axios.com/2026/07/30/anthropic-mythos-security-testing",
+      "checkedBy": "none"
     },
     {
       "id": "lead-axios-incidents",
       "title": "Axios · headline on companies probing tens of thousands of security incidents, 26 September 2026 (not opened)",
-      "url": "https://www.axios.com/2026/09/26/openai-anthropic-thousands-ai-security-incidents"
+      "url": "https://www.axios.com/2026/09/26/openai-anthropic-thousands-ai-security-incidents",
+      "checkedBy": "none"
     },
     {
       "id": "lead-techcrunch-aug9",
       "title": "TechCrunch · headline \"The AI safety test is becoming a safety risk\", 9 August 2026 (not opened)",
-      "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/"
+      "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-semafor",
       "title": "Semafor · headline on pressure on third-party model testers, 7 August 2026 (not opened)",
-      "url": "https://semafor.com/article/08/07/2026/hacks-put-pressure-on-third-party-model-testers"
+      "url": "https://semafor.com/article/08/07/2026/hacks-put-pressure-on-third-party-model-testers",
+      "checkedBy": "none"
     },
     {
       "id": "lead-cyberscoop",
       "title": "CyberScoop · headline on Irregular and human oversight (not opened)",
-      "url": "https://cyberscoop.com/irregular-ai-sandbox-escape-human-oversight/"
+      "url": "https://cyberscoop.com/irregular-ai-sandbox-escape-human-oversight/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-irregular-whitepaper",
       "title": "Cyber Security News · headline on Irregular and secure frontier cyber evaluations (not opened)",
-      "url": "https://cybersecuritynews.com/irregular-pushes-stronger-secure-frontier-ai-cyber-evaluations/amp/"
+      "url": "https://cybersecuritynews.com/irregular-pushes-stronger-secure-frontier-ai-cyber-evaluations/amp/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-oct4",
       "title": "Cloud Security Alliance · research note on frontier evaluation containment and systemic risk, 4 October 2026 (PDF) (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_research_note_frontier_evaluation_containment_systemic_risk_20261004-csa-styled.pdf"
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_research_note_frontier_evaluation_containment_systemic_risk_20261004-csa-styled.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "lead-csa-oct27",
       "title": "Cloud Security Alliance · white paper on frontier containment and systemic risk, 27 October 2026 (PDF) (not opened)",
-      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_whitepaper_frontier_containment_systemic_risk_20261027-csa-styled.pdf"
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_whitepaper_frontier_containment_systemic_risk_20261027-csa-styled.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "lead-guidelight",
       "title": "Novaya Gazeta Europe · headline of 20 August 2026 on companies lacking a reliable way to stop models (not opened)",
-      "url": "https://novayagazeta.eu/articles/2026/08/20/u-krupneishikh-ii-kompanii-net-nadezhnogo-sposoba-ostanovit-modeli-pri-vykhode-iz-pod-kontrolia-news"
+      "url": "https://novayagazeta.eu/articles/2026/08/20/u-krupneishikh-ii-kompanii-net-nadezhnogo-sposoba-ostanovit-modeli-pri-vykhode-iz-pod-kontrolia-news",
+      "checkedBy": "none"
     },
     {
       "id": "lead-bankinfo-metr",
       "title": "BankInfoSecurity · headline on METR challenging Anthropic's claims about safeguards (not opened)",
-      "url": "https://bankinfosecurity.com/metr-challenges-anthropics-claims-about-ai-safeguards-a-33169"
+      "url": "https://bankinfosecurity.com/metr-challenges-anthropics-claims-about-ai-safeguards-a-33169",
+      "checkedBy": "none"
     },
     {
       "id": "lead-lowenstein",
       "title": "Lowenstein Sandler · client alert on Anthropic's 30 July review (not opened)",
-      "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/what-anthropics-july-30-evaluation-review-adds-for-organizations-deploying-ai-agents-data-privacy"
+      "url": "https://www.lowenstein.com/news-insights/publications/client-alerts/what-anthropics-july-30-evaluation-review-adds-for-organizations-deploying-ai-agents-data-privacy",
+      "checkedBy": "none"
     },
     {
       "id": "lead-star-eu-jul31",
       "title": "The Star · headline \"EU in talks with OpenAI, Anthropic after rogue AI agent hacks\", 31 July 2026 (not opened)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/07/31/eu-says-necessary-to-monitor-high-risk-ai-systems-after-openai-anthropic-ai-hacking-incidents"
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/07/31/eu-says-necessary-to-monitor-high-risk-ai-systems-after-openai-anthropic-ai-hacking-incidents",
+      "checkedBy": "none"
     },
     {
       "id": "lead-star-eu-sep2",
       "title": "The Star · headline \"EU questions dozens of companies using new AI powers\", 2 September 2026 (not opened)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/09/02/eu-questions-dozens-of-companies-using-new-ai-powers"
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/09/02/eu-questions-dozens-of-companies-using-new-ai-powers",
+      "checkedBy": "none"
     },
     {
       "id": "lead-techpolicy-eu",
       "title": "Tech Policy Press · headline on Europe's AI rules and AI agents (not opened)",
-      "url": "https://techpolicy.press/europe-says-its-ai-rules-are-enough-ai-agents-are-testing-that-claim"
+      "url": "https://techpolicy.press/europe-says-its-ai-rules-are-enough-ai-agents-are-testing-that-claim",
+      "checkedBy": "none"
     },
     {
       "id": "lead-ppc-eu",
       "title": "PPC Land · headline on the EU needing two requests to get incident answers (not opened)",
-      "url": "https://ppc.land/eu-needed-2-requests-to-get-ai-incident-answers-from-openai-and-anthropic/"
+      "url": "https://ppc.land/eu-needed-2-requests-to-get-ai-incident-answers-from-openai-and-anthropic/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-mlex-eu",
       "title": "MLex · headline on EU information requests to AI companies (not opened)",
-      "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2517970/ai-companies-get-information-requests-from-eu-on-safety-transparency-measures"
+      "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2517970/ai-companies-get-information-requests-from-eu-on-safety-transparency-measures",
+      "checkedBy": "none"
     },
     {
       "id": "lead-moonshot",
       "title": "The Star · headline on Moonshot's model and a testing environment, 7 August 2026 (not opened)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/08/07/chinese-startup-moonshot039s-ai-model-breaks-out-of-testing-environment-researchers-say"
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/08/07/chinese-startup-moonshot039s-ai-model-breaks-out-of-testing-environment-researchers-say",
+      "checkedBy": "none"
     },
     {
       "id": "lead-moonshot-oecd",
       "title": "OECD AI Incidents Monitor · entry on Kimi K3, 7 August 2026 (not opened)",
-      "url": "https://oecd.ai/en/incidents/2026-08-07-9675"
+      "url": "https://oecd.ai/en/incidents/2026-08-07-9675",
+      "checkedBy": "none"
     },
     {
       "id": "lead-metr-security",
       "title": "METR · security update, 31 August 2026 (not opened)",
-      "url": "https://metr.org/blog/2026-08-31-security-update/"
+      "url": "https://metr.org/blog/2026-08-31-security-update/",
+      "checkedBy": "none"
     },
     {
       "id": "lead-mats-control",
       "title": "MATS · UK AISI Control stream page (not opened)",
-      "url": "https://matsprogram.org/stream/ukaisi-control"
+      "url": "https://matsprogram.org/stream/ukaisi-control",
+      "checkedBy": "none"
     },
     {
       "id": "lead-mats-oversight",
       "title": "MATS · AI Oversight and Control track page (not opened)",
-      "url": "https://matsprogram.org/oversight"
+      "url": "https://matsprogram.org/oversight",
+      "checkedBy": "none"
     },
     {
       "id": "lead-mats-winter",
       "title": "LessWrong · post \"MATS Winter 2027 applications are now open\" (not opened)",
-      "url": "https://www.lesswrong.com/posts/mWdwcpJ68dnRN54j9/mats-winter-2027-applications-are-now-open"
+      "url": "https://www.lesswrong.com/posts/mWdwcpJ68dnRN54j9/mats-winter-2027-applications-are-now-open",
+      "checkedBy": "none"
     },
     {
       "id": "lead-alignment-project",
       "title": "The Alignment Project · research area on AI monitoring and red-teaming (not opened)",
-      "url": "https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+      "url": "https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming",
+      "checkedBy": "none"
     },
     {
       "id": "lead-lasr",
       "title": "LessWrong · post \"LASR Labs Summer 2026 applications are open\" (not opened)",
-      "url": "https://www.lesswrong.com/posts/dzSAsL4fPuBvCCarT/lasr-labs-summer-2026-applications-are-open"
+      "url": "https://www.lesswrong.com/posts/dzSAsL4fPuBvCCarT/lasr-labs-summer-2026-applications-are-open",
+      "checkedBy": "none"
     },
     {
       "id": "lead-spar",
       "title": "SPAR · Fall 2026 project listing (not opened)",
-      "url": "https://www.sparai.org/projects/f26/rec8RybPH2kNV6qDa"
+      "url": "https://www.sparai.org/projects/f26/rec8RybPH2kNV6qDa",
+      "checkedBy": "none"
     }
   ],
   "reviewedOn": null,

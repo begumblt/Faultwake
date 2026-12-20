@@ -6,12 +6,44 @@
   "dateBasis": "Filed under the date of the crash, the night of 2 October 2023 in San Francisco (local time); Cruise's recall filing refers to \"the October 2 incident\". The sources used give no clock time, so none is recorded. The date on which the dragging first became public was not established; the first briefings to officials, on 3 October 2023, omitted it.",
   "eventDate": "2 October 2023, at night (San Francisco time)",
   "disclosureDate": "3 October 2023 briefings to officials omitted the dragging; first written federal account 3 November 2023",
-  "fields": [
-    "Autonomous vehicles",
-    "Incident reporting",
-    "Evaluation and oversight",
-    "Deployment safety"
-  ],
+  "tags": {
+    "setting": [
+      "Real Use"
+    ],
+    "origin": [
+      "AI Behaviour"
+    ],
+    "failureMode": [
+      "Misreading the situation"
+    ],
+    "riskDomain": [],
+    "impactArea": [
+      "Transport"
+    ],
+    "safetyTopic": [
+      "Deployment safety",
+      "Incident reporting"
+    ]
+  },
+  "context": {
+    "oversight": [
+      {
+        "text": "Nobody was driving. Cruise's remote staff connected within about 5 seconds, according to a published analysis of the company's reports, but the car had already begun to move.",
+        "sourceIds": [
+          "koopman-paper"
+        ]
+      }
+    ],
+    "exposure": [
+      {
+        "text": "One pedestrian was dragged about 20 feet and seriously injured. The same software was on 950 vehicles, which Cruise recalled.",
+        "sourceIds": [
+          "recall",
+          "dmv-order"
+        ]
+      }
+    ]
+  },
   "severity": {
     "level": 1,
     "basis": "A narrow driving system failed after a collision and the company's first reports left out what happened. It matters as an analogy for fallback behaviour and incident reporting, not as advanced-AI risk."
@@ -1134,347 +1166,490 @@
     {
       "id": "recall",
       "title": "Cruise · Part 573 recall report 23E-086, 7 Nov 2023",
-      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF"
+      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-closing",
       "title": "NHTSA · PE23018 closing report, 14 Jan 2025",
-      "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23018-11022.pdf"
+      "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23018-11022.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-consent-order",
       "title": "NHTSA · consent order with Cruise, Sep 2024",
-      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-09/cruise-consent-order-2024-web.pdf"
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-09/cruise-consent-order-2024-web.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-consent-press",
       "title": "NHTSA · press release on the consent order, Sep 2024",
-      "url": "https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting"
+      "url": "https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "doj-release",
       "title": "US Attorney, N.D. Cal. · release on Cruise's admission and deferred prosecution, 14 Nov 2024",
-      "url": "https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay"
+      "url": "https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "doj-dpa",
       "title": "US Attorney, N.D. Cal. · deferred prosecution agreement as to Cruise (scan)",
-      "url": "https://www.justice.gov/d9/2024-11/3_24cr572_deferred_prosecution_agreement_as_to_cruise_llc.pdf"
+      "url": "https://www.justice.gov/d9/2024-11/3_24cr572_deferred_prosecution_agreement_as_to_cruise_llc.pdf",
+      "checkedBy": "none"
     },
     {
       "id": "dmv-order",
       "title": "California DMV · order of suspension, 24 Oct 2023",
-      "url": "https://s3.documentcloud.org/documents/24080715/gm-cruise-order-of-suspension-driverless-testing.pdf"
+      "url": "https://s3.documentcloud.org/documents/24080715/gm-cruise-order-of-suspension-driverless-testing.pdf",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "dmv-statement",
       "title": "California DMV · statement on Cruise, 24 Oct 2023",
-      "url": "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc/"
+      "url": "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cpuc-decision",
       "title": "CPUC · Decision 24-07-004, 25 Jul 2024",
-      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M536/K690/536690391.PDF"
+      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M536/K690/536690391.PDF",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cpuc-settlement-motion",
       "title": "CPUC docket · Cruise's settlement motion",
-      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M534/K105/534105257.PDF"
+      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M534/K105/534105257.PDF",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "quinn-report",
       "title": "Quinn Emanuel · company-commissioned report to the Cruise and GM boards, Jan 2024",
-      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M524/K929/524929444.PDF"
+      "url": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M524/K929/524929444.PDF",
+      "key": true,
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "zoox-recall",
       "title": "Zoox · recall report 25E037, May 2025",
-      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E037-4912.pdf"
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E037-4912.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-pe26001",
       "title": "NHTSA · PE26001 opening summary, Jan 2026",
-      "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-PE26001-10005.pdf"
+      "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-PE26001-10005.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fr-2026",
       "title": "NHTSA · 2026 Federal Register notice on the crash-reporting order",
-      "url": "https://public-inspection.federalregister.gov/2026-10363.pdf"
+      "url": "https://public-inspection.federalregister.gov/2026-10363.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-sgo",
       "title": "NHTSA · crash-reporting order page",
-      "url": "https://www.nhtsa.gov/SGOCrashReporting"
+      "url": "https://www.nhtsa.gov/SGOCrashReporting",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "dmv-2026-regs",
       "title": "California DMV · 2026 autonomous vehicle regulations",
-      "url": "https://www.dmv.ca.gov/portal/?p=321530"
+      "url": "https://www.dmv.ca.gov/portal/?p=321530",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "dmv-fsor",
       "title": "California DMV · final statement of reasons for the 2026 regulations",
-      "url": "https://www.dmv.ca.gov/portal/file/final-statement-of-reasons-regulations-pdf/"
+      "url": "https://www.dmv.ca.gov/portal/file/final-statement-of-reasons-regulations-pdf/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-whistleblower",
       "title": "NHTSA · whistleblower programme final rule",
-      "url": "https://www.nhtsa.gov/press-releases/nhtsa-publishes-whistleblower-program-final-rule"
+      "url": "https://www.nhtsa.gov/press-releases/nhtsa-publishes-whistleblower-program-final-rule",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nhtsa-complaints",
       "title": "NHTSA · safety complaint page",
-      "url": "https://nhtsa.gov/resources-investigations-recalls"
+      "url": "https://nhtsa.gov/resources-investigations-recalls",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "koopman-arxiv",
       "title": "Philip Koopman · \"Anatomy of a Robotaxi Crash\" (2024, SAFECOMP), arXiv page",
-      "url": "https://arxiv.org/abs/2402.06046"
+      "url": "https://arxiv.org/abs/2402.06046",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "koopman-paper",
       "title": "Philip Koopman · \"Anatomy of a Robotaxi Crash\", full text of the preprint",
-      "url": "https://users.ece.cmu.edu/~koopman/cruise/Koopman2024_CruiseMishap_arXiv_Preprint.pdf"
+      "url": "https://users.ece.cmu.edu/~koopman/cruise/Koopman2024_CruiseMishap_arXiv_Preprint.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "koopman-cruise-index",
       "title": "Philip Koopman · Cruise case study page",
-      "url": "https://users.ece.cmu.edu/~koopman/cruise/index.html"
+      "url": "https://users.ece.cmu.edu/~koopman/cruise/index.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "koopman-home",
       "title": "Philip Koopman · home page",
-      "url": "https://users.ece.cmu.edu/~koopman/"
+      "url": "https://users.ece.cmu.edu/~koopman/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "koopman-zoox",
       "title": "Philip Koopman · commentary on the Zoox post-collision movement",
-      "url": "https://philkoopman.substack.com/p/zoox-robotaxi-moves-after-collision"
+      "url": "https://philkoopman.substack.com/p/zoox-robotaxi-moves-after-collision",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "semantic-scholar",
       "title": "Semantic Scholar · works citing Koopman's paper",
-      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2402.06046/citations?fields=title,authors,year,venue,externalIds&limit=100"
+      "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2402.06046/citations?fields=title,authors,year,venue,externalIds&limit=100",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "danluu",
       "title": "Dan Luu · notes on the Cruise report",
-      "url": "https://danluu.com/cruise-report/"
+      "url": "https://danluu.com/cruise-report/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "stanford-cis",
       "title": "Bryant Walker Smith (Stanford CIS) · \"On Cruise's crash and Quinn's report\"",
-      "url": "https://cyberlaw.stanford.edu/blog/2024/01/on-cruises-crash-and-quinns-report"
+      "url": "https://cyberlaw.stanford.edu/blog/2024/01/on-cruises-crash-and-quinns-report",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kusano-2022",
       "title": "Kusano et al. · Waymo collision avoidance testing, 2022 (abstract)",
-      "url": "https://arxiv.org/abs/2212.08148"
+      "url": "https://arxiv.org/abs/2212.08148",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "kusano-2025",
       "title": "Kusano et al. · Waymo crash rates at 56.7 million miles, 2025",
-      "url": "https://waymo.com/research/comparison-of-waymo-rider-only-crash-rates-by-crash-type-to-human-benchmarks/"
+      "url": "https://waymo.com/research/comparison-of-waymo-rider-only-crash-rates-by-crash-type-to-human-benchmarks/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "carla",
       "title": "CARLA Leaderboard 2.1 · scoring rules",
-      "url": "https://leaderboard.carla.org/evaluation_v2_1/"
+      "url": "https://leaderboard.carla.org/evaluation_v2_1/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "nuplan",
       "title": "nuPlan · benchmark paper",
-      "url": "https://arxiv.org/html/2403.04133v1"
+      "url": "https://arxiv.org/html/2403.04133v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "iso-23793",
       "title": "ISO · ISO 23793-1, international manoeuvre standard",
-      "url": "https://www.iso.org/standard/81711.html"
+      "url": "https://www.iso.org/standard/81711.html",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tang-2026",
       "title": "Tang et al. · human factors in remote driving and assistance, 2026 (abstract)",
-      "url": "https://scholarworks.sjsu.edu/faculty_rsca/7162"
+      "url": "https://scholarworks.sjsu.edu/faculty_rsca/7162",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "avsc",
       "title": "AVSC · best practice on immediate post-crash behaviours, Mar 2025 (abstract)",
-      "url": "https://saemobilus.sae.org/reports/avsc-best-practice-automated-driving-system-dedicated-vehicle-ads-dv-immediate-post-crash-behaviors-interactions-avsc-i-05-2025"
+      "url": "https://saemobilus.sae.org/reports/avsc-best-practice-automated-driving-system-dedicated-vehicle-ads-dv-immediate-post-crash-behaviors-interactions-avsc-i-05-2025",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "un-r157",
       "title": "UN R157 · regulation text on EUR-Lex",
-      "url": "https://eur-lex.europa.eu/eli/reg/2021/389/oj/eng"
+      "url": "https://eur-lex.europa.eu/eli/reg/2021/389/oj/eng",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ul-4600",
       "title": "UL 4600 · 2019 draft",
-      "url": "https://users.ece.cmu.edu/~koopman/pubs/191213_UL4600_VotingVersion.pdf"
+      "url": "https://users.ece.cmu.edu/~koopman/pubs/191213_UL4600_VotingVersion.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "iso-5083",
       "title": "ISO/TS 5083 · standard text",
-      "url": "https://cdn.standards.iteh.ai/samples/81920/972e362f5d59439389bf949f5b8a96ce/ISO-TS-5083-2025.pdf"
+      "url": "https://cdn.standards.iteh.ai/samples/81920/972e362f5d59439389bf949f5b8a96ce/ISO-TS-5083-2025.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ai-control",
       "title": "Greenblatt, Shlegeris, Sachan, Roger · \"AI Control\", 2023 (abstract)",
-      "url": "https://arxiv.org/abs/2312.06942"
+      "url": "https://arxiv.org/abs/2312.06942",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-agenda",
       "title": "UK AI Security Institute · research agenda",
-      "url": "https://www.aisi.gov.uk/research-agenda"
+      "url": "https://www.aisi.gov.uk/research-agenda",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aisi-grants",
       "title": "UK AI Security Institute · grants",
-      "url": "https://www.aisi.gov.uk/grants"
+      "url": "https://www.aisi.gov.uk/grants",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wang-2025",
       "title": "Wang et al. · \"Hell or High Water\", 2025",
-      "url": "https://arxiv.org/html/2508.11027"
+      "url": "https://arxiv.org/html/2508.11027",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "hu-2026",
       "title": "Hu et al. · OS-RecoveryEval, Oct 2026 preprint (abstract)",
-      "url": "https://arxiv.org/abs/2610.27645v1"
+      "url": "https://arxiv.org/abs/2610.27645v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "wei-heim",
       "title": "Wei and Heim · incident reporting for general-purpose AI, 2025",
-      "url": "https://arxiv.org/html/2511.05914v1"
+      "url": "https://arxiv.org/html/2511.05914v1",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "habli",
       "title": "Habli et al. · \"The BIG Argument for AI Safety Cases\", 2025 (abstract)",
-      "url": "https://arxiv.org/abs/2503.11705"
+      "url": "https://arxiv.org/abs/2503.11705",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cr-comments",
       "title": "Consumer Reports · comments to NHTSA on the reporting order extension, May 2026",
-      "url": "https://advocacy.consumerreports.org/wp-content/uploads/2026/05/CR-Comments-to-NHTSA-on-SGO-Extension-5-4-2026.pdf"
+      "url": "https://advocacy.consumerreports.org/wp-content/uploads/2026/05/CR-Comments-to-NHTSA-on-SGO-Extension-5-4-2026.pdf",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fpf-sb53",
       "title": "FPF · explainer on California's SB 53",
-      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/"
+      "url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eu-article-73",
       "title": "European Commission · draft guidance and reporting template on serious AI incidents (AI Act Article 73)",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks"
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/ai-act-commission-issues-draft-guidance-and-reporting-template-serious-ai-incidents-and-seeks",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fortune-settlement",
       "title": "Fortune · report on the settlement with the pedestrian",
-      "url": "https://fortune.com/2024/05/14/gm-cruise-settlement-pedestrian-accident-san-francisco/"
+      "url": "https://fortune.com/2024/05/14/gm-cruise-settlement-pedestrian-accident-san-francisco/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "fortune-replit",
       "title": "Fortune · report on the Replit incident",
-      "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
+      "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-resignation",
       "title": "TechCrunch · report on the chief executive's resignation",
-      "url": "https://techcrunch.com/2023/11/19/cruise-co-founder-and-ceo-kyle-vogt-resigns"
+      "url": "https://techcrunch.com/2023/11/19/cruise-co-founder-and-ceo-kyle-vogt-resigns",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-layoffs",
       "title": "TechCrunch · report on the layoffs",
-      "url": "https://techcrunch.com/2023/12/14/cruise-slashes-24-of-self-driving-car-workforce-in-sweeping-layoffs/"
+      "url": "https://techcrunch.com/2023/12/14/cruise-slashes-24-of-self-driving-car-workforce-in-sweeping-layoffs/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-gm-exit",
       "title": "TechCrunch · report on GM's exit from robotaxis",
-      "url": "https://techcrunch.com/2024/12/11/gm-is-giving-up-on-cruise-robotaxis-pivots-to-personal-autonomous-vehicles"
+      "url": "https://techcrunch.com/2024/12/11/gm-is-giving-up-on-cruise-robotaxis-pivots-to-personal-autonomous-vehicles",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-school-bus",
       "title": "TechCrunch · report on NHTSA's Waymo school-bus probe",
-      "url": "https://techcrunch.com/2025/10/20/regulators-probe-waymo-after-its-robotaxi-drove-around-a-stopped-school-bus/"
+      "url": "https://techcrunch.com/2025/10/20/regulators-probe-waymo-after-its-robotaxi-drove-around-a-stopped-school-bus/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ap-opb",
       "title": "AP via OPB · report on Waymo and stopped school buses",
-      "url": "https://www.opb.org/article/2025/12/06/waymo-updating-software-after-self-driving-cars-passed-stopped-school-buses/"
+      "url": "https://www.opb.org/article/2025/12/06/waymo-updating-software-after-self-driving-cars-passed-stopped-school-buses/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-cpuc-2023",
       "title": "TechCrunch · report on the CPUC's August 2023 robotaxi expansion vote",
-      "url": "https://techcrunch.com/2023/08/10/cruise-and-waymo-win-robotaxi-expansions-in-san-francisco/"
+      "url": "https://techcrunch.com/2023/08/10/cruise-and-waymo-win-robotaxi-expansions-in-san-francisco/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "tc-letter-2022",
       "title": "TechCrunch · report on the anonymous 2022 letter about Cruise",
-      "url": "https://techcrunch.com/2022/07/14/cruise-robotaxi-under-review-following-anonymous-letter/"
+      "url": "https://techcrunch.com/2022/07/14/cruise-robotaxi-under-review-following-anonymous-letter/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "courthouse-news",
       "title": "Courthouse News · report on the DOJ agreement",
-      "url": "https://www.courthousenews.com/driverless-car-company-admits-to-lying-about-pedestrian-crash-but-escapes-prosecution/"
+      "url": "https://www.courthousenews.com/driverless-car-company-admits-to-lying-about-pedestrian-crash-but-escapes-prosecution/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "recorder",
       "title": "The Recorder · report on San Francisco's failed court challenge to Waymo's permit",
-      "url": "https://law.com/therecorder/2025/01/14/court-rejects-san-franciscos-challenge-to-robotaxi-licenses"
+      "url": "https://law.com/therecorder/2025/01/14/court-rejects-san-franciscos-challenge-to-robotaxi-licenses",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ting",
       "title": "Assemblymember Ting · release on the 2024 autonomous vehicle law",
-      "url": "https://a19.asmdc.org/press-releases/20240927-public-safety-improve-when-autonomous-vehicles-operate-ca-streets-under"
+      "url": "https://a19.asmdc.org/press-releases/20240927-public-safety-improve-when-autonomous-vehicles-operate-ca-streets-under",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "cortese",
       "title": "Senator Cortese · statement on the amended bill to give cities control",
-      "url": "https://sd15.senate.ca.gov/news/senator-corteses-statement-gutting-key-vehicle-safety-legislation-sb-915"
+      "url": "https://sd15.senate.ca.gov/news/senator-corteses-statement-gutting-key-vehicle-safety-legislation-sb-915",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "pew",
       "title": "Pew · survey on riding in driverless cars, July 2026",
-      "url": "https://www.pewresearch.org/short-reads/2026/07/01/5-of-americans-say-theyve-ridden-in-a-driverless-car/"
+      "url": "https://www.pewresearch.org/short-reads/2026/07/01/5-of-americans-say-theyve-ridden-in-a-driverless-car/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mit-psas",
       "title": "MIT PSAS · STPA and CAST handbooks",
-      "url": "https://psas.scripts.mit.edu/home/books-and-handbooks/"
+      "url": "https://psas.scripts.mit.edu/home/books-and-handbooks/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "bluedot",
       "title": "BlueDot Impact · courses",
-      "url": "https://bluedot.org/courses"
+      "url": "https://bluedot.org/courses",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "york-course",
       "title": "University of York · AI and autonomous systems safety course",
-      "url": "https://www.york.ac.uk/computer-science/professional/systems-safety-engineering-courses/ai-autonomous-systems-safety/"
+      "url": "https://www.york.ac.uk/computer-science/professional/systems-safety-engineering-courses/ai-autonomous-systems-safety/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "mats",
       "title": "MATS · research programme",
-      "url": "https://www.matsprogram.org/"
+      "url": "https://www.matsprogram.org/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "york-caa",
       "title": "University of York · Centre for Assuring Autonomy",
-      "url": "https://www.york.ac.uk/assuring-autonomy/about/"
+      "url": "https://www.york.ac.uk/assuring-autonomy/about/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "aiid-726",
       "title": "AI Incident Database · entry 726",
-      "url": "https://incidentdatabase.ai/cite/726/"
+      "url": "https://incidentdatabase.ai/cite/726/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "ulse",
       "title": "UL Standards and Engagement · get involved",
-      "url": "https://ulse.org/get-involved"
+      "url": "https://ulse.org/get-involved",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     },
     {
       "id": "eighty-thousand-hours",
       "title": "80,000 Hours · AI safety researcher career review",
-      "url": "https://80000hours.org/career-reviews/ai-safety-researcher/"
+      "url": "https://80000hours.org/career-reviews/ai-safety-researcher/",
+      "checkedBy": "ai",
+      "checkedOn": "2026-12-09"
     }
   ],
   "reviewedOn": null,
