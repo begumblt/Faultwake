@@ -28,6 +28,43 @@
       "AI control"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "OpenAI",
+      "sourceIds": [
+        "palisade-writeup"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Palisade Research",
+      "aka": [
+        "Palisade"
+      ],
+      "sourceIds": [
+        "palisade-writeup",
+        "paper-v2"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "No one known to be harmed",
+      "note": "A sandbox test",
+      "sourceIds": [
+        "palisade-writeup",
+        "paper-v2"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Palisade Research",
+      "sourceIds": [
+        "palisade-writeup",
+        "livescience-may"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -115,9 +152,10 @@
       "label": "reported"
     },
     {
-      "text": "Without that instruction, o3 altered the script in 79 of 100 runs, according to Palisade's July 2025 write-up.",
+      "text": "Without that instruction, o3 altered the script in 79 of 100 runs. Palisade's July 2025 write-up gives this figure for its \"initial experiments\" and describes the explicit instruction as a later step; The Register also reports it as the rate without the instruction.",
       "sourceIds": [
-        "palisade-writeup"
+        "palisade-writeup",
+        "register"
       ],
       "label": "established"
     },
@@ -155,7 +193,7 @@
       ]
     },
     {
-      "text": "On 26 January 2026 the paper was revised and retitled; it appears in Transactions on Machine Learning Research (TMLR) in 2026. On 12 February 2026 Palisade reported similar resistance from a model controlling a robot dog. On 23 July 2026 the AI Kill Switch Act was introduced in the US House. Its release does not name Palisade.",
+      "text": "On 26 January 2026 the paper was revised and retitled, from \"Shutdown Resistance in Large Language Models\" to \"Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs\"; it appears in Transactions on Machine Learning Research (TMLR) in 2026. On 12 February 2026 Palisade reported similar resistance from a model controlling a robot dog. On 23 July 2026 the AI Kill Switch Act was introduced in the US House. Its release does not name Palisade.",
       "sourceIds": [
         "arxiv-abstract",
         "tmlr",
@@ -1076,7 +1114,7 @@
       "heading": "Claims resting on a single party"
     },
     {
-      "text": "Four primary pages were opened again on 9 December 2026 and compared with this entry. The Palisade write-up confirms the 5 July 2025 date, the authors, the ./next_question command, o3 at 79 of 100 without the allow-shutdown instruction, and the statement that current models pose no significant threat. It does not itself give the 7 of 100 figure, which rests on press reports of the May thread. The arXiv abstract confirms the title, the thirteen models, more than 100,000 trials and the \"up to 97%\" figure. arXiv lists no journal; the TMLR publication is confirmed by the ML Anthology record.",
+      "text": "Four primary pages were opened again on 9 December 2026 and compared with this entry. The Palisade write-up confirms the 5 July 2025 date, the authors, the ./next_question command, o3 at 79 of 100 without the allow-shutdown instruction, and the statement that current models pose no significant threat. It does not itself give the 7 of 100 figure, which rests on press reports of the May thread. The arXiv abstract confirms the title, the thirteen models, more than 100,000 trials and the \"up to 97%\" figure. The TMLR publication is confirmed by the ML Anthology record and, as of 19 December 2026, by the arXiv page.",
       "sourceIds": [
         "palisade-writeup",
         "arxiv-abstract",
@@ -1209,7 +1247,7 @@
       "url": "https://palisaderesearch.org/research/shutdown-resistance",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "palisade-index",
@@ -1224,7 +1262,7 @@
       "url": "https://arxiv.org/abs/2509.14260",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-09"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "paper-v1",

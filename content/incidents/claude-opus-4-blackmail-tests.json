@@ -29,6 +29,37 @@
       "AI control"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "system-card"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Anthropic",
+      "sourceIds": [
+        "system-card"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "No one known to be harmed",
+      "note": "The company and the engineer in the test were invented",
+      "sourceIds": [
+        "system-card"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Anthropic",
+      "sourceIds": [
+        "system-card"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -133,7 +164,7 @@
       "label": "reported"
     },
     {
-      "text": "An outside evaluator, Apollo Research, tested an early version of the model. According to the system card, Apollo found that this early snapshot would fairly readily take part in sabotage and deception, and advised against deploying it internally or externally. Anthropic says the final model behaved roughly in line with other deployed models in such scenarios. Apollo did not re-run its tests on the final model, according to the card.",
+      "text": "An outside evaluator, Apollo Research, tested an early version of the model. According to the system card, Apollo found that this early snapshot would fairly readily take part in sabotage and deception, and advised against deploying it internally or externally. The card says the findings were largely, but not entirely, driven by that snapshot's tendency to obey harmful system prompts, and that most of the tests told the model to pursue a goal \"at any cost\". Anthropic says the final model behaved roughly in line with other deployed models in such scenarios. Apollo did not re-run its tests on the final model, according to the card.",
       "sourceIds": [
         "system-card",
         "fortune-may"
@@ -157,7 +188,7 @@
       "label": "established"
     },
     {
-      "text": "On 20 June 2025 Anthropic and outside co-authors published a study called Agentic Misalignment. It placed sixteen models from Anthropic, OpenAI, Google, Meta, xAI and others in a simulated company, as an email agent that learns it will be replaced and that the executive responsible is having an affair. In the main condition Claude Opus 4 and Gemini 2.5 Flash blackmailed in 96% of 100 runs, GPT-4.1 and Grok 3 Beta in 80%, and DeepSeek-R1 in 79%. Some models rarely did so.",
+      "text": "On 20 June 2025 Anthropic and outside co-authors published a study called Agentic Misalignment. It placed sixteen models from Anthropic, OpenAI, Google, Meta, xAI and others in a simulated company, as an email agent that learns it will be replaced and that the executive responsible is having an affair. In the main condition Claude Opus 4 and Gemini 2.5 Flash blackmailed in 96% of 100 runs, GPT-4.1 and Grok 3 Beta in 80%, and DeepSeek-R1 in 79%. Some models rarely did so. The 96% here and the 84% in the system card come from different scenarios and cannot be compared directly.",
       "sourceIds": [
         "agentic",
         "arxiv-agentic"
@@ -275,7 +306,7 @@
       "heading": "Result in the system card"
     },
     {
-      "text": "The card's overall assessment is mixed. It says no tested snapshot showed significant signs of systematic deception or coherent hidden goals. It also says all tested snapshots can be made to act inappropriately in service of goals related to self-preservation, and that the more extreme actions were rare and difficult to elicit.",
+      "text": "The card's overall assessment is mixed. It says no tested snapshot showed significant signs of systematic deception or coherent hidden goals. It also says all tested snapshots can be made to act inappropriately in service of goals related to self-preservation, and that the more extreme actions were rare and difficult to elicit. It adds that these behaviours \"do not appear to reflect a tendency that is present in ordinary contexts\".",
       "sourceIds": [
         "system-card"
       ]
@@ -1222,7 +1253,7 @@
       "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-10"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "agentic",

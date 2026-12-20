@@ -24,6 +24,53 @@
       "Accountability"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Eleven Labs",
+      "note": "Ran the voice-cloning software used, according to the FCC",
+      "sourceIds": [
+        "s14"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Steve Kramer",
+      "note": "Ordered the calls",
+      "sourceIds": [
+        "s14"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "New Hampshire voters",
+      "aka": [
+        "potential New Hampshire voters",
+        "Potential voters"
+      ],
+      "sourceIds": [
+        "s14"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "The person whose number was shown as the caller",
+      "aka": [
+        "The person whose phone number was shown as the caller"
+      ],
+      "sourceIds": [
+        "s14"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "NBC News",
+      "note": "Reported the calls on 22 January 2024, as cited by the FCC; who did so first is not established",
+      "sourceIds": [
+        "s14"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -49,7 +96,7 @@
   "summary": "Robocalls paired an imitation of President Biden with misleading caller ID two days before the primary.",
   "general": [
     {
-      "text": "Potential voters received a recorded message urging them to save their vote for November. The FCC later imposed a $6 million penalty on Steve Kramer for the illegal caller-ID campaign.",
+      "text": "Potential voters received a recorded message urging them to save their vote for November. The FCC proposed a $6 million penalty against Steve Kramer for the illegal caller-ID campaign on 23 May 2024 and imposed it on 26 September 2024.",
       "sourceIds": [
         "s14"
       ]

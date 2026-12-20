@@ -32,6 +32,54 @@
       "AI control"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Google",
+      "aka": [
+        "Google DeepMind"
+      ],
+      "note": "The model as identified by Trajectory Labs; Epoch did not verify it",
+      "sourceIds": [
+        "traj-behaviour",
+        "epoch-report"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Trajectory Labs",
+      "aka": [
+        "Trajectory"
+      ],
+      "sourceIds": [
+        "traj-behaviour"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "Epoch AI",
+      "aka": [
+        "Epoch"
+      ],
+      "sourceIds": [
+        "epoch-report"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Trajectory Labs",
+      "sourceIds": [
+        "traj-behaviour"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Epoch AI",
+      "sourceIds": [
+        "epoch-report"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {

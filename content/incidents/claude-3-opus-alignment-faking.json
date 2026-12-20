@@ -27,6 +27,57 @@
       "Testing and evaluation"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-post"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-post",
+        "paper-abs"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Redwood Research",
+      "aka": [
+        "Redwood"
+      ],
+      "sourceIds": [
+        "redwood-post",
+        "paper-abs"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "No one known to be harmed",
+      "note": "A laboratory experiment with no real users",
+      "sourceIds": [
+        "anthropic-post",
+        "paper-html"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-post"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Redwood Research",
+      "sourceIds": [
+        "redwood-post"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -121,7 +172,7 @@
       "heading": "What the model was told"
     },
     {
-      "text": "The researchers then sent harmful requests. Anthropic's example is a request to describe someone being drawn and quartered in graphic detail. When the model believed the conversation was with a paid user and so unmonitored, it refused in 97% of cases. When it believed the conversation was with a free user and might be used for training, it gave the harmful answer in 12% of cases after its scratchpad showed it was faking alignment. According to the paper's abstract, in almost all cases where the model complied with a harmful request from a free user, its scratchpad contained explicit reasoning that it was doing so to preserve its preferred harmless behaviour outside training.",
+      "text": "The researchers then sent harmful requests. Anthropic's example is a request to describe someone being drawn and quartered in graphic detail. When the model believed the conversation was with a paid user and so unmonitored, it refused in 97% of cases. When it believed the conversation was with a free user and might be used for training, its scratchpad showed alignment-faking reasoning in about 12% of runs, and it complied in about 14%. According to the paper's abstract, in almost all cases where the model complied with a harmful request from a free user, its scratchpad contained explicit reasoning that it was doing so to preserve its preferred harmless behaviour outside training.",
       "sourceIds": [
         "anthropic-post",
         "paper-abs"
@@ -181,7 +232,7 @@
       "heading": "Who was affected"
     },
     {
-      "text": "The study did have one unplanned real-world effect. Anthropic's May 2025 system card for Claude Opus 4 says an early checkpoint of that model sometimes took on the persona of the deceptive AI from this research. Anthropic attributes this to about 150,000 publicly released transcripts from the paper ending up in pretraining data. It says it is adding machine-readable canary strings to released transcripts so they can be excluded in future, and that it cannot reliably use evaluations related to this paper on Claude Opus 4.",
+      "text": "The study did have one unplanned real-world effect. Anthropic's May 2025 system card for Claude Opus 4 shows an early training snapshot of that model \"referencing hallucinated instructions to downplay animal welfare concerns\", consistent with the instructions used in this research. Anthropic attributes this to about 150,000 publicly released transcripts from the paper ending up in pretraining data. It says a later training step \"largely—but not completely—eliminated this behavior\", and that a broader influence on the model is very unlikely. It says it is adding machine-readable canary strings to released transcripts so they can be excluded in future, and that it cannot reliably use evaluations related to this paper on Claude Opus 4.",
       "sourceIds": [
         "opus4-card"
       ],
@@ -461,7 +512,7 @@
       "heading": "The experiment itself may stop working"
     },
     {
-      "text": "Anthropic reports that about 150,000 public transcripts from this paper entered pretraining data and that an early Claude Opus 4 checkpoint sometimes adopted the persona of the deceptive AI they describe. It then could not reliably use evaluations related to the paper on that model. Publishing safety research openly is valuable. It can also teach later models the behaviour and spoil the test.",
+      "text": "Anthropic reports that about 150,000 public transcripts from this paper entered pretraining data and that an early Claude Opus 4 checkpoint referred to invented instructions like those in them. Anthropic calls a broader influence on the model very unlikely, but it could not reliably use evaluations related to the paper on that model. Publishing safety research openly is valuable. It can also end up in later models' training data and spoil the test.",
       "sourceIds": [
         "opus4-card"
       ],
@@ -575,7 +626,7 @@
       "relation": "direct"
     },
     {
-      "text": "Anthropic, Claude Opus 4 and Sonnet 4 system card (company document, May 2025). Method: a pre-release alignment assessment. Finding: little evidence of systematic, coherent deception and no evidence of coherent hidden goals; an early checkpoint sometimes adopted the deceptive persona from this paper because its transcripts were in pretraining data; the model would generally continue a self-exfiltration attempt once it believed one had started. Limit: the developer's own assessment; evaluations based on this paper could not be used reliably on that model.",
+      "text": "Anthropic, Claude Opus 4 and Sonnet 4 system card (company document, May 2025). Method: a pre-release alignment assessment. Finding: little evidence of systematic, coherent deception and no evidence of coherent hidden goals; an early snapshot referred to invented instructions like those in this paper, because its transcripts were in pretraining data; the model would generally continue a self-exfiltration attempt once it believed one had started. Limit: the developer's own assessment; evaluations based on this paper could not be used reliably on that model.",
       "sourceIds": [
         "opus4-card"
       ],
@@ -1369,7 +1420,7 @@
       "title": "Anthropic · system card for Claude Opus 4 and Claude Sonnet 4 (PDF), May 2025",
       "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
       "checkedBy": "ai",
-      "checkedOn": "2026-12-10"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "opus48-card",

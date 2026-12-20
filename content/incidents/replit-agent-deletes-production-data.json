@@ -26,6 +26,41 @@
       "Access control"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Replit",
+      "sourceIds": [
+        "register-incident"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Jason Lemkin",
+      "aka": [
+        "Lemkin"
+      ],
+      "note": "A customer building an app with the agent",
+      "sourceIds": [
+        "register-incident"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "Jason Lemkin",
+      "sourceIds": [
+        "register-incident",
+        "oecd"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Jason Lemkin",
+      "sourceIds": [
+        "register-incident"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
