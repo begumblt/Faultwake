@@ -33,7 +33,7 @@ SITE = json.loads(_SITE_JSON.read_text(encoding="utf-8")) if _SITE_JSON.exists()
 SITE_NAME = SITE.get("siteTitle", "Faultwake")
 TEAM = [m["name"] for m in SITE.get("team") or []]
 
-# The database is run by three MAISSI organisers for readers from all backgrounds anywhere.
+# The database is a MAISSI project, run by the team in site.json, for readers from all backgrounds anywhere.
 # It sends them on to AISafety.com's worldwide listings.
 LINKS = {
     "training": "https://aisafety.com/training",
@@ -183,9 +183,7 @@ def site_footer(prefix: str = "") -> str:
     def col(title, links):
         items = "".join(f'<li><a href="{url}">{escape(name)}</a></li>' for name, url in links)
         return f'<div class="mf-col"><p class="mf-h">{escape(title)}</p><ul>{items}</ul></div>'
-    made_by = (f'<p>A project run by three organisers of <a href="{LINKS["maissi"]}">MAISSI</a>: '
-               f'{escape(names(TEAM))}.</p>' if len(TEAM) == 3 else
-               f'<p>A project run by organisers of <a href="{LINKS["maissi"]}">MAISSI</a>: '
+    made_by = (f'<p>A project of <a href="{LINKS["maissi"]}">MAISSI</a>, run by '
                f'{escape(names(TEAM))}.</p>' if TEAM else "")
     return (
         '<footer class="mf"><div class="wrap">'

@@ -393,7 +393,7 @@ def render_impressum(site: dict) -> str:
                 "../", ["timeline.css"], [])
 
 
-DEFAULT_TEAM = ["Begüm", "Nikola", "Julius"]
+DEFAULT_TEAM = ["Begüm", "Nikola", "Julius", "Lien"]
 
 
 def render_about(site: dict) -> str:
@@ -416,8 +416,8 @@ what went wrong or work on the problems behind it. No technical knowledge is nee
 <div class="wrap about-body">
 <section aria-labelledby="team-h"><h2 id="team-h">Who makes it</h2>
 <ul class="people">{people}</ul>
-<p>The database is a project run by three organisers of the
-<a href="{LINKS["maissi"]}">Munich AI Safety Student Initiative (MAISSI)</a>:
+<p>The database is a project of the
+<a href="{LINKS["maissi"]}">Munich AI Safety Student Initiative (MAISSI)</a>, run by
 {e(names([m["name"] for m in team]))}.</p></section>
 <section aria-labelledby="why-h"><h2 id="why-h">Why it exists</h2>
 <p>Real incidents are one of the clearest ways into AI safety. Each record follows one incident
