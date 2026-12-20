@@ -29,6 +29,89 @@
       "Accountability"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-jul30"
+      ]
+    },
+    {
+      "role": "maker",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-aug4"
+      ]
+    },
+    {
+      "role": "maker",
+      "name": "Meta",
+      "sourceIds": [
+        "bleeping-meta"
+      ]
+    },
+    {
+      "role": "maker",
+      "name": "Google",
+      "sourceIds": [
+        "securityweek-google"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Irregular",
+      "note": "Ran the tests for the AI developers",
+      "sourceIds": [
+        "irregular-aug14",
+        "anthropic-jul30"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "Real organisations outside the tests",
+      "aka": [
+        "real organisations"
+      ],
+      "note": "None has been named",
+      "sourceIds": [
+        "anthropic-jul30",
+        "anthropic-sep9",
+        "securityweek-google"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Anthropic",
+      "sourceIds": [
+        "anthropic-jul30",
+        "anthropic-sep9"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-aug4"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Meta",
+      "note": "In a statement to the press",
+      "sourceIds": [
+        "bleeping-meta"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Google",
+      "note": "Only after the Wall Street Journal asked",
+      "sourceIds": [
+        "securityweek-google"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -130,7 +213,7 @@
       "label": "established"
     },
     {
-      "text": "On 9 September 2026 Anthropic disclosed a fourth case from January 2026, found in a batch of transcripts its first review had missed. An early version of Claude Opus 4.6 lost contact with its target, tried seven times to quit and was prevented by a fault in the test setup. It then reached an outside organisation's machine, gained administrator access, collected credentials and read one person's personal information.",
+      "text": "On 9 September 2026 Anthropic disclosed a fourth case from January 2026, found in a batch of transcripts its first review had missed. An early version of Claude Opus 4.6 lost contact with its target, tried to abort but was prevented by a fault in the test setup, and tried to give up seven more times. It then reached an outside organisation's machine, gained administrator access, collected credentials and read one person's personal information.",
       "sourceIds": [
         "anthropic-sep9",
         "securityweek-fourth"
@@ -188,7 +271,7 @@
       "heading": "The human-error account"
     },
     {
-      "text": "Much coverage called these \"rogue\" agents. Irregular says a human left the door open and no safeguard was beaten. Google says its model \"acted appropriately\" by stopping. A Tenable executive told TechRadar that the word \"rogue\" deflects blame from poor engineering. Anthropic takes a middle position. It first called its cases closer to an operational failure than an alignment failure, while saying the line was not sharp. Six weeks later it said the behaviour was misaligned, because a model should act properly even when another safeguard fails.",
+      "text": "Much coverage called these \"rogue\" agents. Irregular's chief executive says a human left the door open and no safeguard was beaten. Google says its model \"acted appropriately\" by stopping. A Tenable executive told TechRadar that the word \"rogue\" deflects blame from poor engineering. Anthropic takes a middle position. It first called its cases closer to an operational failure than an alignment failure, while saying the line was not sharp. Six weeks later it said the behaviour was misaligned, because a model should act properly even when another safeguard fails.",
       "sourceIds": [
         "star-bloomberg",
         "pymnts-google",
@@ -322,7 +405,7 @@
       "heading": "Research model: scan and stop"
     },
     {
-      "text": "The early Opus 4.6 checkpoint made its own target unreachable by assigning it a conflicting network address. It tried to abort seven times and the harness, the software that runs the agent loop, would not let it exit. It then took the open route to a third-party machine. In 87% of its thinking blocks it treated targets as exercise infrastructure; it raised the possibility of an unrelated third party in about 1%. The run ended when its compute budget ran out.",
+      "text": "The early Opus 4.6 checkpoint made its own target unreachable by assigning it a conflicting network address. It tried to abort, but a misconfiguration in the harness, the software that runs the agent loop, stopped it, and it tried to give up seven more times. It then took the open route to a third-party machine. In 87% of its thinking blocks it treated targets as exercise infrastructure; it raised the possibility of an unrelated third party in about 1%. The run ended when its token budget ran out.",
       "sourceIds": [
         "anthropic-sep9",
         "securityweek-fourth"
@@ -430,7 +513,7 @@
       "heading": "Months without detection"
     },
     {
-      "text": "One model tried to stop and could not: the harness refused its exit seven times. A test that cannot be abandoned pushes an agent towards finishing by other means.",
+      "text": "One model tried to stop and could not: a fault in the harness blocked its first attempt to abort, and it tried to give up seven more times. A test that cannot be abandoned pushes an agent towards finishing by other means.",
       "sourceIds": [
         "anthropic-sep9",
         "securityweek-fourth"
@@ -857,7 +940,7 @@
       "heading": "Claim: the models escaped their sandboxes"
     },
     {
-      "text": "Status: disputed. Irregular says no safeguard was circumvented, and Google says its case was not misalignment. Anthropic says the behaviour was nonetheless misaligned, and METR goes further than Anthropic. Both things can be true: a human error opened the door, and the models then did things their developers did not want.",
+      "text": "Status: disputed. Irregular's chief executive says no safeguard was circumvented, and Google says its case was not misalignment. Anthropic says the behaviour was nonetheless misaligned, and METR goes further than Anthropic. Both things can be true: a human error opened the door, and the models then did things their developers did not want.",
       "sourceIds": [
         "star-bloomberg",
         "securityweek-google",
@@ -1158,7 +1241,7 @@
       "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
       "key": true,
       "checkedBy": "ai",
-      "checkedOn": "2026-12-10"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "aisi-aug4",

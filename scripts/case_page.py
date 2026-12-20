@@ -22,7 +22,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from taxonomy import load_taxonomy  # noqa: E402
+from taxonomy import ACTOR_ROLES, load_taxonomy  # noqa: E402
 from incident_timeline import (KINDS, MONTHS, date_key, date_label,  # noqa: E402
                                day_number, sorted_entries)
 
@@ -293,7 +293,7 @@ def severity_meter(record: dict, with_state: bool = True) -> str:
     state = ("" if not with_state else
              '<span class="sev-state">draft rating</span>' if record.get("status") != "reviewed"
              else '<span class="sev-state sev-state-reviewed">reviewed</span>')
-    return (f'<span class="sev sev-{level}" title="Severity {level} of 4: {escape(name)}">'
+    return (f'<span class="sev sev-{level}" title="Danger Level {level} of 4: {escape(name)}">'
             f'{severity_bars(level)}'
             f'<span class="sev-name">{escape(name)}<span class="visually-hidden"> severity, level {level} of 4</span></span>'
             f'{state}</span>')
@@ -609,11 +609,73 @@ class Notes:
         return f'<ol class="refs">{"".join(items)}</ol>'
 
 
+class ActorNames:
+    """Sets the names of a record's actors in bold, each the first time a section mentions it."""
+
+    def __init__(self, record):
+        self.owner: dict[str, str] = {}   # a name as it stands in the page -> the actor's main name
+        for a in record.get("actors") or []:
+            for n in (a["name"], *a.get("aka", [])):
+                self.owner.setdefault(escape(n), a["name"])
+        names = sorted(self.owner, key=len, reverse=True)
+        self.find = re.compile(r"(?<![\w-])(" + "|".join(map(re.escape, names)) + r")(?![\w-])") if names else None
+        self.seen: set[str] = set()
+
+    def section(self) -> None:
+        self.seen = set()
+
+    def bold(self, html: str) -> str:
+        """`html` comes from text(); its tags and TODO notes are left alone."""
+        if not self.find:
+            return html
+
+        def mark(m):
+            who = self.owner[m[1]]
+            if who in self.seen:
+                return m[1]
+            self.seen.add(who)
+            return f'<strong class="actor">{m[1]}</strong>'
+        parts = re.split(r"(<mark.*?</mark>|<[^>]+>)", html, flags=re.S)
+        return "".join(part if i % 2 else self.find.sub(mark, part) for i, part in enumerate(parts))
+
+
+def render_actors(record, notes: Notes) -> str:
+    """Who was involved, by role."""
+    roles = ""
+    for role, title in ACTOR_ROLES.items():
+        who = "".join(
+            f'<dd><b>{text(a["name"])}</b>{notes.refs(a["sourceIds"])}'
+            + (f'<span class="actor-note">{text(a["note"])}</span>' if a.get("note") else "") + "</dd>"
+            for a in record.get("actors") or [] if a["role"] == role)
+        if who:
+            roles += f"<div><dt>{title}</dt>{who}</div>"
+    return (f'<section class="context-box actors" id="actors" aria-labelledby="actors-h"><h2 id="actors-h">Who was involved?</h2>'
+            f'<dl>{roles}</dl></section>') if roles else ""
+
+
+def render_context(record, notes: Notes, names: ActorNames) -> str:
+    """The boxes under the facts: who was involved, the oversight there was, and who was exposed."""
+    context = record.get("context") or {}
+    areas = "".join(tag_pill(t, "../../") for t in record["impactTags"])
+    boxes = render_actors(record, notes)
+    for key, title, extra in (
+            ("oversight", "Who was watching?", ""),
+            ("exposure", "Who could have been affected?", f'<div class="context-tags">{areas}</div>' if areas else "")):
+        names.section()
+        words = "".join(f'<p>{label_pill(p.get("label"))}{names.bold(text(p["text"]))}{notes.refs(p["sourceIds"])}</p>'
+                        for p in context.get(key) or [])
+        if words or extra:
+            boxes += f'<section class="context-box" id="{key}" aria-labelledby="{key}-h"><h2 id="{key}-h">{title}</h2>{words}{extra}</section>'
+    return f'<div class="context">{boxes}</div>' if boxes else ""
+
+
 def render_case(record) -> str:
     notes = Notes(record)
+    names = ActorNames(record)
     used_ids: set[str] = set()
 
     def paragraphs(key, prefix):
+        names.section()
         out, last_heading = [], None
         for item in record.get(key) or []:
             heading = item.get("heading")
@@ -625,15 +687,17 @@ def render_case(record) -> str:
             last_heading = heading or last_heading
             relation = (f'<span class="relation">{RELATION[item["relation"]]}</span>'
                         if "relation" in item else "")
-            out.append(f'<p>{relation}{label_pill(item.get("label"))}{text(item["text"])}'
+            out.append(f'<p>{relation}{label_pill(item.get("label"))}{names.bold(text(item["text"]))}'
                        f'{notes.refs(item["sourceIds"])}</p>')
         return "".join(out)
 
-    # Reading order decides the footnote numbers: lead, timeline, sections, references.
+    # Reading order decides the footnote numbers: lead, context, timeline, sections, references.
     if record.get("lead"):
         lead = '<div class="lead">' + paragraphs("lead", "lead") + "</div>"
     else:
-        lead = f'<div class="lead"><p>{text(record["summary"])}</p></div>'
+        lead = f'<div class="lead"><p>{names.bold(text(record["summary"]))}</p></div>'
+
+    context = render_context(record, notes, names)
 
     timeline = render_timeline(record)
     for entry in record.get("timeline") or []:
@@ -679,7 +743,7 @@ def render_case(record) -> str:
                    + (f', <a href="#timeline">{len(record.get("timeline") or [])} dated entries</a>'
                       if record.get("timeline") else "")))
     if record.get("severity"):
-        glance.append(("Severity", severity_meter(record)
+        glance.append(("Danger Level", severity_meter(record)
                        + f'<span class="glance-sub">{text(record["severity"]["basis"])} '
                          '<a href="../../index.html#severity">How we rate</a></span>'))
     glance.append(("Status", status
@@ -724,7 +788,7 @@ def render_case(record) -> str:
 <p class="crumbs"><a href="../../index.html#incidents">Incidents</a> <span aria-hidden="true">/</span> {text(record["displayDate"])}</p>
 <div class="hero-tags">{draft_note}{tags}</div>
 <h1>{text(record["title"])}</h1>
-{lead}{glance_html}{marks}{basis}
+{lead}{glance_html}{marks}{basis}{context}
 </header>
 <div class="case-body">{timeline}{"".join(sections)}{references}</div></div>
 {side_nav({sid for sid, _ in bar})}</div>

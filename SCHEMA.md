@@ -5,7 +5,7 @@ Follows the "Shared implementation agreement" on the project page.
 One JSON file per incident: `content/incidents/<slug>.json`. The file name must equal `slug`.
 
 ```
-slug, title, displayDate, sortDate, dateBasis, eventDate, disclosureDate, tags, context, severity, summary,
+slug, title, displayDate, sortDate, dateBasis, eventDate, disclosureDate, tags, actors, context, severity, summary,
 lead[], relevance[], general[], uncertainty[], technical[], gaps[], research[], pathways[],
 governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdatedOn, status
 ```
@@ -22,7 +22,8 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 | `eventDate` | string | Optional; a warning when missing. When the incident itself happened, in the record's own words, e.g. `"2 October 2023, at night (San Francisco time)"`. If the record does not date it, say so: `"Not dated: the record does not say when the tests were run"`. Shown next to `disclosureDate` on the case page. |
 | `disclosureDate` | string | Optional; a warning when missing. When and by whom it became public, e.g. `"16 July 2026 (Hugging Face, naming no company); 21 July 2026 (OpenAI)"`. Never merge it with `eventDate`. |
 | `tags` | object | The record's tags, one list per group of `content/taxonomy.json`. See **Tags** below. |
-| `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. |
+| `actors` | object[] | Who was involved. See **Actors** below. |
+| `context` | object | `{ "oversight": paragraph[], "exposure": paragraph[] }`, both required for review. Oversight: who was watching, and could they step in? Exposure: who could have been affected? One or two short cited sentences each. If the sources do not say, say that. Shown on the case page above the first section, as "Who was watching?" and "Who could have been affected?". |
 | `severity` | object | Optional; a warning when missing. `{ "level": 1-4, "basis": "one or two sentences" }`: how worrying the incident is for catastrophic and existential risk from advanced AI, on the four-level rubric below. It does not rate the harm done to the people involved. Shown on the overview card, on the case page (with `basis`) and as the colour of the card's outline and timeline dot. While the record is a draft the rating is shown as a "draft rating"; the reviewer checks it with the rest of the record. |
 | `summary` | string | One sentence for the timeline card. Shown at the top of the case page only when there is no `lead`. |
 | `lead` | paragraph[] | Optional; a warning when missing. The opening under the title of the case page, usually one paragraph of 3–5 cited sentences: what the system did and to whom; the setting (real use or a controlled evaluation); what it was asked to do and how that differs from what it did; who reported it and when. Say "reportedly" or name the reporter when a claim is not independently established. |
@@ -86,17 +87,32 @@ governance[], verification[], timeline[], sources[], reviewedOn, evidenceUpdated
 - `checkedBy` says who opened the source and compared it with the record: `person`, `ai` or `none`. Only set `person` when a person really did. `checkedOn` is the day of that check, and goes with `person` and `ai`.
 - Reviewers are not named.
 
+### Actors
+
+```json
+"actors": [
+  { "role": "maker", "name": "Google", "aka": ["Google DeepMind"], "note": "by Trajectory's account", "sourceIds": ["traj"] }
+]
+```
+
+- `role`: `maker` (made the AI; shown as "Made the AI"), `operator` (was using or testing it, attackers included; "Ran it"), `affected` (harmed or targeted; "Affected"), `discloser` (made it public; "Made it public"). Every role needs at least one entry. A party with two roles gets two entries.
+- `name`: the organisation, as readers know it. Describe private people, never name them: "A pedestrian". If nobody has been identified, say so: "Anonymous operator", "Not known".
+- `aka`: optional, other names the text uses for the same party. The case page sets `name` and `aka` in bold where a section first mentions them, matching capitals exactly.
+- `note`: optional, a few words when it rests on one party's account or needs a limit.
+- `sourceIds`: every entry needs at least one.
+
 ### What stops a build
 
 | Found | Draft | Reviewed |
 |---|---|---|
 | Tag or group that is not in `content/taxonomy.json`, or two tags where one is allowed | error | error |
 | `tags`, a tag group, or a part of `context` missing | warning | error |
+| `actors` missing, an actor without a source, or a role without an actor | warning | error |
 | Fewer than 3 (or than all, if there are fewer) or more than 6 key sources | warning | error |
 | Key source that no person has checked, or `checkedOn` missing | warning | error |
 | A source that is not key has no `checkedBy` | warning | warning |
 
-The cards show the tags of every group except Safety Topic, which only the case pages show.
+The cards show the tags of every group except Safety Topic. Case pages show all of them: Impact Area in the box "Who could have been affected?", the rest above the title.
 
 - Timeline `displayDate` is optional; without it the date is shown as e.g. `18 July 2025` or `11 February 2026, 00:33 UTC`. Entries should be in date order; they are shown sorted.
 - Paragraph `label` is the verification label, shown as a small mark before the text. Use it when the evidence supports a grade and leave it out otherwise:

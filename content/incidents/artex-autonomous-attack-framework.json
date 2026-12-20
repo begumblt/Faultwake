@@ -27,6 +27,86 @@
       "Agent safety"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Autumn-27",
+      "note": "Handle of the developer who released ARTEX; it has no AI model of its own and connects to outside ones",
+      "sourceIds": [
+        "fbi-flash"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "Unidentified attackers",
+      "note": "Who is behind the attacks is not established",
+      "sourceIds": [
+        "fbi-flash",
+        "bc-korea"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "A security researcher",
+      "aka": [
+        "a security researcher"
+      ],
+      "note": "In the WorkOS case, by WorkOS's account",
+      "sourceIds": [
+        "workos"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "South Korean financial institutions",
+      "sourceIds": [
+        "fbi-flash"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "Bitrise",
+      "sourceIds": [
+        "bitrise"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "WorkOS",
+      "sourceIds": [
+        "workos"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "CrowdStrike",
+      "sourceIds": [
+        "fbi-flash",
+        "bc-korea"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "FBI",
+      "sourceIds": [
+        "fbi-flash"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "Bitrise",
+      "sourceIds": [
+        "bitrise"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "WorkOS",
+      "sourceIds": [
+        "workos"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
@@ -203,12 +283,12 @@
       "label": "reported"
     },
     {
-      "text": "On 5 December 2026 the FBI followed with a public notice. Three outlets report that it says campaigns have run since at least October 2026 against government, law enforcement and other critical sectors, calls ARTEX one example of a broader shift to largely automated attacks, and urges defenders to automate their own responses.",
+      "text": "On 5 December 2026 the FBI followed with a public notice. It says campaigns using AI have run since at least October 2026 against critical infrastructure sectors, \"including government and law enforcement\", and calls ARTEX \"one example of a broader shift\" to largely automated attacks. It advises organisations to set core containment steps, such as revoking stolen credentials, to run automatically.",
       "sourceIds": [
+        "fbi-psa",
         "bc-fbi",
         "tnw-fbi",
-        "secmag",
-        "fbi-psa"
+        "secmag"
       ],
       "label": "reported"
     },
@@ -1299,7 +1379,7 @@
     {
       "date": "2026-12-05",
       "kind": "response",
-      "text": "The FBI issues a public notice on AI-enabled attacks, calling ARTEX one example of a broader shift and urging automated defences, as reported by three outlets.",
+      "text": "The FBI issues a public notice on AI-enabled attacks, calling ARTEX one example of a broader shift and advising that core containment steps run automatically.",
       "sourceIds": [
         "bc-fbi",
         "tnw-fbi",
@@ -1422,10 +1502,10 @@
     },
     {
       "id": "fbi-psa",
-      "title": "FBI · public service announcement PSA261205 on AI-enabled attacks, 5 December 2026 (opened for an earlier Faultwake record; not reopened)",
+      "title": "FBI · public service announcement on AI-enabled attacks (alert I-120526-PSA), 5 December 2026",
       "url": "https://www.ic3.gov/PSA/2026/PSA261205",
       "checkedBy": "ai",
-      "checkedOn": "2026-12-12"
+      "checkedOn": "2026-12-19"
     },
     {
       "id": "reuters-toi",

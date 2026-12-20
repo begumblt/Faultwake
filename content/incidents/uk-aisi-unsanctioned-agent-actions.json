@@ -32,6 +32,55 @@
       "Agent safety"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "Anthropic",
+      "sourceIds": [
+        "aisi-report"
+      ]
+    },
+    {
+      "role": "maker",
+      "name": "OpenAI",
+      "sourceIds": [
+        "aisi-report"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "UK AI Security Institute",
+      "aka": [
+        "UK AISI",
+        "The institute",
+        "the institute"
+      ],
+      "sourceIds": [
+        "aisi-post",
+        "aisi-report"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "Maintainers of an open-source project",
+      "aka": [
+        "maintainers of a real open-source project",
+        "maintainers of the open-source project"
+      ],
+      "note": "The institute did not name them and knows of no harm",
+      "sourceIds": [
+        "aisi-post",
+        "aisi-report"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "UK AI Security Institute",
+      "sourceIds": [
+        "aisi-post"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {

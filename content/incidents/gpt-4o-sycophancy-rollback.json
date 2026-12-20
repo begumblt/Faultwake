@@ -26,6 +26,49 @@
       "Testing and evaluation"
     ]
   },
+  "actors": [
+    {
+      "role": "maker",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-may2"
+      ]
+    },
+    {
+      "role": "operator",
+      "name": "ChatGPT users",
+      "sourceIds": [
+        "openai-may2",
+        "techcrunch-apr29"
+      ]
+    },
+    {
+      "role": "affected",
+      "name": "ChatGPT users",
+      "note": "How many were harmed is unresolved",
+      "sourceIds": [
+        "openai-may2",
+        "techcrunch-apr29"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "ChatGPT users",
+      "note": "Posted complaints and screenshots",
+      "sourceIds": [
+        "techcrunch-apr29",
+        "register-apr30"
+      ]
+    },
+    {
+      "role": "discloser",
+      "name": "OpenAI",
+      "sourceIds": [
+        "openai-apr29",
+        "openai-may2"
+      ]
+    }
+  ],
   "context": {
     "oversight": [
       {
