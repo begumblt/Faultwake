@@ -11,17 +11,19 @@ import json
 from pathlib import Path
 
 TAXONOMY_FILE = Path(__file__).resolve().parent.parent / "content" / "taxonomy.json"
+ICONS_FILE = Path(__file__).resolve().parent.parent / "assets" / "tag-icons.svg"
 CONTEXT_PARTS = ("oversight", "exposure")
 CHECKED_BY = ("person", "ai", "none")
 KEY_SOURCES_MIN, KEY_SOURCES_MAX = 3, 6
 # Groups whose tags are shown on the overview's cards and on the case pages; all are filters.
-CARD_GROUPS = ("setting", "failureMode", "riskDomain")
+CARD_GROUPS = ("setting", "origin", "failureMode", "riskDomain", "impactArea")
 PAGE_GROUPS = (*CARD_GROUPS, "safetyTopic")
 
 
 def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
     """Return the tag groups; raise ValueError if the file itself is wrong."""
     try:
+        icons = ICONS_FILE.read_text(encoding="utf-8")
         groups = json.loads(path.read_text(encoding="utf-8"))["groups"]
         ids: set[str] = set()
         for g in groups:
@@ -33,6 +35,9 @@ def load_taxonomy(path: Path = TAXONOMY_FILE) -> list[dict]:
                 raise ValueError(f"group {g['id']!r}: no tags, or a tag listed twice")
             if not all(v.strip() for t in g["tags"] for v in (t["name"], t["description"])):
                 raise ValueError(f"group {g['id']!r}: a tag has no name or description")
+            for t in g["tags"]:
+                if f'<symbol id="{t["icon"]}"' not in icons:
+                    raise ValueError(f"tag {t['name']!r}: no icon {t['icon']!r} in assets/{ICONS_FILE.name}")
             if not isinstance(g["name"], str) or not isinstance(g["min"], int) \
                     or not (g["max"] is None or isinstance(g["max"], int)):
                 raise ValueError(f"group {g['id']!r}: name, min or max is wrong")

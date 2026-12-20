@@ -260,14 +260,20 @@ SEVERITY = {
 
 
 # tag name -> (group name, description), for the tooltips
-TAG_INFO = {t["name"]: (g["name"], t["description"]) for g in load_taxonomy() for t in g["tags"]}
+TAG_INFO = {t["name"]: (g["name"], t["description"], t["icon"]) for g in load_taxonomy() for t in g["tags"]}
 
 
-def tag_pill(name: str) -> str:
+def tag_icon(name: str, prefix: str) -> str:
+    """The tag's icon from assets/tag-icons.svg; `prefix` leads from the page to the site's root."""
+    return (f'<svg class="tag-icon" aria-hidden="true" focusable="false">'
+            f'<use href="{prefix}assets/tag-icons.svg#{escape(TAG_INFO[name][2])}"/></svg>')
+
+
+def tag_pill(name: str, prefix: str = "") -> str:
     """A tag; its description is a tooltip (assets/tips.js)."""
-    group, description = TAG_INFO[name]
+    group, description, _ = TAG_INFO[name]
     return (f'<button type="button" class="tag" data-tip="{escape(description)}"'
-            f' data-tip-group="{escape(group)}">{text(name)}</button>')
+            f' data-tip-group="{escape(group)}">{tag_icon(name, prefix)}{text(name)}</button>')
 
 
 def severity_bars(level: int) -> str:
@@ -700,7 +706,7 @@ def render_case(record) -> str:
         draft_note = '<span class="draft-note">Soon to be human reviewed' + (
             f' · {todos} open TODO{"s" if todos != 1 else ""} {todo_mark("unfinished")}'
             if todos else "") + "</span>"
-    tags = "".join(tag_pill(f) for f in record["pageTags"])
+    tags = "".join(tag_pill(f, "../../") for f in record["pageTags"])
     basis = (f'<details class="basis"><summary>Why this date</summary>'
              f'<p>{text(record["dateBasis"])}</p></details>' if record.get("dateBasis") else "")
     title = escape(record["title"])
