@@ -10,7 +10,9 @@
   document.documentElement.classList.add("js");
 
   const spine = document.querySelector(".spine");
-  const years = Array.from(document.querySelectorAll(".year"));
+  const groups = Array.from(document.querySelectorAll(".year"));  // years, then severity levels
+  const years = groups.filter(g => g.dataset.year);
+  const levels = groups.filter(g => g.dataset.level);
   const chips = Array.from(document.querySelectorAll(".chip"));
   const search = document.getElementById("q");
   const sort = document.getElementById("sort");
@@ -36,7 +38,7 @@
       li.hidden = !ok;
       if (ok) count++;
     });
-    years.forEach(y => { y.hidden = !y.querySelector(".inc:not([hidden])"); });
+    groups.forEach(g => { g.hidden = !g.querySelector(".inc:not([hidden])"); });
     chips.forEach(chip => {
       const on = chip.dataset.tag ? tags.has(chip.dataset.tag) : !tags.size;
       chip.setAttribute("aria-pressed", String(on));
@@ -56,15 +58,22 @@
   }));
   search.addEventListener("input", () => { q = search.value; apply(); });
 
-  // Order: reverse the years and the incidents inside each year.
+  // Order: by date, grouped by year; or by severity, grouped by level (highest first,
+  // as written in the page) and newest first inside each level.
   sort.addEventListener("change", () => {
+    const bySeverity = sort.value === "severity";
     const dir = sort.value === "old" ? 1 : -1;
-    years.slice().sort((a, b) => dir * (a.dataset.year - b.dataset.year)).forEach(y => {
-      const list = y.querySelector(".incs");
-      Array.from(list.children).sort((a, b) => dir * a.dataset.sort.localeCompare(b.dataset.sort)
-        || a.dataset.slug.localeCompare(b.dataset.slug)).forEach(li => list.append(li));
-      spine.append(y);
+    const sorted = items.slice().sort((a, b) => dir * a.dataset.sort.localeCompare(b.dataset.sort)
+      || a.dataset.slug.localeCompare(b.dataset.slug));
+    const active = bySeverity ? levels
+      : years.slice().sort((a, b) => dir * (a.dataset.year - b.dataset.year));
+    active.forEach(g => {
+      const list = g.querySelector(".incs");
+      sorted.filter(li => bySeverity ? li.dataset.severity === g.dataset.level
+        : li.dataset.sort.slice(0, 4) === g.dataset.year).forEach(li => list.append(li));
+      spine.append(g);
     });
+    apply();
   });
 
   const more = document.getElementById("more-tags");
