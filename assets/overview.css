@@ -87,6 +87,8 @@ html:not(.js) .filters { display: none; }
   margin: 0 0 var(--space-3) -11rem; width: 8rem; text-align: right;
   font: 700 var(--fs-stat)/1 var(--font-display); letter-spacing: -.04em; color: var(--text);
 }
+/* Ordered by severity, the groups are named by level: smaller words, same line height. */
+.sev-group .year-h { font-size: 1.5rem; line-height: var(--fs-stat); letter-spacing: -.02em; }
 .incs { list-style: none; margin: -3.4rem 0 var(--space-6); padding: 0; display: grid; gap: var(--space-3); }
 .inc { position: relative; }
 .inc[hidden] { display: none; }

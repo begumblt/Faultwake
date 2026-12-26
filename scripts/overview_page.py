@@ -59,6 +59,7 @@ def render_card(r: dict, published_status: str) -> str:
     return (
         f'<li class="inc" data-slug="{escape(r["slug"])}" data-sort="{escape(r["sortDate"])}"'
         + (f' style="--sev: var(--sev-{r["severity"]["level"]})"' if r.get("severity") else "")
+        + f' data-severity="{r["severity"]["level"] if r.get("severity") else 0}"'
         + f' data-tags="{escape("|".join(r["fields"]))}">'
         f'<p class="inc-when"><time datetime="{escape(r["sortDate"])}">{text(r["displayDate"])}</time></p>'
         '<article class="inc-card">'
@@ -156,20 +157,30 @@ def render_overview(records: list[dict], site: dict, page, published_status: str
         f'<h3 class="year-h" id="y{year}">{year}</h3>'
         f'<ol class="incs">{"".join(render_card(r, published_status) for r in items)}</ol></section>'
         for year, items in groups)
+    # Empty groups, one per severity level in use, which overview.js fills when the
+    # reader orders by severity. Hidden (and left empty) in the date orders.
+    levels = sorted({r["severity"]["level"] if r.get("severity") else 0 for r in records}, reverse=True)
+    severity_html = "".join(
+        f'<section class="year sev-group" data-level="{level}" aria-labelledby="sev{level}" hidden>'
+        f'<h3 class="year-h" id="sev{level}">{escape(SEVERITY[level][0]) if level else "Not rated"}'
+        + ('<span class="visually-hidden"> severity</span>' if level else "")
+        + '</h3><ol class="incs"></ol></section>'
+        for level in levels)
 
     incidents = (
         '<section class="band" id="incidents" aria-labelledby="inc-h"><div class="wrap">'
         '<div class="sec-head"><h2 id="inc-h">Incidents</h2>'
-        '<p class="intro">On a timeline, newest first. Each card keeps the date of the event apart '
+        '<p class="intro">On a timeline, newest first by default. Each card keeps the date of the event apart '
         'from the date it became public.</p></div>'
         '<div class="filters" role="search">'
         '<label class="search"><span>Search</span><input type="search" id="q" placeholder="Title, summary or theme" autocomplete="off"></label>'
         '<label class="sort"><span>Order</span><select id="sort"><option value="new">Newest first</option>'
-        '<option value="old">Oldest first</option></select></label>'
+        '<option value="old">Oldest first</option>'
+        '<option value="severity">Most severe first</option></select></label>'
         f'<div class="chips" role="group" aria-label="Themes"><button type="button" class="chip chip-all" data-tag=""'
         f' aria-pressed="true">All <span class="chip-n">{n}</span></button>{chips}</div>'
         f'<p class="shown" aria-live="polite"><span id="shown-count">{n}</span> of {n} shown</p></div>'
-        f'<div class="spine">{years_html}</div>'
+        f'<div class="spine">{years_html}{severity_html}</div>'
         '<p class="empty" id="no-match" hidden>No incident matches these filters.</p>'
         '</div></section>')
 
